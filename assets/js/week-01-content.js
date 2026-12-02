@@ -38,8 +38,8 @@
         <section><time>00–90</time><div><h2>FERRARI BOARDROOM</h2><p>Real dilemma · teams · evidence · framework</p></div></section>
         <section><time>90–110</time><div><h2>BREAK</h2><p>20 minutes</p></div></section>
         <section><time>110–150</time><div><h2>OUR COURSE</h2><p>Syllabus · expectations · how to succeed</p></div></section>
-        <section><time>150–170</time><div><h2>OPTIONAL SPSS</h2><p>A small survey, a business question, a first analytical result</p></div></section>
-      </div><p class="bottom-note">If discussion runs long, SPSS is a bonus. We can finish before the three-hour limit.</p>`
+        <section><time>150–170</time><div><h2>OPTIONAL PYTHON</h2><p>A small survey, a business question, a first analytical result in Google Colab</p></div></section>
+      </div><p class="bottom-note">If discussion runs long, the Python lab is a bonus. We can finish before the three-hour limit.</p>`
     ),
     slide(
       "YOU ARE ON THE BOARD",
@@ -123,11 +123,11 @@
       "Ferrari grew revenue faster than unit shipments.",
       "2015 = 100 · Both series derived from the original “F financial summary” exhibit.",
       `<div class="index-chart" aria-label="Indexed Ferrari revenue and shipment growth from 2015 to 2024">
-        <svg viewBox="0 0 700 230" role="img" aria-label="Revenue index rises to 228 while shipment index rises to 179">
-          <g class="chart-grid"><line x1="50" y1="190" x2="650" y2="190"/><line x1="50" y1="130" x2="650" y2="130"/><line x1="50" y1="70" x2="650" y2="70"/></g>
-          <g class="chart-y"><text x="36" y="195">100</text><text x="36" y="151">150</text><text x="36" y="106">200</text><text x="36" y="70">240</text></g>
-          <polyline class="revenue-line" points="50,190 150,180 250,160 350,145 450,105 550,76 650,48"/>
-          <polyline class="shipment-line" points="50,190 150,182 250,165 350,151 450,138 550,121 650,104"/>
+        <svg viewBox="0 0 700 230" role="img" aria-label="Original exhibit: separate annual line segments for Ferrari revenue and shipments, with 2024 index callouts of 228 and 179">
+          <g class="chart-grid"><line x1="50" y1="190" x2="650" y2="190"/><line x1="50" y1="135" x2="650" y2="135"/><line x1="50" y1="80" x2="650" y2="80"/><line x1="50" y1="35" x2="650" y2="35"/></g>
+          <g class="chart-y"><text x="36" y="194">100</text><text x="36" y="139">150</text><text x="36" y="84">200</text><text x="36" y="39">240</text></g>
+          <path class="revenue-line" d="M50 190 H116.5 M116.5 180.7 H183 M183 166 H249.5 M249.5 159.8 H316 M316 153.6 L382.5 162.8 M382.5 162.8 H449 M449 124.4 H515.5 M515.5 113.4 H582 M582 75.5 H648.5"/>
+          <path class="shipment-line" d="M50 190 H116.5 M116.5 185 H183 M183 179.5 H249.5 M249.5 167.2 H316 M316 154.6 L382.5 169.1 M382.5 169.1 H449 M449 139.8 H515.5 M515.5 110.1 H582 M582 103.7 H648.5"/>
           <g class="chart-years"><text x="50" y="218">2015</text><text x="180" y="218">2017</text><text x="310" y="218">2019</text><text x="440" y="218">2021</text><text x="570" y="218">2023</text><text x="640" y="218">2024</text></g>
         </svg>
         <div class="chart-endpoints"><section><strong>228</strong><span>Revenue index, 2024</span></section><section><strong>179</strong><span>Shipment index, 2024</span></section></div>
@@ -221,7 +221,7 @@
       "One major managerial problem and one accessible tool at a time.",
       "January–March 2027 · Week 5 is a holiday; recess follows Week 7.",
       `<div class="schedule-list revised-schedule">
-        <section><b>1</b><time>11 Jan</time><strong>FOUNDATIONS</strong><span>Ferrari, frameworks, evidence, SPSS</span></section>
+        <section><b>1</b><time>11 Jan</time><strong>FOUNDATIONS</strong><span>Ferrari, frameworks, evidence, Python</span></section>
         <section><b>2</b><time>18 Jan</time><strong>PRINCIPLE 1 · PART 1</strong><span>Customer heterogeneity</span></section>
         <section><b>3</b><time>25 Jan</time><strong>PRINCIPLE 1 · PART 2</strong><span>Framework and case workshop</span></section>
         <section><b>4</b><time>1 Feb</time><strong>PRINCIPLE 2</strong><span>Customer dynamics</span></section>
@@ -267,13 +267,14 @@
       </div>`
     ),
     slide(
-      "SPSS AND AI",
+      "PYTHON, NOTEBOOKS, AND AI",
       "Tools are useful only when they help answer the managerial question.",
-      "",
-      `<div class="tool-grid">
-        <section><h2>SPSS</h2><p>Beginner-friendly, guided analyses. No coding prerequisite.</p></section>
-        <section><h2>AI / ML</h2><p>See what new tools enable; challenge their reliability and decision value.</p></section>
-      </div><p class="discussion-line">Always ask: Does this analysis change what the manager should do?</p>`
+      "Python is the programming language; notebooks organize code and results; Colab runs them in a browser.",
+      `<div class="notebook-grid">
+        <section><h2>PYTHON</h2><p>The language we use for data analysis.</p><a contenteditable="false" href="https://colab.research.google.com/github/saigerutherford/introduction-to-python/blob/master/introduction-to-python.ipynb" target="_blank" rel="noopener noreferrer">Introduction to Python ↗</a></section>
+        <section><h2>JUPYTER NOTEBOOK</h2><p>A document that combines Python code, output, and notes—not a language.</p><a contenteditable="false" href="https://colab.research.google.com/github/UI-Deloitte-business-analytics-center/notebooks/blob/main/analytics-open-learning/01-introduction-to-jupyter-and-pandas.ipynb" target="_blank" rel="noopener noreferrer">Jupyter and pandas ↗</a></section>
+        <section><h2>GOOGLE COLAB</h2><p>A browser-based environment for running and sharing notebooks.</p><a contenteditable="false" href="https://colab.research.google.com/notebook#scrollTo=P-H6Lw1vyNNd" target="_blank" rel="noopener noreferrer">Introduction to Colab ↗</a></section>
+      </div><p class="discussion-line">AI and machine learning can build on the same Python workflow.</p>`
     ),
     slide(
       "BEFORE WEEK 2",
@@ -282,43 +283,49 @@
       `<div class="admin-list">
         <section><strong>READINGS</strong><span>Case and textbook material posted in the LMS</span></section>
         <section><strong>TEAMS</strong><span>[Team formation and case submission instructions]</span></section>
-        <section><strong>SOFTWARE</strong><span>[SMU SPSS access / installation details]</span></section>
+        <section><strong>SOFTWARE</strong><span>Python in Google Colab; confirm how students will access the course notebook</span></section>
         <section><strong>ASSESSMENTS</strong><span>[Final grading weights, deadlines, exam policies]</span></section>
         <section><strong>COMMUNICATION</strong><span>[LMS, office hours, instructor contact]</span></section>
-      </div><p class="warning-line">Do not distribute as a final syllabus slide until placeholders are confirmed.</p>`
+      </div><p class="warning-line">Do not distribute as a final syllabus slide until placeholders are confirmed.</p>`,
+      "unfinished-title"
     ),
     slide(
       "OPTIONAL · 20-MINUTE LAB",
-      "SPSS: your first evidence-based marketing question.",
+      "Python: your first evidence-based marketing question.",
       "If syllabus questions take longer, end here and use this as Week 2 prework.",
       `<div class="lab-question"><p>A B2B supplier has 575 customer survey responses.</p><strong>Which experience dimension should management investigate first?</strong></div>`
     ),
     slide(
-      "SPSS · STEP 1",
-      "Import Excel. First, understand what you are opening.",
-      "File → Import Data → Excel · Select the Data worksheet.",
-      `<div class="spss-import-layout">
+      "PYTHON · STEP 1",
+      "Open a notebook in Google Colab and inspect the survey data.",
+      "Python reads the workbook; the notebook keeps code and output together.",
+      `<div class="python-import-layout">
         <ol>
-          <li><span>1</span>Choose the survey workbook</li>
-          <li><span>2</span>Select the “Data” worksheet</li>
-          <li><span>3</span>Read variable names from the first row</li>
-          <li><span>4</span>Click OK; inspect Data View</li>
+          <li><span>1</span>Open or create a notebook in Colab</li>
+          <li><span>2</span>Upload the instructor’s survey workbook</li>
+          <li><span>3</span>Read its “Data” sheet with pandas</li>
+          <li><span>4</span>Inspect the first rows and column names</li>
         </ol>
-        <figure><img src="../../assets/images/week-01/spss-import.png" alt="SPSS Read Excel File dialog with variable names highlighted"><figcaption>Screenshot: your original MBA SPSS demonstration; menu layout may vary.</figcaption></figure>
+        <div class="notebook-cell"><span>COLAB · PYTHON CELL</span><pre><code>from google.colab import files
+import pandas as pd
+
+uploaded = files.upload()
+df = pd.read_excel(next(iter(uploaded)), sheet_name="Data")
+df.head()</code></pre><small>Use the survey workbook supplied in class.</small></div>
       </div>`
     ),
     slide(
-      "SPSS · STEP 2",
+      "PYTHON · STEP 2",
       "Run descriptive statistics. What stands out?",
-      "Analyze → Descriptive Statistics → Descriptives",
+      "In Colab, use pandas to compare mean ratings across survey dimensions.",
       `<div class="score-bars">
         <section><span>Product/service quality</span><i><b style="--score:75.7%"></b></i><strong>5.30 / 7</strong></section>
         <section><span>Sales/bidding process</span><i><b style="--score:74.9%"></b></i><strong>5.24 / 7</strong></section>
         <section class="lowest"><span>Price/billing</span><i><b style="--score:70.4%"></b></i><strong>4.93 / 7</strong></section>
-      </div><p class="discussion-line">Does the lowest score automatically imply “cut prices”?</p>`
+      </div><div class="python-analysis-cell"><span>PYTHON CELL · MATCH COLUMN NAMES TO THE WORKBOOK</span><code>df[["Product/service quality", "Sales/bidding process", "Price/billing"]].mean()</code></div><p class="discussion-line">Does the lowest score automatically imply “cut prices”?</p>`
     ),
     slide(
-      "SPSS · STEP 3",
+      "PYTHON · STEP 3",
       "Turning an output into a recommendation.",
       "",
       `<div class="recommendation-list">

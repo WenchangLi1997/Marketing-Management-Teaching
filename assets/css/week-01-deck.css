@@ -107,15 +107,14 @@ body {
   bottom: 16px;
   left: 52px;
   display: grid;
-  grid-template-columns: 1fr 1.4fr 1fr;
+  grid-template-columns: 1fr auto;
   align-items: center;
   color: #7d858a;
   font-size: 8.5px;
   line-height: 1;
 }
 
-.slide-footer span:nth-child(2) { text-align: center; }
-.slide-footer span:last-child { text-align: right; }
+.slide-page-number { text-align: right; }
 
 .slide-progress {
   position: absolute;
@@ -163,8 +162,6 @@ body {
 .cover-content { display: grid; grid-template-columns: 1fr 300px; gap: 45px; align-items: end; }
 .cover-content img { width: 300px; height: 86px; object-fit: contain; }
 .cover-meta p { margin: 0 0 11px; color: var(--ink); font-size: 15px; }
-.cover-slide .footer-philosophy,
-.closing-slide .footer-philosophy { visibility: hidden; }
 
 .section-slide,
 .closing-slide { color: #fff; background: var(--navy-dark); }
@@ -180,7 +177,6 @@ body {
 .closing-slide .slide-subtitle { margin-top: 19px; color: rgba(255,255,255,.72); font-size: 18px; }
 .section-slide .week1-body { display: none; }
 .section-slide .slide-footer { color: rgba(255,255,255,.6); }
-.section-slide .footer-philosophy { display: none; }
 .closing-slide .week1-body { height: auto; padding-top: 28px; color: #fff; }
 .closing-next { font-size: 17px; }
 .closing-slide .slide-footer { color: rgba(255,255,255,.6); }
@@ -336,7 +332,7 @@ body {
 
 .schedule-list { display: grid; gap: 5px; }
 .schedule-list section { display: grid; grid-template-columns: 56px 220px 1fr; align-items: center; min-height: 44px; padding: 7px 14px; background: var(--panel); }
-.schedule-list section:nth-child(2) { background: var(--red-soft); }
+.schedule-list section:first-child { background: var(--red-soft); }
 .schedule-list b { color: var(--teal); font-size: 14px; }
 .schedule-list strong { color: var(--navy-dark); font-size: 14px; }
 .schedule-list span { color: var(--muted); font-size: 13px; }
@@ -344,6 +340,15 @@ body {
 .revised-schedule section { grid-template-columns: 30px 70px 240px 1fr; min-height: 28px; padding: 3px 12px; }
 .revised-schedule time { color: var(--muted); font-size: 12px; }
 .revised-schedule strong, .revised-schedule span { font-size: 12px; }
+
+.unfinished-title .slide-header h1 {
+  display: inline;
+  padding: 2px 8px;
+  color: var(--navy-dark);
+  background: #ffe66d;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
 
 .class-flow { margin-top: 28px; }
 .class-flow section { min-height: 209px; padding: 25px; background: var(--red-soft); border-top: 5px solid var(--red); }
@@ -382,22 +387,35 @@ body {
 .tool-grid section:last-child h2 { color: var(--red); }
 .tool-grid p { margin: 0; font-size: 18px; line-height: 1.35; }
 
+.notebook-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 12px; }
+.notebook-grid section { display: flex; min-height: 225px; flex-direction: column; padding: 18px; background: var(--panel); border-top: 5px solid var(--navy); }
+.notebook-grid section:nth-child(2) { background: var(--teal-soft); border-color: var(--teal); }
+.notebook-grid section:nth-child(3) { background: var(--red-soft); border-color: var(--red); }
+.notebook-grid h2 { margin: 0 0 15px; color: var(--navy-dark); font-size: 17px; }
+.notebook-grid p { margin: 0; font-size: 15px; line-height: 1.3; }
+.notebook-grid a { margin-top: auto; color: var(--navy); font-size: 13px; font-weight: 700; }
+.notebook-grid + .discussion-line { margin-top: 14px; font-size: 14px; }
+
 .admin-list { gap: 6px; }
 .admin-list section { min-height: 43px; }
 .admin-list + .warning-line { margin-top: 10px; font-size: 12px; }
 
-/* SPSS */
+/* Python warm-up */
 .lab-question { display: grid; width: 700px; min-height: 225px; margin: 34px auto 0; place-content: center; padding: 35px; color: #fff; background: var(--navy-dark); text-align: center; }
 .lab-question p { margin: 0 0 30px; font-size: 21px; }
 .lab-question strong { font-size: 19px; font-weight: 400; }
 
-.spss-import-layout { display: grid; grid-template-columns: 295px 1fr; gap: 28px; align-items: center; height: 329px; }
-.spss-import-layout ol { display: grid; gap: 13px; margin: 0; padding: 0; list-style: none; }
-.spss-import-layout li { display: grid; grid-template-columns: 35px 1fr; align-items: center; min-height: 45px; font-size: 15px; }
-.spss-import-layout li span { color: var(--teal); font-size: 18px; font-weight: 700; }
-.spss-import-layout figure { margin: 0; }
-.spss-import-layout img { display: block; width: 100%; max-height: 278px; object-fit: contain; }
-.spss-import-layout figcaption { margin-top: 7px; color: var(--muted); font-size: 10px; text-align: center; }
+.python-import-layout { display: grid; grid-template-columns: 295px 1fr; gap: 28px; align-items: center; height: 329px; }
+.python-import-layout ol { display: grid; gap: 13px; margin: 0; padding: 0; list-style: none; }
+.python-import-layout li { display: grid; grid-template-columns: 35px 1fr; align-items: center; min-height: 45px; font-size: 15px; }
+.python-import-layout li span { color: var(--teal); font-size: 18px; font-weight: 700; }
+.notebook-cell, .python-analysis-cell { background: #f4f6f8; border: 1px solid #d8e0e5; border-left: 5px solid var(--teal); }
+.notebook-cell { padding: 14px 16px; }
+.notebook-cell > span, .python-analysis-cell > span { color: var(--teal); font-size: 10px; font-weight: 700; letter-spacing: .05em; }
+.notebook-cell pre { margin: 12px 0; overflow: hidden; font: 13px/1.5 Consolas, monospace; }
+.notebook-cell small { color: var(--muted); font-size: 11px; }
+.python-analysis-cell { width: 760px; margin: 20px auto 0; padding: 10px 14px; }
+.python-analysis-cell code { display: block; margin-top: 6px; white-space: nowrap; font: 12px Consolas, monospace; }
 
 .score-bars { display: grid; gap: 24px; width: 760px; margin: 31px auto 0; }
 .score-bars section { display: grid; grid-template-columns: 190px 1fr 70px; align-items: center; gap: 16px; }
@@ -407,7 +425,7 @@ body {
 .score-bars strong { font-size: 15px; }
 .score-bars .lowest b { background: var(--red); }
 .score-bars .lowest strong { color: var(--red); }
-.score-bars + .discussion-line { margin-top: 39px; }
+.python-analysis-cell + .discussion-line { margin-top: 22px; }
 
 .recommendation-list { padding-top: 8px; }
 .recommendation-list section { grid-template-columns: 175px 1fr; border-left: 5px solid var(--navy); }

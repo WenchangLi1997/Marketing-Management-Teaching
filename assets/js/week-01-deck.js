@@ -6,13 +6,6 @@
 
   slides.forEach((item, index) => {
     const page = index + 1;
-    const footerSection = page === 1 ? "WELCOME"
-      : page === 2 ? "PLAN"
-      : page <= 16 ? "CASE"
-      : page === 17 ? "BREAK"
-      : page <= 26 ? "SYLLABUS"
-      : page <= 30 ? "SPSS"
-      : "CLOSING";
     const section = document.createElement("section");
     section.className = "slide";
     section.id = `slide-${page}`;
@@ -31,8 +24,7 @@
       </article>
       <footer class="slide-footer" aria-label="Slide footer">
         <span>SMU MiM · Marketing · Week 1</span>
-        <span class="footer-philosophy">PROBLEM-DRIVEN · FRAMEWORK-GUIDED · ANALYTICS-INFORMED</span>
-        <span>${footerSection} / ${String(page).padStart(2, "0")}</span>
+        <span class="slide-page-number">${page}</span>
       </footer>
       <div class="slide-progress" aria-hidden="true"><span style="width:${(page / slides.length) * 100}%"></span></div>`;
 

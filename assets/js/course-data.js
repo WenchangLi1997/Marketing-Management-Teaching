@@ -7,9 +7,9 @@ window.courseData = {
     {
       number: 1,
       date: "11-Jan-2027",
-      title: "Introduction, syllabus, Four Principles, and SPSS warm-up",
+      title: "Introduction, syllabus, Four Principles, and Python warm-up",
       description:
-        "Course orientation and an overview of the four recurring marketing problems. The session also introduces the role of analytics and provides a short SPSS warm-up.",
+        "Course orientation and an overview of the four recurring marketing problems. The session also introduces the role of analytics and provides a short Python warm-up in Google Colab.",
       ai: "Brief overview of AI in marketing",
       resources: {
         slides: [
@@ -17,8 +17,9 @@ window.courseData = {
           { label: "PDF", url: "./materials/slides/week-01-introduction.pdf" },
         ],
         other: [
-          { label: "SPSS learning resources", url: "https://www.ibm.com/products/spss-statistics/resources" },
-          { label: "Python tutorial", url: "https://docs.python.org/3/tutorial/" },
+          { label: "Introduction to Python", url: "https://colab.research.google.com/github/saigerutherford/introduction-to-python/blob/master/introduction-to-python.ipynb" },
+          { label: "Jupyter Notebook and pandas", url: "https://colab.research.google.com/github/UI-Deloitte-business-analytics-center/notebooks/blob/main/analytics-open-learning/01-introduction-to-jupyter-and-pandas.ipynb" },
+          { label: "Introduction to Google Colab", url: "https://colab.research.google.com/notebook#scrollTo=P-H6Lw1vyNNd" },
         ],
       },
     },
