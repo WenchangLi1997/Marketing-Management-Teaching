@@ -219,14 +219,19 @@
     slide(
       "TEN SESSIONS · FOUR PRINCIPLES",
       "One major managerial problem and one accessible tool at a time.",
-      "Week numbers follow the provisional January–March 2027 10-session plan.",
-      `<div class="schedule-list">
-        <section><b>1</b><strong>FOUNDATIONS</strong><span>Ferrari, frameworks, evidence, SPSS</span></section>
-        <section><b>2–3</b><strong>FP1 · CUSTOMERS DIFFER</strong><span>STP + cluster analysis</span></section>
-        <section><b>4–5</b><strong>FP2 · CUSTOMERS CHANGE</strong><span>Acquisition / expansion / retention + cohorts</span></section>
-        <section><b>6–7</b><strong>FP3 · COMPETITORS REACT</strong><span>Competitive advantage + perceptual mapping</span></section>
-        <section><b>8–9</b><strong>FP4 · RESOURCES LIMITED</strong><span>Allocation decisions + linear regression</span></section>
-        <section><b>10</b><strong>EVALUATE AND REFLECT</strong><span>A/B tests + marketing and society</span></section>
+      "January–March 2027 · Week 5 is a holiday; recess follows Week 7.",
+      `<div class="schedule-list revised-schedule">
+        <section><b>1</b><time>11 Jan</time><strong>FOUNDATIONS</strong><span>Ferrari, frameworks, evidence, SPSS</span></section>
+        <section><b>2</b><time>18 Jan</time><strong>PRINCIPLE 1 · PART 1</strong><span>Customer heterogeneity</span></section>
+        <section><b>3</b><time>25 Jan</time><strong>PRINCIPLE 1 · PART 2</strong><span>Framework and case workshop</span></section>
+        <section><b>4</b><time>1 Feb</time><strong>PRINCIPLE 2</strong><span>Customer dynamics</span></section>
+        <section><b>5</b><time>8 Feb</time><strong>HOLIDAY</strong><span>No class</span></section>
+        <section><b>6</b><time>15 Feb</time><strong>PRINCIPLE 3 · PART 1</strong><span>Competitive advantage</span></section>
+        <section><b>7</b><time>22 Feb</time><strong>PRINCIPLE 3 · PART 2</strong><span>Framework and AI Frontier</span></section>
+        <section><b>—</b><time>1–7 Mar</time><strong>RECESS</strong><span>No class</span></section>
+        <section><b>8</b><time>8 Mar</time><strong>PRINCIPLE 4</strong><span>Resource trade-offs</span></section>
+        <section><b>9</b><time>15 Mar</time><strong>INTERESTING TOPICS</strong><span>To be announced</span></section>
+        <section><b>10</b><time>22 Mar</time><strong>EXAM PRACTICE</strong><span>Review and application</span></section>
       </div>`
     ),
     slide(

@@ -340,6 +340,10 @@ body {
 .schedule-list b { color: var(--teal); font-size: 14px; }
 .schedule-list strong { color: var(--navy-dark); font-size: 14px; }
 .schedule-list span { color: var(--muted); font-size: 13px; }
+.revised-schedule { gap: 2px; }
+.revised-schedule section { grid-template-columns: 30px 70px 240px 1fr; min-height: 28px; padding: 3px 12px; }
+.revised-schedule time { color: var(--muted); font-size: 12px; }
+.revised-schedule strong, .revised-schedule span { font-size: 12px; }
 
 .class-flow { margin-top: 28px; }
 .class-flow section { min-height: 209px; padding: 25px; background: var(--red-soft); border-top: 5px solid var(--red); }

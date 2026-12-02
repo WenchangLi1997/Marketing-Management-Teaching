@@ -6,6 +6,7 @@ window.courseData = {
   weeks: [
     {
       number: 1,
+      date: "11-Jan-2027",
       title: "Introduction, syllabus, Four Principles, and SPSS warm-up",
       description:
         "Course orientation and an overview of the four recurring marketing problems. The session also introduces the role of analytics and provides a short SPSS warm-up.",
@@ -23,7 +24,8 @@ window.courseData = {
     },
     {
       number: 2,
-      title: "MP#1: Introduction and approaches for managing customer heterogeneity",
+      date: "18-Jan-2027",
+      title: "Principle 1 · Part 1: Customer heterogeneity",
       description:
         "Customer heterogeneity, the evolution of approaches for managing it, and the STP and customer-centric approaches. Updated cases include Macy’s versus TJ Maxx, the U.S. OTC hearing-aid market, Spotify, an MBA program, and Sainsbury’s.",
       resources: {
@@ -35,7 +37,8 @@ window.courseData = {
     },
     {
       number: 3,
-      title: "MP#1: Framework and examples for managing customer heterogeneity",
+      date: "25-Jan-2027",
+      title: "Principle 1 · Part 2: Framework, case workshop, and AI Frontier",
       description:
         "The inputs, outputs, and process of the customer heterogeneity framework, followed by an INSEAD Boats case workshop in SPSS and an AI Frontier on semantic clustering of Amazon Fine Food Reviews.",
       resources: {
@@ -59,38 +62,33 @@ window.courseData = {
     },
     {
       number: 4,
-      title: "MP#2: Introduction and approaches for managing customer dynamics",
+      date: "1-Feb-2027",
+      title: "Principle 2: Customer dynamics",
       description:
-        "Why customer needs and behavior change over time, followed by the principal approaches for managing those changes: lifecycle and AER logic, hidden Markov models, customer lifetime value, RFM, lost-customer analysis, and choice models. Cases include Nike versus HOKA and Blue Apron’s customer economics.",
+        "Customer dynamics in one session: introduction, lifecycle and AER logic, hidden Markov models, customer lifetime value, RFM, choice models, the managing customer dynamics framework, and the Madrigal case workshop. Cases also include Nike versus HOKA and Blue Apron.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-04-customer-dynamics.html" },
-          { label: "PDF", url: "./materials/slides/week-04-customer-dynamics.pdf" },
         ],
         other: [
           { label: "Blue Apron case access", url: "https://store.hbr.org/product/blue-apron-turning-around-the-struggling-meal-kit-market-leader/W73C09" },
-        ],
-      },
-    },
-    {
-      number: 5,
-      title: "MP#2: Framework and case workshop for managing customer dynamics",
-      description:
-        "The customer-dynamics framework connects longitudinal customer and marketing data to managerial decisions. In the Madrigal workshop, students use four years of transaction records to audit customer growth, heterogeneity, value, and segmentation before recommending a sustainable growth strategy.",
-      resources: {
-        slides: [
-          { label: "Web", url: "./materials/slides/week-05-customer-dynamics-workshop.html" },
-          { label: "PDF", url: "./materials/slides/week-05-customer-dynamics-workshop.pdf" },
-        ],
-        other: [
           { label: "Madrigal case access", url: "https://store.hbr.org/product/madrigal-conducting-a-customer-base-audit/524046" },
           { label: "Customer-Base Audit discussion guide", url: "https://dhjhkxawhe8q4.cloudfront.net/penn-university-press/wp-content/uploads/2023/12/04095250/The-Customer-Base-Audit-Discussion-Guide.pdf" },
         ],
       },
     },
     {
+      number: 5,
+      date: "8-Feb-2027",
+      title: "Holiday · No class",
+      description: "No class is scheduled this week.",
+      noClass: true,
+      resources: {},
+    },
+    {
       number: 6,
-      title: "MP#3: Introduction and approaches for managing sustainable competitive advantage",
+      date: "15-Feb-2027",
+      title: "Principle 3 · Part 1: Sustainable competitive advantage",
       description:
         "Why competitor reactions make sustainable advantage essential, followed by market-based sources of advantage, brand–offering–relationship equity, and marketing experiments for measuring incremental impact.",
       resources: {
@@ -102,7 +100,8 @@ window.courseData = {
     },
     {
       number: 7,
-      title: "MP#3: Framework and AI Frontier for managing sustainable competitive advantage",
+      date: "22-Feb-2027",
+      title: "Principle 3 · Part 2: Framework and AI Frontier",
       description:
         "The sustainable-advantage framework connects market and competitor inputs to brand, offering, and relationship outcomes. The AI Frontier uses social-engagement embeddings to discover dynamic market structure beyond predefined categories.",
       ai: "AI Frontier 3: Embedding-based market structure from social engagement",
@@ -116,29 +115,16 @@ window.courseData = {
         ],
       },
     },
-    { recess: true, title: "Recess" },
+    { recess: true, title: "Recess", date: "1-Mar-2027 to 7-Mar-2027" },
     {
       number: 8,
-      title: "MP#4: Introduction and approaches for managing resource trade-offs",
+      date: "8-Mar-2027",
+      title: "Principle 4: Resource trade-offs",
       description:
-        "Why limited and interdependent resources create recurring marketing trade-offs, followed by heuristic and attribution approaches, response models, optimization, and marketing metrics.",
+        "Resource trade-offs in one session: introduction, attribution and response models, optimization, marketing metrics, the resource-allocation framework, and the Double Machine Learning case workshop.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-08-resource-tradeoffs.html" },
-          { label: "PDF", url: "./materials/slides/week-08-resource-tradeoffs.pdf" },
-        ],
-      },
-    },
-    {
-      number: 9,
-      title: "MP#4: Framework and Double Machine Learning case workshop",
-      description:
-        "The resource trade-off framework connects strategic priorities to budgets and metrics. A case workshop extends response-model attribution with Double Machine Learning to estimate causal marginal returns before optimizing a fixed marketing budget.",
-      ai: "AI Frontier 4: Double Machine Learning for causal resource allocation",
-      resources: {
-        slides: [
-          { label: "Web", url: "./materials/slides/week-09-resource-allocation-dml.html" },
-          { label: "PDF", url: "./materials/slides/week-09-resource-allocation-dml.pdf" },
         ],
         data: [
           { label: "SkyLink workshop dataset", url: "./materials/data/week-09-dml-marketing-allocation.csv" },
@@ -153,11 +139,17 @@ window.courseData = {
       },
     },
     {
+      number: 9,
+      date: "15-Mar-2027",
+      title: "Interesting topics",
+      description: "Topics and materials will be announced later.",
+      resources: {},
+    },
+    {
       number: 10,
-      title: "A/B testing, marketing, and society",
-      description:
-        "The final week covers experimental evaluation and asks when marketing interventions create incremental value for firms, customers, and society.",
-      ai: "Evaluating whether marketing interventions create incremental value",
+      date: "22-Mar-2027",
+      title: "Exam practice",
+      description: "Practice applying the course principles and analytical frameworks to exam-style questions.",
       resources: {},
     },
   ],

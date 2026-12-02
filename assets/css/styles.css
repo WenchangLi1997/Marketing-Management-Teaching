@@ -147,6 +147,7 @@ h1 {
 }
 
 .week-description,
+.week-date,
 .week-ai,
 .resource-line {
   margin-left: 100px;
@@ -155,6 +156,13 @@ h1 {
 .week-description {
   margin-bottom: 8px;
   color: #333;
+}
+
+.week-date {
+  margin-top: -4px;
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 0.91rem;
 }
 
 .week-ai {
@@ -198,6 +206,7 @@ h1 {
   border-top: 1px solid var(--line);
   font-style: italic;
 }
+.recess-date { margin-left: 16px; font-style: normal; }
 
 footer {
   margin-top: 52px;
@@ -229,7 +238,7 @@ footer p { margin: 0; }
   }
 
   .week-heading { grid-template-columns: 1fr; gap: 4px; }
-  .week-description, .week-ai, .resource-line { margin-left: 0; }
+  .week-description, .week-date, .week-ai, .resource-line { margin-left: 0; }
   .resource-line { display: grid; gap: 4px; }
   .resource-group:not(:last-child)::after { display: none; }
   .recess { padding-left: 0; background: var(--soft); text-align: center; }

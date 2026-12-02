@@ -45,7 +45,9 @@
 
   data.weeks.forEach((week) => {
     if (week.recess) {
-      weekList.append(create("div", "recess", week.title));
+      const recess = create("div", "recess");
+      recess.append(create("strong", "", week.title), create("span", "recess-date", week.date));
+      weekList.append(recess);
       return;
     }
 
@@ -55,7 +57,7 @@
       create("span", "week-number", `Week ${week.number}`),
       create("h3", "", week.title),
     );
-    article.append(heading, create("p", "week-description", week.description));
+    article.append(heading, create("p", "week-date", week.date), create("p", "week-description", week.description));
 
     if (week.ai) {
       const ai = create("p", "week-ai");
@@ -63,9 +65,11 @@
       article.append(ai);
     }
 
-    const resourceLine = create("p", "resource-line");
-    labels.forEach(([key, label]) => resourceLine.append(renderResourceGroup(week.resources || {}, key, label)));
-    article.append(resourceLine);
+    if (!week.noClass) {
+      const resourceLine = create("p", "resource-line");
+      labels.forEach(([key, label]) => resourceLine.append(renderResourceGroup(week.resources || {}, key, label)));
+      article.append(resourceLine);
+    }
     weekList.append(article);
   });
 })();
