@@ -126,9 +126,11 @@ h1 {
   display: grid;
   grid-template-columns: 82px 1fr;
   gap: 18px;
-  align-items: baseline;
+  align-items: start;
   margin-bottom: 10px;
 }
+
+.week-meta { display: flex; flex-direction: column; gap: 3px; }
 
 .week-number {
   color: var(--muted);
@@ -147,7 +149,6 @@ h1 {
 }
 
 .week-description,
-.week-date,
 .week-ai,
 .resource-line {
   margin-left: 100px;
@@ -159,10 +160,9 @@ h1 {
 }
 
 .week-date {
-  margin-top: -4px;
-  margin-bottom: 10px;
   color: var(--muted);
-  font-size: 0.91rem;
+  font-size: 0.76rem;
+  white-space: nowrap;
 }
 
 .week-ai {
@@ -238,7 +238,7 @@ footer p { margin: 0; }
   }
 
   .week-heading { grid-template-columns: 1fr; gap: 4px; }
-  .week-description, .week-date, .week-ai, .resource-line { margin-left: 0; }
+  .week-description, .week-ai, .resource-line { margin-left: 0; }
   .resource-line { display: grid; gap: 4px; }
   .resource-group:not(:last-child)::after { display: none; }
   .recess { padding-left: 0; background: var(--soft); text-align: center; }

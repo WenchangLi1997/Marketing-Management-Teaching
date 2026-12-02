@@ -53,11 +53,13 @@
 
     const article = create("article", "week");
     const heading = create("div", "week-heading");
+    const meta = create("div", "week-meta");
+    meta.append(create("span", "week-number", `Week ${week.number}`), create("span", "week-date", week.date));
     heading.append(
-      create("span", "week-number", `Week ${week.number}`),
+      meta,
       create("h3", "", week.title),
     );
-    article.append(heading, create("p", "week-date", week.date), create("p", "week-description", week.description));
+    article.append(heading, create("p", "week-description", week.description));
 
     if (week.ai) {
       const ai = create("p", "week-ai");

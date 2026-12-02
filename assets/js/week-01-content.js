@@ -267,16 +267,6 @@
       </div>`
     ),
     slide(
-      "PYTHON, NOTEBOOKS, AND AI",
-      "Tools are useful only when they help answer the managerial question.",
-      "Python is the programming language; notebooks organize code and results; Colab runs them in a browser.",
-      `<div class="notebook-grid">
-        <section><h2>PYTHON</h2><p>The language we use for data analysis.</p><a contenteditable="false" href="https://colab.research.google.com/github/saigerutherford/introduction-to-python/blob/master/introduction-to-python.ipynb" target="_blank" rel="noopener noreferrer">Introduction to Python ↗</a></section>
-        <section><h2>JUPYTER NOTEBOOK</h2><p>A document that combines Python code, output, and notes—not a language.</p><a contenteditable="false" href="https://colab.research.google.com/github/UI-Deloitte-business-analytics-center/notebooks/blob/main/analytics-open-learning/01-introduction-to-jupyter-and-pandas.ipynb" target="_blank" rel="noopener noreferrer">Jupyter and pandas ↗</a></section>
-        <section><h2>GOOGLE COLAB</h2><p>A browser-based environment for running and sharing notebooks.</p><a contenteditable="false" href="https://colab.research.google.com/notebook#scrollTo=P-H6Lw1vyNNd" target="_blank" rel="noopener noreferrer">Introduction to Colab ↗</a></section>
-      </div><p class="discussion-line">AI and machine learning can build on the same Python workflow.</p>`
-    ),
-    slide(
       "BEFORE WEEK 2",
       "What students need to know before they leave today.",
       "Please replace the bracketed items with confirmed administrative details.",
@@ -294,6 +284,16 @@
       "Python: your first evidence-based marketing question.",
       "If syllabus questions take longer, end here and use this as Week 2 prework.",
       `<div class="lab-question"><p>A B2B supplier has 575 customer survey responses.</p><strong>Which experience dimension should management investigate first?</strong></div>`
+    ),
+    slide(
+      "OPTIONAL LAB · SETUP",
+      "How we will work in Python",
+      "Python is the language; Jupyter Notebook is the document; Google Colab runs it in a browser.",
+      `<div class="notebook-grid">
+        <section><h2>PYTHON</h2><p>The language we use for data analysis.</p><a contenteditable="false" href="https://colab.research.google.com/github/saigerutherford/introduction-to-python/blob/master/introduction-to-python.ipynb" target="_blank" rel="noopener noreferrer">Introduction to Python ↗</a></section>
+        <section><h2>JUPYTER NOTEBOOK</h2><p>A document that combines Python code, output, and notes—not a language.</p><a contenteditable="false" href="https://colab.research.google.com/github/UI-Deloitte-business-analytics-center/notebooks/blob/main/analytics-open-learning/01-introduction-to-jupyter-and-pandas.ipynb" target="_blank" rel="noopener noreferrer">Jupyter and pandas ↗</a></section>
+        <section><h2>GOOGLE COLAB</h2><p>A browser-based environment for running and sharing notebooks.</p><a contenteditable="false" href="https://colab.research.google.com/notebook#scrollTo=P-H6Lw1vyNNd" target="_blank" rel="noopener noreferrer">Introduction to Colab ↗</a></section>
+      </div>`
     ),
     slide(
       "PYTHON · STEP 1",
