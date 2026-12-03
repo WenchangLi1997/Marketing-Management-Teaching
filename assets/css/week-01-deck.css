@@ -401,9 +401,26 @@ body {
 .admin-list + .warning-line { margin-top: 10px; font-size: 12px; }
 
 /* Python warm-up */
+.lab-roadmap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 24px; }
+.lab-roadmap section { display: flex; min-height: 233px; flex-direction: column; padding: 23px; background: var(--panel); border-top: 5px solid var(--navy); }
+.lab-roadmap section:nth-child(2) { border-color: var(--teal); }
+.lab-roadmap section:nth-child(3) { border-color: var(--red); }
+.lab-roadmap b { color: var(--red); font-size: 17px; }
+.lab-roadmap strong { margin: 24px 0 9px; color: var(--navy-dark); font-size: 26px; }
+.lab-roadmap span { font-size: 17px; line-height: 1.25; }
+.lab-roadmap small { margin-top: auto; color: var(--muted); font-size: 14px; }
+.lab-footnote { margin: 13px 0 0; color: var(--muted); font-size: 14px; }
+.lab-case-layout { display: grid; grid-template-columns: 1.08fr .92fr; gap: 20px; align-items: stretch; margin-top: 22px; }
 .lab-question { display: grid; width: 700px; min-height: 225px; margin: 34px auto 0; place-content: center; padding: 35px; color: #fff; background: var(--navy-dark); text-align: center; }
 .lab-question p { margin: 0 0 30px; font-size: 21px; }
 .lab-question strong { font-size: 19px; font-weight: 400; }
+.lab-case-layout .lab-question { width: auto; min-height: 260px; margin: 0; padding: 25px; }
+.lab-case-layout .lab-question p { margin-bottom: 28px; font-size: 20px; line-height: 1.25; }
+.lab-case-layout .lab-question strong { font-size: 22px; line-height: 1.2; }
+.lab-variables { display: flex; flex-direction: column; min-height: 260px; padding: 24px; background: var(--panel); border-top: 5px solid var(--red); }
+.lab-variables h2 { margin: 0 0 14px; color: var(--navy); font-size: 16px; }
+.lab-variables p { margin: 0 0 13px; font-size: 16px; line-height: 1.25; }
+.lab-variables small { margin-top: auto; color: var(--muted); font-size: 13px; }
 
 .python-import-layout { display: grid; grid-template-columns: 295px 1fr; gap: 28px; align-items: center; height: 329px; }
 .python-import-layout ol { display: grid; gap: 13px; margin: 0; padding: 0; list-style: none; }
@@ -426,6 +443,17 @@ body {
 .score-bars .lowest b { background: var(--red); }
 .score-bars .lowest strong { color: var(--red); }
 .python-analysis-cell + .discussion-line { margin-top: 22px; }
+.lab-results-layout { display: grid; grid-template-columns: 550px 1fr; gap: 20px; align-items: center; margin-top: 18px; }
+.lab-results-layout figure { margin: 0; padding: 12px; background: #fff; border: 1px solid var(--line); }
+.lab-results-layout img { display: block; width: 100%; height: 245px; object-fit: contain; }
+.lab-results-layout figcaption { margin-top: 7px; color: var(--muted); font-size: 11px; text-align: right; }
+.lab-results-layout aside { min-height: 247px; padding: 18px; background: var(--panel); border-top: 5px solid var(--red); }
+.lab-results-layout aside > span { display: block; margin-bottom: 18px; color: var(--navy); font-size: 12px; font-weight: 700; letter-spacing: .04em; }
+.lab-results-layout aside code { display: block; padding: 10px 8px; overflow: hidden; background: #fff; font: 10px/1.4 Consolas, monospace; white-space: nowrap; }
+.lab-results-layout aside p { margin: 14px 0 0; font-size: 16px; line-height: 1.2; }
+.lab-results-layout aside .small-note { color: var(--muted); font-size: 13px; }
+.lab-distribution-layout { grid-template-columns: 570px 1fr; }
+.lab-distribution-layout img { height: 245px; }
 
 .recommendation-list { padding-top: 8px; }
 .recommendation-list section { grid-template-columns: 175px 1fr; border-left: 5px solid var(--navy); }
@@ -433,6 +461,9 @@ body {
 .recommendation-list section:nth-child(3) { border-color: var(--teal); }
 .recommendation-list section:nth-child(4) { background: var(--teal-soft); border-color: var(--teal); }
 .recommendation-list p { margin: 0; font-size: 16px; }
+.recommendation-list section { min-height: 66px; padding: 8px 15px; }
+.recommendation-list p { font-size: 15px; line-height: 1.15; }
+.lab-caution { margin: 9px 0 0; color: var(--red); font-size: 14px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

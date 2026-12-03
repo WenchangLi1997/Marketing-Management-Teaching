@@ -14,29 +14,41 @@
       ${items.map((item, index) => `<section class="${index === activeIndex ? "active" : ""}"><span>${String(index + 1).padStart(2, "0")}</span><div><h2 data-editable>${item}</h2></div></section>`).join("")}
     </div>
   `, "agenda-slide");
+  const week2AgendaItems = ["Introduction", "Approaches and Cases", "Takeaways"];
 
   window.chapter2Revisions = {
     "1": {
       pageNumber: "1",
       html: `
-        <article class="week3-cover">
-          <p class="week-label" data-editable>Marketing Principle #1</p>
+        <article class="week2-cover">
+          <p class="week2-cover-kicker" data-editable>WEEK 2 · MARKETING PRINCIPLE #1</p>
           <h1 data-editable>All Customers Differ</h1>
-          <div class="cover-arrow" aria-hidden="true">→</div>
-          <h2 data-editable>Managing Customer Heterogeneity</h2>
-          <p class="week3-subtitle" data-editable>Week 2</p>
-          <p class="week3-author" data-editable>Yixing Chen</p>
+          <p class="week2-cover-subtitle" data-editable>MANAGING CUSTOMER HETEROGENEITY</p>
+          <div class="week2-cover-segments" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p class="week2-cover-author" data-editable>Yixing Chen &nbsp;|&nbsp; Associate Professor of Marketing</p>
         </article>`
     },
     "2": {
-      html: agenda(["Introduction", "Approaches", "Takeaways"], 0)
+      html: `
+        <article class="week2-agenda-layout">
+          <p class="week2-agenda-kicker" data-editable>AGENDA · 170-MINUTE PLAN, FLEXIBLE</p>
+          <h1 data-editable>First: why customers differ. Then: what firms can do.</h1>
+          <p class="week2-agenda-subtitle" data-editable>Introduction, approaches and cases, then key takeaways.</p>
+          <div class="week2-session-plan">
+            <section><time>00–35</time><div><h2 data-editable>INTRODUCTION</h2><p data-editable>Sources of heterogeneity and latent customer needs</p></div></section>
+            <section><time>35–95</time><div><h2 data-editable>APPROACHES AND CASES</h2><p data-editable>From mass marketing to STP; the MBA case</p></div></section>
+            <section><time>95–115</time><div><h2 data-editable>BREAK</h2><p data-editable>20 minutes</p></div></section>
+            <section><time>115–160</time><div><h2 data-editable>APPROACHES AND CASES</h2><p data-editable>Targeting, positioning, and customer centricity</p></div></section>
+            <section><time>160–170</time><div><h2 data-editable>TAKEAWAYS</h2><p data-editable>What to carry into next week’s framework</p></div></section>
+          </div>
+        </article>`
     },
     "11": {
-      html: agenda(["Introduction", "Approaches", "Takeaways"], 1)
+      html: agenda(week2AgendaItems, 1)
     },
     "week2-agenda-approaches": {
       pageNumber: "11",
-      html: agenda(["Introduction", "Approaches", "Takeaways"], 1)
+      html: agenda(week2AgendaItems, 1)
     },
     "4": {
       html: slide("Example: Macy’s vs. TJ Maxx (US)", `
@@ -50,15 +62,15 @@
             <p class="discussion-question" data-editable>Why might a department store that sells almost everything fail to outperform a specialist for one customer segment?</p>
           </div>
           <div class="case-images retail-images">
-            <figure><img src="../../assets/images/cases/macys-herald-square.jpg" alt="Macy’s Herald Square exterior"><figcaption data-editable>Macy’s: broad assortment</figcaption></figure>
-            <figure><img src="../../assets/images/cases/tj-maxx-storefront.jpg" alt="TJ Maxx storefront"><figcaption data-editable>TJ Maxx: off-price focus</figcaption></figure>
+            <figure><img src="../../assets/images/cases/macys-herald-square.jpg" alt="Macy’s Herald Square exterior"><span class="retail-brand" data-editable>Macy’s</span><figcaption data-editable>Macy’s: broad assortment</figcaption></figure>
+            <figure><img src="../../assets/images/cases/tj-maxx-storefront.jpg" alt="TJ Maxx storefront"><span class="retail-brand" data-editable>TJ Maxx</span><figcaption data-editable>TJ Maxx: off-price focus</figcaption></figure>
           </div>
         </div>
         ${source("Sources: Macy’s, Inc. (2024); TJX 2025 Annual Report. Photos: Kidfly182, CC BY 4.0; Connor Williams, CC BY 2.0.")}
       `, "case-slide")
     },
     "6": {
-      html: slide("Five Sources of Customer Heterogeneity<br><span class=\"title-part\">Part 1</span>", `
+      html: slide("Five Sources of Customer Heterogeneity <span class=\"title-part\">Part 1</span>", `
         <div class="source-list">
           <section class="source-item"><h2 data-editable>1. Individual differences</h2><ul class="slide-list"><li data-editable><strong>Description:</strong> Customers differ in enduring personal characteristics and resources.</li><li data-editable><strong>Examples:</strong> Age, income, expertise, risk tolerance, and time available.</li></ul></section>
           <section class="source-item"><h2 data-editable>2. Life experiences</h2><ul class="slide-list"><li data-editable><strong>Description:</strong> Past events shape what customers notice, value, and avoid.</li><li data-editable><strong>Examples:</strong> Family stage, career history, culture, travel, and prior product experience.</li></ul></section>
@@ -66,7 +78,7 @@
       `, "split-title-slide")
     },
     "7": {
-      html: slide("Five Sources of Customer Heterogeneity<br><span class=\"title-part\">Part 2</span>", `
+      html: slide("Five Sources of Customer Heterogeneity <span class=\"title-part\">Part 2</span>", `
         <div class="source-list source-list-three">
           <section class="source-item"><h2 data-editable>3. Functional needs</h2><ul class="slide-list"><li data-editable><strong>Description:</strong> Customers hire an offering to solve different practical problems.</li><li data-editable><strong>Examples:</strong> Convenience, reliability, speed, safety, and performance.</li></ul></section>
           <section class="source-item"><h2 data-editable>4. Self-identity and image</h2><ul class="slide-list"><li data-editable><strong>Description:</strong> Choices express identity or signal membership in a social group.</li><li data-editable><strong>Examples:</strong> Style, status, sustainability values, and professional identity.</li></ul></section>

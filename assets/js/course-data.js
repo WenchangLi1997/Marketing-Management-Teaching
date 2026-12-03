@@ -16,7 +16,14 @@ window.courseData = {
           { label: "Web", url: "./materials/slides/week-01-introduction.html" },
           { label: "PDF", url: "./materials/slides/week-01-introduction.pdf" },
         ],
+        data: [
+          { label: "Customer satisfaction survey (Excel)", url: "./materials/data/Mini-Example%20Data%20Regression%20Demo%20Satisfaction.xlsx" },
+        ],
+        code: [
+          { label: "Customer satisfaction lab notebook", url: "./materials/code/Week_01_Customer_Satisfaction_Lab.ipynb" },
+        ],
         other: [
+          { label: "Executed customer satisfaction notebook", url: "./materials/code/Week_01_Customer_Satisfaction_Lab.html" },
           { label: "Introduction to Python", url: "https://colab.research.google.com/github/saigerutherford/introduction-to-python/blob/master/introduction-to-python.ipynb" },
           { label: "Jupyter Notebook and pandas", url: "https://colab.research.google.com/github/UI-Deloitte-business-analytics-center/notebooks/blob/main/analytics-open-learning/01-introduction-to-jupyter-and-pandas.ipynb" },
           { label: "Introduction to Google Colab", url: "https://colab.research.google.com/notebook#scrollTo=P-H6Lw1vyNNd" },

@@ -281,58 +281,81 @@
     ),
     slide(
       "OPTIONAL · 20-MINUTE LAB",
-      "Python: your first evidence-based marketing question.",
-      "If syllabus questions take longer, end here and use this as Week 2 prework.",
-      `<div class="lab-question"><p>A B2B supplier has 575 customer survey responses.</p><strong>Which experience dimension should management investigate first?</strong></div>`
+      "From a customer survey to a marketing decision",
+      "A short, guided exercise using Python in Google Colab.",
+      `<div class="lab-roadmap">
+        <section><b>01</b><strong>Inspect</strong><span>Open the survey workbook and understand the variables.</span><small>5 min</small></section>
+        <section><b>02</b><strong>Compare</strong><span>Summarize three customer experience ratings.</span><small>10 min</small></section>
+        <section><b>03</b><strong>Decide</strong><span>Turn a descriptive result into a testable recommendation.</span><small>5 min</small></section>
+      </div><p class="lab-footnote">The workbook and notebook are linked on the course homepage.</p>`
+    ),
+    slide(
+      "OPTIONAL · 20-MINUTE LAB",
+      "Which part of the customer experience deserves attention?",
+      "A B2B supplier surveyed 575 customers about their experience.",
+      `<div class="lab-case-layout">
+        <div class="lab-question"><p>Management wants to improve customer satisfaction, but it cannot act on every issue at once.</p><strong>Which experience dimension should it investigate first?</strong></div>
+        <div class="lab-variables"><h2>THE SURVEY</h2><p>Respondents rated product/service quality, the sales/bidding process, and price/billing on a 1–7 scale.</p><p>The workbook also records overall satisfaction and two additional respondent measures.</p><small>Unit of analysis: one customer response</small></div>
+      </div>`
     ),
     slide(
       "OPTIONAL LAB · SETUP",
       "How we will work in Python",
       "Python is the language; Jupyter Notebook is the document; Google Colab runs it in a browser.",
       `<div class="notebook-grid">
-        <section><h2>PYTHON</h2><p>The language we use for data analysis.</p><a contenteditable="false" href="https://colab.research.google.com/github/saigerutherford/introduction-to-python/blob/master/introduction-to-python.ipynb" target="_blank" rel="noopener noreferrer">Introduction to Python ↗</a></section>
-        <section><h2>JUPYTER NOTEBOOK</h2><p>A document that combines Python code, output, and notes—not a language.</p><a contenteditable="false" href="https://colab.research.google.com/github/UI-Deloitte-business-analytics-center/notebooks/blob/main/analytics-open-learning/01-introduction-to-jupyter-and-pandas.ipynb" target="_blank" rel="noopener noreferrer">Jupyter and pandas ↗</a></section>
-        <section><h2>GOOGLE COLAB</h2><p>A browser-based environment for running and sharing notebooks.</p><a contenteditable="false" href="https://colab.research.google.com/notebook#scrollTo=P-H6Lw1vyNNd" target="_blank" rel="noopener noreferrer">Introduction to Colab ↗</a></section>
-      </div>`
+        <section><h2>PYTHON</h2><p>The programming language. We use <em>pandas</em> to read and summarize the Excel file.</p></section>
+        <section><h2>JUPYTER NOTEBOOK</h2><p>The editable document that combines code, explanations, and results.</p><a contenteditable="false" href="../../materials/code/Week_01_Customer_Satisfaction_Lab.ipynb" download>Download the lab notebook ↓</a></section>
+        <section><h2>GOOGLE COLAB</h2><p>A browser environment for running the notebook without a local Python setup.</p><a contenteditable="false" href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer">Open Google Colab ↗</a></section>
+      </div><p class="lab-footnote">In Colab: File → Upload notebook, then upload the Excel workbook when prompted.</p>`
     ),
     slide(
       "PYTHON · STEP 1",
-      "Open a notebook in Google Colab and inspect the survey data.",
-      "Python reads the workbook; the notebook keeps code and output together.",
+      "Load the workbook and inspect the data",
+      "The Data sheet has 575 responses and 7 columns. The Labels sheet explains the variable names.",
       `<div class="python-import-layout">
         <ol>
-          <li><span>1</span>Open or create a notebook in Colab</li>
-          <li><span>2</span>Upload the instructor’s survey workbook</li>
-          <li><span>3</span>Read its “Data” sheet with pandas</li>
-          <li><span>4</span>Inspect the first rows and column names</li>
+          <li><span>1</span>Open the lab notebook in Colab</li>
+          <li><span>2</span>Upload the Excel workbook</li>
+          <li><span>3</span>Read the “Data” sheet</li>
+          <li><span>4</span>Check rows, columns, and missing data</li>
         </ol>
-        <div class="notebook-cell"><span>COLAB · PYTHON CELL</span><pre><code>from google.colab import files
-import pandas as pd
+        <div class="notebook-cell"><span>PYTHON · SIMPLIFIED VERSION OF THE LAB CODE</span><pre><code>import pandas as pd
 
-uploaded = files.upload()
-df = pd.read_excel(next(iter(uploaded)), sheet_name="Data")
-df.head()</code></pre><small>Use the survey workbook supplied in class.</small></div>
+df = pd.read_excel(
+    "Mini-Example Data Regression Demo Satisfaction.xlsx",
+    sheet_name="Data"
+)
+df.shape  # (575, 7)
+df.head()</code></pre><small>Colab prompts you to upload the workbook if it is not already present.</small></div>
       </div>`
     ),
     slide(
       "PYTHON · STEP 2",
-      "Run descriptive statistics. What stands out?",
-      "In Colab, use pandas to compare mean ratings across survey dimensions.",
-      `<div class="score-bars">
-        <section><span>Product/service quality</span><i><b style="--score:75.7%"></b></i><strong>5.30 / 7</strong></section>
-        <section><span>Sales/bidding process</span><i><b style="--score:74.9%"></b></i><strong>5.24 / 7</strong></section>
-        <section class="lowest"><span>Price/billing</span><i><b style="--score:70.4%"></b></i><strong>4.93 / 7</strong></section>
-      </div><div class="python-analysis-cell"><span>PYTHON CELL · MATCH COLUMN NAMES TO THE WORKBOOK</span><code>df[["Product/service quality", "Sales/bidding process", "Price/billing"]].mean()</code></div><p class="discussion-line">Does the lowest score automatically imply “cut prices”?</p>`
+      "Compare the three experience ratings",
+      "These are the notebook’s actual mean ratings, out of 7.",
+      `<div class="lab-results-layout">
+        <figure><img src="../../assets/images/week-01/customer-satisfaction-means.png" alt="Bar chart: product/service quality 5.30, sales/bidding process 5.24, price/billing 4.93 out of 7"><figcaption>Output from the supplied lab notebook</figcaption></figure>
+        <aside><span>THE PYTHON STEP</span><code>df[["PSQUAL", "BID", "PRICE"]].mean()</code><p><strong>What stands out?</strong><br>Price/billing is the lowest-rated dimension at 4.93 / 7.</p><p>The gap from product/service quality is <strong>0.37 points</strong>.</p></aside>
+      </div>`
     ),
     slide(
       "PYTHON · STEP 3",
-      "Turning an output into a recommendation.",
-      "",
+      "From a descriptive result to a decision",
+      "The lowest mean identifies a question to investigate; it does not establish the best intervention.",
       `<div class="recommendation-list">
-        <section><strong>OBSERVATION</strong><p>Price/billing is rated lower than two other experience dimensions.</p></section>
-        <section><strong>HYPOTHESIS</strong><p>Something in pricing, billing, or perceived fairness warrants investigation.</p></section>
-        <section><strong>NEXT EVIDENCE</strong><p>Importance, segment differences, customer comments, economic impact.</p></section>
-        <section><strong>ACTION</strong><p>Investigate before choosing an intervention.</p></section>
+        <section><strong>OBSERVATION</strong><p>Price/billing scores 4.93 / 7, below the other two dimensions but above the neutral midpoint of 4.</p></section>
+        <section><strong>HYPOTHESIS</strong><p>Customers may object to the price, billing process, or perceived fairness; the mean alone cannot tell us which.</p></section>
+        <section><strong>NEXT EVIDENCE</strong><p>Examine comments, segments, and links with overall satisfaction; test which issue is most important to customers.</p></section>
+        <section><strong>ACTION</strong><p>Investigate the price/billing experience before deciding whether to change prices or the service process.</p></section>
+      </div><p class="lab-caution">Descriptive differences are not causal effects or proof that a price cut would help.</p>`
+    ),
+    slide(
+      "OPTIONAL · GO FURTHER",
+      "Averages can hide differences among customers",
+      "The same notebook also shows the share of customers in each rating group.",
+      `<div class="lab-results-layout lab-distribution-layout">
+        <figure><img src="../../assets/images/week-01/customer-satisfaction-distribution.png" alt="Stacked chart showing dissatisfied, neutral and satisfied shares for three experience dimensions"><figcaption>Output from the optional notebook extension</figcaption></figure>
+        <aside><span>DISCUSSION</span><p><strong>15.7%</strong> rate price/billing 1–3, compared with <strong>9.7%</strong> for the sales/bidding process.</p><p>Which customer groups are dissatisfied, and what specifically happened to them?</p><p class="small-note">This grouping describes the sample; it does not identify why customers gave those ratings.</p></aside>
       </div>`
     ),
     slide(

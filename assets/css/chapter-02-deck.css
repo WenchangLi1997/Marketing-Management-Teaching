@@ -324,8 +324,11 @@ body {
 .case-images img, .hero-photo img { display: block; width: 100%; height: 142px; object-fit: cover; }
 .case-images figcaption, .hero-photo figcaption { margin-top: 3px; color: var(--muted); font-size: 11px; text-align: center; }
 .retail-images { grid-template-rows: 1fr 1fr; }
+.retail-images figure { position: relative; }
+.retail-images img { height: 150px; object-fit: contain; background: #f3f5f6; }
+.retail-brand { position: absolute; top: 8px; left: 10px; padding: 3px 8px; color: #173f63; background: rgba(255, 255, 255, .95); border-left: 3px solid var(--red); font-size: 16px; font-weight: 700; line-height: 1; }
 .hearing-case { grid-template-columns: 1.12fr 0.88fr; }
-.hearing-case .hero-photo img { height: 285px; object-position: center; }
+.hearing-case .hero-photo img { height: 300px; object-fit: contain; object-position: center; background: #f3f5f6; }
 
 .timeline { display: grid; gap: 16px; }
 .timeline > div { display: grid; grid-template-columns: 62px 1fr; gap: 12px; align-items: start; }
@@ -337,10 +340,10 @@ body {
 .source-item { padding: 0 0 16px 18px; border-left: 3px solid var(--teal); }
 .source-item .slide-list li { margin-bottom: 6px; }
 
-.split-title-slide .custom-title { max-width: 620px; margin-bottom: 14px; font-size: 32px; line-height: .96; }
-.split-title-slide .title-part { display: inline-block; margin-top: 5px; color: var(--teal); font-size: 25px; }
+.split-title-slide .custom-title { max-width: 876px; margin-bottom: 14px; font-size: 28px; line-height: 1.05; white-space: nowrap; }
+.split-title-slide .title-part { display: inline; margin-left: 8px; color: var(--teal); font-size: 23px; }
 
-.assumption-source-slide .custom-title { max-width: 630px; margin-bottom: 13px; font-size: 31px; }
+.assumption-source-slide .custom-title { max-width: 876px; margin-bottom: 18px; font-size: 27px; white-space: nowrap; }
 .assumption-source-layout { display: grid; grid-template-rows: 1fr auto; gap: 10px; height: 383px; }
 .assumption-source-list { font-size: 15.5px; line-height: 1.14; }
 .assumption-source-list > li { margin-bottom: 8px; }
@@ -624,7 +627,7 @@ body {
 .customer-structure-images img { display: block; width: 100%; height: 210px; object-fit: contain; }
 .customer-structure-images figcaption { color: #143f62; font-size: 14px; font-weight: 700; text-align: center; }
 
-.source-chart-slide .custom-title { max-width: 620px; margin-bottom: 4px; font-size: 27px; line-height: 1; white-space: normal; }
+.source-chart-slide .custom-title { max-width: 876px; margin-bottom: 4px; font-size: 26px; line-height: 1; white-space: nowrap; }
 .fortune-growth-figure { height: 362px; margin: 0; }
 .fortune-growth-figure img { display: block; width: 100%; height: 100%; object-fit: contain; }
 
@@ -634,7 +637,7 @@ body {
 .original-slide-crop::before { position: absolute; z-index: 1; top: 0; right: 0; left: 0; height: 26px; background: #fff; content: ""; }
 .original-slide-crop img { display: block; width: 100%; height: auto; transform: translateY(-84px); }
 .customer-payoff-crop { height: 400px; }
-.dynamic-effects-slide .custom-title { max-width: 620px; font-size: 27px; line-height: 1; white-space: normal; }
+.dynamic-effects-slide .custom-title { max-width: 876px; font-size: 25px; line-height: 1; white-space: nowrap; }
 .dynamic-effects-crop img { transform: translateY(-82px); }
 
 .mba-stp-summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 19px; height: 330px; }
@@ -698,6 +701,27 @@ body {
 .agenda-four section:nth-child(4) { top: 246px; }
 .agenda-four section > span { font-size: 24px; }
 .agenda-four h2 { font-size: 23px; }
+
+/* Week 2 opening follows the Week 1 cover and timed session plan. */
+.week2-cover { position: relative; width: 100%; height: 100%; padding: 58px 66px 54px; overflow: hidden; }
+.week2-cover-kicker { margin: 0; color: var(--teal); font-size: 13px; font-weight: 700; letter-spacing: .08em; }
+.week2-cover h1 { margin: 38px 0 0; color: #102c42; font-size: 49px; font-weight: 600; line-height: 1.02; }
+.week2-cover-subtitle { margin: 26px 0 0; color: #173f63; font-size: 15px; letter-spacing: .025em; }
+.week2-cover-author { position: absolute; bottom: 80px; left: 66px; margin: 0; color: var(--ink); font-size: 15px; }
+.week2-cover-segments { position: absolute; right: 80px; bottom: 81px; display: flex; gap: 13px; align-items: center; }
+.week2-cover-segments span { width: 28px; height: 28px; border: 4px solid #173f63; border-radius: 50%; background: #fff; }
+.week2-cover-segments span:nth-child(2) { width: 40px; height: 40px; border-color: var(--red); }
+.week2-cover-segments span:nth-child(3) { border-color: var(--teal); }
+
+.week2-agenda-layout { width: 100%; height: 100%; padding: 29px 52px 46px; overflow: hidden; }
+.week2-agenda-kicker { margin: 0 0 7px; color: var(--teal); font-size: 11px; font-weight: 700; letter-spacing: .09em; }
+.week2-agenda-layout h1 { margin: 0; padding-bottom: 13px; border-bottom: 2px solid var(--red); color: #102c42; font-size: 31px; font-weight: 600; line-height: 1.04; }
+.week2-agenda-subtitle { margin: 7px 0 0; color: var(--muted); font-size: 15px; }
+.week2-session-plan { display: grid; gap: 8px; margin-top: 21px; }
+.week2-session-plan section { display: grid; grid-template-columns: 90px 1fr; align-items: center; min-height: 57px; padding: 8px 18px; background: #f3f5f6; }
+.week2-session-plan time { color: var(--teal); font-size: 17px; font-weight: 700; }
+.week2-session-plan h2 { margin: 0 0 2px; color: #102c42; font-size: 17px; }
+.week2-session-plan p { margin: 0; color: var(--muted); font-size: 14px; }
 
 .week3-cover { position: relative; width: 100%; height: 100%; padding: 72px 72px 58px; overflow: hidden; }
 .week3-cover::before { content: ""; position: absolute; top: 64px; bottom: 64px; left: 38px; width: 6px; background: var(--red); }
