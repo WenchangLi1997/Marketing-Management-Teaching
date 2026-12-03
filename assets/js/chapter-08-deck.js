@@ -5,6 +5,7 @@
   const source = new Map(window.chapter8Content.slides.map(slide => [String(slide.number), slide]));
   const revisions = window.chapter8Revisions || {};
   const fontStack = '"Garamond", "EB Garamond", Georgia, serif';
+  const horizontalScale = 960 / 720;
   const slideKeys = deck.dataset.slides.split(",").flatMap(rawPart => {
     const part = rawPart.trim();
     const range = part.match(/^(\d+)-(\d+)$/);
@@ -27,9 +28,9 @@
 
   function position(element, shape) {
     Object.assign(element.style, {
-      left: `${shape.x}px`,
+      left: `${shape.x * horizontalScale}px`,
       top: `${shape.y}px`,
-      width: `${shape.w}px`,
+      width: `${shape.w * horizontalScale}px`,
       height: `${shape.h}px`
     });
     if (shape.rotation) element.style.transform = `rotate(${shape.rotation}deg)`;
@@ -172,14 +173,14 @@
         box.className = "ocr-text";
         box.contentEditable = "true";
         box.spellcheck = false;
-        box.dataset.targetWidth = line.w + 1;
+        box.dataset.targetWidth = (line.w + 1) * horizontalScale;
         const span = document.createElement("span");
         span.textContent = smartPunctuation(line.text);
         box.append(span);
         Object.assign(box.style, {
-          left: `${line.x - 2}px`,
+          left: `${(line.x - 2) * horizontalScale}px`,
           top: `${line.y - 2}px`,
-          width: `${line.w + 5}px`,
+          width: `${(line.w + 5) * horizontalScale}px`,
           height: `${line.h + 5}px`,
           backgroundColor: line.bg,
           color: line.fg,
@@ -259,7 +260,7 @@
   });
 
   function scale() {
-    const factor = Math.min(innerWidth / 720, innerHeight / 540);
+    const factor = Math.min(innerWidth / 960, innerHeight / 540);
     deck.querySelectorAll(".ppt-canvas").forEach(element => {
       element.style.transform = `scale(${factor})`;
     });

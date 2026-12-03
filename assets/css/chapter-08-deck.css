@@ -34,7 +34,7 @@ body {
 .ppt-canvas {
   position: relative;
   flex: none;
-  width: 720px;
+  width: 960px;
   height: 540px;
   overflow: hidden;
   transform-origin: center;
@@ -111,8 +111,10 @@ body {
 
 .ppt-image {
   display: block;
-  object-fit: fill;
+  object-fit: contain;
 }
+
+.full-bleed-image { object-fit: cover; }
 
 .dominant-image {
   filter: saturate(0.9) contrast(0.98);
@@ -135,9 +137,9 @@ body {
 .cover { background: #fff; }
 
 .cover .cover-title {
-  left: 72px !important;
+  left: 96px !important;
   top: 128px !important;
-  width: 580px !important;
+  width: 773px !important;
   height: 126px !important;
   color: #111;
 }
@@ -150,9 +152,9 @@ body {
 }
 
 .cover .cover-subtitle {
-  left: 76px !important;
+  left: 101px !important;
   top: 292px !important;
-  width: 568px !important;
+  width: 757px !important;
   height: 108px !important;
   color: var(--teal);
 }
@@ -164,7 +166,7 @@ body {
   z-index: 40;
   top: 0;
   right: 0;
-  width: 112px;
+  width: 150px;
   height: 96px;
   background: #fff;
 }
@@ -226,7 +228,7 @@ body {
 }
 
 .custom-title {
-  max-width: 650px;
+  max-width: 876px;
   margin: 0 0 22px;
   color: var(--ink);
   font-size: 34px;
@@ -704,12 +706,12 @@ body {
 }
 
 @media print {
-  @page { size: 7.5in 5.625in; margin: 0; }
+  @page { size: 10in 5.625in; margin: 0; }
   html { scroll-snap-type: none; }
-  body { width: 720px; }
+  body { width: 960px; }
   .slide {
     display: block;
-    width: 720px;
+    width: 960px;
     height: 540px;
     page-break-after: always;
     break-after: page;
