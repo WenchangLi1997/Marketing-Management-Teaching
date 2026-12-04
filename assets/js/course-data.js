@@ -35,11 +35,17 @@ window.courseData = {
       date: "18-Jan-2027",
       title: "Principle 1 · Part 1: Customer heterogeneity",
       description:
-        "Customer heterogeneity, the evolution of approaches for managing it, and the STP and customer-centric approaches. Updated cases include Macy’s versus TJ Maxx, the U.S. OTC hearing-aid market, Spotify, an MBA program, and Sainsbury’s.",
+        "Customer heterogeneity, the evolution of approaches for managing it, and the STP and customer-centric approaches. Cases include Macy’s versus TJ Maxx, the U.S. OTC hearing-aid market, Spotify, DentMax, and Sainsbury’s.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-02-segmentation.html" },
           { label: "PDF", url: "./materials/slides/week-02-segmentation.pdf" },
+        ],
+        data: [
+          { label: "DentMax case dataset (Excel)", url: "./materials/data/DENTMAX%20Case%20Data%20Set.xlsx" },
+        ],
+        code: [
+          { label: "DentMax factor, cluster, and classification notebook", url: "./materials/code/Week_02_DentMax_Factor_Cluster_Classification.ipynb" },
         ],
       },
     },

@@ -14,6 +14,15 @@
       ${items.map((item, index) => `<section class="${index === activeIndex ? "active" : ""}"><span>${String(index + 1).padStart(2, "0")}</span><div><h2 data-editable>${item}</h2></div></section>`).join("")}
     </div>
   `, "agenda-slide");
+  const sectionAgenda = (title, subtitle, items, activeIndex = -1) => `
+    <article class="section-agenda">
+      <p class="section-agenda-kicker" data-editable>AGENDA</p>
+      <h1 data-editable>${title}</h1>
+      <p class="section-agenda-subtitle" data-editable>${subtitle}</p>
+      <ol class="section-agenda-list">
+        ${items.map((item, index) => `<li class="${index === activeIndex ? "active" : ""}"><span>${String(index + 1).padStart(2, "0")}</span><strong data-editable>${item}</strong></li>`).join("")}
+      </ol>
+    </article>`;
   const week2AgendaItems = ["Introduction", "Approaches and Cases", "Takeaways"];
 
   window.chapter2Revisions = {
@@ -37,9 +46,8 @@
           <div class="week2-session-plan">
             <section><time>00–35</time><div><h2 data-editable>INTRODUCTION</h2><p data-editable>Sources of heterogeneity and latent customer needs</p></div></section>
             <section><time>35–95</time><div><h2 data-editable>APPROACHES AND CASES</h2><p data-editable>From mass marketing to STP; the MBA case</p></div></section>
-            <section><time>95–115</time><div><h2 data-editable>BREAK</h2><p data-editable>20 minutes</p></div></section>
-            <section><time>115–160</time><div><h2 data-editable>APPROACHES AND CASES</h2><p data-editable>Targeting, positioning, and customer centricity</p></div></section>
-            <section><time>160–170</time><div><h2 data-editable>TAKEAWAYS</h2><p data-editable>What to carry into next week’s framework</p></div></section>
+            <section><time>95–155</time><div><h2 data-editable>APPROACHES AND CASES</h2><p data-editable>Targeting, positioning, and customer centricity</p></div></section>
+            <section><time>155–170</time><div><h2 data-editable>TAKEAWAYS</h2><p data-editable>What to carry into next week’s framework</p></div></section>
           </div>
         </article>`
     },
@@ -47,8 +55,12 @@
       html: agenda(week2AgendaItems, 1)
     },
     "week2-agenda-approaches": {
-      pageNumber: "11",
-      html: agenda(week2AgendaItems, 1)
+      pageNumber: "10",
+      html: sectionAgenda("Approaches and Cases", "Three ways to understand and serve different customers.", [
+        "Evolution of Approaches for Managing Customer Heterogeneity",
+        "Segmenting, Targeting, and Positioning (STP) Approach",
+        "Customer-Centric Approach"
+      ])
     },
     "4": {
       html: slide("Example: Macy’s vs. TJ Maxx (US)", `
@@ -433,18 +445,28 @@
     "week3-title": {
       pageNumber: "1",
       html: `
-        <article class="week3-cover">
-          <p class="week-label" data-editable>Marketing Principle #1</p>
+        <article class="week2-cover">
+          <p class="week2-cover-kicker" data-editable>WEEK 3 · MARKETING PRINCIPLE #1</p>
           <h1 data-editable>All Customers Differ</h1>
-          <div class="cover-arrow" aria-hidden="true">→</div>
-          <h2 data-editable>Managing Customer Heterogeneity</h2>
-          <p class="week3-subtitle" data-editable>Week 3</p>
-          <p class="week3-author" data-editable>Yixing Chen</p>
+          <p class="week2-cover-subtitle" data-editable>MANAGING CUSTOMER HETEROGENEITY</p>
+          <div class="week2-cover-segments" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p class="week2-cover-author" data-editable>Yixing Chen &nbsp;|&nbsp; Associate Professor of Marketing</p>
         </article>`
     },
     "week3-agenda": {
       pageNumber: "2",
-      html: agenda(["Framework", "Case Workshop", "AI Frontier", "Takeaways"], 0)
+      html: `
+        <article class="week2-agenda-layout">
+          <p class="week2-agenda-kicker" data-editable>AGENDA · 170-MINUTE PLAN, FLEXIBLE</p>
+          <h1 data-editable>First: the framework. Then: apply and extend it.</h1>
+          <p class="week2-agenda-subtitle" data-editable>Framework, case workshop, AI Frontier, and takeaways.</p>
+          <div class="week2-session-plan">
+            <section><time>00–40</time><div><h2 data-editable>FRAMEWORK</h2><p data-editable>Inputs, outputs, and the process for managing customer heterogeneity</p></div></section>
+            <section><time>40–115</time><div><h2 data-editable>CASE WORKSHOP</h2><p data-editable>Explore the INSEAD Boats data and factor analysis in SPSS</p></div></section>
+            <section><time>115–155</time><div><h2 data-editable>AI FRONTIER</h2><p data-editable>Semantic clustering of Amazon Fine Food Reviews</p></div></section>
+            <section><time>155–170</time><div><h2 data-editable>TAKEAWAYS</h2><p data-editable>Connect framework, workshop, and text embeddings</p></div></section>
+          </div>
+        </article>`
     },
     "53": {
       pageNumber: "3",
@@ -452,7 +474,16 @@
         <figure class="source-middle-crop framework-overview-crop"><img src="../../assets/images/chapter-02-elements/slide-53-original-full-v1.png" alt="Original Chapt 2 framework showing inputs, approaches and processes, and STP outputs"></figure>
       `, "source-screenshot-slide compact-title-slide")
     },
-    "54": { pageNumber: "4" },
+    "54": {
+      pageNumber: "4",
+      html: slide("Inputs to the Managing Customer Heterogeneity Framework", `
+        <div class="framework-input-list">
+          <section><span>01</span><div><h2 data-editable>All potential customers</h2><p data-editable>Needs, desires, and preferences across customers in an industry, region, segment, or product category.</p></div></section>
+          <section><span>02</span><div><h2 data-editable>Your company</h2><p data-editable>Inventory the firm’s strengths, weaknesses, opportunities, and threats (SWOT).</p></div></section>
+          <section><span>03</span><div><h2 data-editable>Your competitors</h2><p data-editable>Inventory competitors’ strengths, weaknesses, opportunities, and threats (SWOT).</p></div></section>
+        </div>
+      `, "framework-input-slide")
+    },
     "55": {
       pageNumber: "5",
       html: slide("SWOT and 3C Analyses", `
@@ -483,12 +514,12 @@
     "64": {
       pageNumber: "11",
       html: slide("Example of Managing Customer Heterogeneity", `
-        <figure class="source-middle-crop framework-example-crop"><img src="../../assets/images/chapter-02-elements/slide-64-original-full-v1.png" alt="Original Chapt 2 example illustrating segmenting, targeting, and positioning for athletic wear customers"></figure>
+        <figure class="source-middle-crop framework-example-crop"><img src="../../assets/images/chapter-02-elements/slide-64-object-02.png" alt="Original Chapt 2 complete diagram illustrating segmenting, targeting, and positioning for athletic wear customers"></figure>
       `, "source-screenshot-slide compact-title-slide")
     },
     "week3-agenda-case": {
       pageNumber: "12",
-      html: agenda(["Framework", "Case Workshop", "AI Frontier", "Takeaways"], 1)
+      html: sectionAgenda("Case Workshop", "Apply the framework to the INSEAD Boats survey.", ["Framework", "Case Workshop", "AI Frontier", "Takeaways"], 1)
     },
     "boats-case": {
       pageNumber: "13",
@@ -560,7 +591,7 @@
     },
     "week3-agenda-ai": {
       pageNumber: "20",
-      html: agenda(["Framework", "Case Workshop", "AI Frontier", "Takeaways"], 2)
+      html: sectionAgenda("AI Frontier", "Extend segmentation from survey ratings to customer language.", ["Framework", "Case Workshop", "AI Frontier", "Takeaways"], 2)
     },
     "ai-intuition": {
       pageNumber: "21",
