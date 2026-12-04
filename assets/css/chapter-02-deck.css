@@ -307,6 +307,7 @@ body {
   font-size: 10px;
   line-height: 1.15;
 }
+.slide-source a { color: #173f63; }
 
 .discussion-question {
   margin-top: 16px !important;
@@ -325,10 +326,9 @@ body {
 .case-images figcaption, .hero-photo figcaption { margin-top: 3px; color: var(--muted); font-size: 11px; text-align: center; }
 .retail-images { grid-template-rows: 1fr 1fr; }
 .retail-images figure { position: relative; }
-.retail-images img { height: 150px; object-fit: contain; background: #f3f5f6; }
-.retail-brand { position: absolute; top: 8px; left: 10px; padding: 3px 8px; color: #173f63; background: rgba(255, 255, 255, .95); border-left: 3px solid var(--red); font-size: 16px; font-weight: 700; line-height: 1; }
+.retail-images img { height: 170px; object-fit: contain; }
 .hearing-case { grid-template-columns: 1.12fr 0.88fr; }
-.hearing-case .hero-photo img { height: 300px; object-fit: contain; object-position: center; background: #f3f5f6; }
+.hearing-case .hero-photo img { width: auto; max-width: 100%; height: 300px; margin: 0 auto; object-fit: contain; }
 
 .timeline { display: grid; gap: 16px; }
 .timeline > div { display: grid; grid-template-columns: 62px 1fr; gap: 12px; align-items: start; }
@@ -340,15 +340,24 @@ body {
 .source-item { padding: 0 0 16px 18px; border-left: 3px solid var(--teal); }
 .source-item .slide-list li { margin-bottom: 6px; }
 
+.source-five-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.source-five-grid section { grid-column: span 2; min-height: 175px; padding: 16px 17px; border-top: 4px solid #173f63; background: #f3f5f6; }
+.source-five-grid section:nth-child(2), .source-five-grid section:nth-child(5) { border-color: var(--teal); }
+.source-five-grid section:nth-child(3) { border-color: var(--red); }
+.source-five-grid section:nth-child(4), .source-five-grid section:nth-child(5) { grid-column: span 3; }
+.source-five-grid h2 { margin: 0 0 12px; color: #173f63; font-size: 18px; line-height: 1.08; }
+.source-five-grid p { margin: 0 0 8px; font-size: 14.5px; line-height: 1.16; }
+.source-five-grid p:last-child { margin-bottom: 0; }
+
 .split-title-slide .custom-title { max-width: 876px; margin-bottom: 14px; font-size: 28px; line-height: 1.05; white-space: nowrap; }
 .split-title-slide .title-part { display: inline; margin-left: 8px; color: var(--teal); font-size: 23px; }
 
 .assumption-source-slide .custom-title { max-width: 876px; margin-bottom: 18px; font-size: 27px; white-space: nowrap; }
 .assumption-source-layout { display: grid; grid-template-rows: 1fr auto; gap: 10px; height: 383px; }
-.assumption-source-list { font-size: 15.5px; line-height: 1.14; }
+.assumption-source-list { font-size: 18px; line-height: 1.16; }
 .assumption-source-list > li { margin-bottom: 8px; }
 .assumption-source-list ul { margin-top: 4px; padding-left: 8px; }
-.assumption-source-list ul li { margin-bottom: 4px; padding-left: 30px; font-size: 14.5px; }
+.assumption-source-list ul li { margin-bottom: 5px; padding-left: 30px; font-size: 16px; }
 .assumption-source-list ul li::before { left: 5px; }
 .marketing-principle { display: flex; min-height: 76px; align-items: center; justify-content: center; padding: 12px 22px; border-radius: 12px; color: #fff; background: #163f63; text-align: center; font-size: 19px; line-height: 1.16; }
 
@@ -929,6 +938,11 @@ body {
 .homework-case { max-width: 610px; margin: 12px auto 0; }
 .homework-case h2 { margin-top: 18px; }
 .homework-slide::before { content: "HOMEWORK WORKSHOP"; position: absolute; z-index: 85; top: 16px; right: 18px; color: var(--teal); font: 700 10px/1 var(--font); letter-spacing: .1em; }
+
+/* The Week 2 title rule sits a fixed distance below the final text line. */
+#deck[data-week="2"] .custom-layout .custom-title { position: relative; margin-bottom: 18px; box-shadow: none; }
+#deck[data-week="2"] .custom-layout .custom-title::after { position: absolute; top: calc(100% + 12px); left: 0; width: 876px; border-bottom: 2px solid var(--red); content: ""; pointer-events: none; }
+#deck[data-week="2"] .slide-title { height: auto !important; min-height: 0; padding-bottom: 13px !important; border-bottom: 2px solid var(--red) !important; box-shadow: none; overflow: visible; }
 
 @media print {
   .custom-slide { print-color-adjust: exact; -webkit-print-color-adjust: exact; }

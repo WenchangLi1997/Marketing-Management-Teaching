@@ -62,29 +62,23 @@
             <p class="discussion-question" data-editable>Why might a department store that sells almost everything fail to outperform a specialist for one customer segment?</p>
           </div>
           <div class="case-images retail-images">
-            <figure><img src="../../assets/images/cases/macys-herald-square.jpg" alt="Macy’s Herald Square exterior"><span class="retail-brand" data-editable>Macy’s</span><figcaption data-editable>Macy’s: broad assortment</figcaption></figure>
-            <figure><img src="../../assets/images/cases/tj-maxx-storefront.jpg" alt="TJ Maxx storefront"><span class="retail-brand" data-editable>TJ Maxx</span><figcaption data-editable>TJ Maxx: off-price focus</figcaption></figure>
+            <figure><img src="../../assets/images/cases/macys-storefront-sign.jpg" alt="Macy’s department store entrance with the Macy’s sign clearly visible"></figure>
+            <figure><img src="../../assets/images/cases/tj-maxx-storefront.jpg" alt="TJ Maxx storefront"></figure>
           </div>
         </div>
-        ${source("Sources: Macy’s, Inc. (2024); TJX 2025 Annual Report. Photos: Kidfly182, CC BY 4.0; Connor Williams, CC BY 2.0.")}
+        ${source("Sources: Macy’s, Inc. (2024); TJX 2025 Annual Report. Photos: <a contenteditable=\"false\" href=\"https://commons.wikimedia.org/wiki/File:Macy%27s_Storefront.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Plana96, CC BY-SA 4.0</a>; Connor Williams, CC BY 2.0.")}
       `, "case-slide")
     },
     "6": {
-      html: slide("Five Sources of Customer Heterogeneity <span class=\"title-part\">Part 1</span>", `
-        <div class="source-list">
-          <section class="source-item"><h2 data-editable>1. Individual differences</h2><ul class="slide-list"><li data-editable><strong>Description:</strong> Customers differ in enduring personal characteristics and resources.</li><li data-editable><strong>Examples:</strong> Age, income, expertise, risk tolerance, and time available.</li></ul></section>
-          <section class="source-item"><h2 data-editable>2. Life experiences</h2><ul class="slide-list"><li data-editable><strong>Description:</strong> Past events shape what customers notice, value, and avoid.</li><li data-editable><strong>Examples:</strong> Family stage, career history, culture, travel, and prior product experience.</li></ul></section>
+      html: slide("Five Sources of Customer Heterogeneity", `
+        <div class="source-five-grid">
+          <section><h2 data-editable>01 · Individual differences</h2><p data-editable><strong>Description:</strong> Enduring personal characteristics and resources.</p><p data-editable><strong>Examples:</strong> Age, income, expertise, risk tolerance, and available time.</p></section>
+          <section><h2 data-editable>02 · Life experiences</h2><p data-editable><strong>Description:</strong> Past events shape what customers notice, value, and avoid.</p><p data-editable><strong>Examples:</strong> Family stage, career history, culture, travel, and prior product experience.</p></section>
+          <section><h2 data-editable>03 · Functional needs</h2><p data-editable><strong>Description:</strong> Customers seek to solve different practical problems.</p><p data-editable><strong>Examples:</strong> Convenience, reliability, speed, safety, and performance.</p></section>
+          <section><h2 data-editable>04 · Self-identity and image</h2><p data-editable><strong>Description:</strong> Choices express identity or signal group membership.</p><p data-editable><strong>Examples:</strong> Style, status, sustainability values, and professional identity.</p></section>
+          <section><h2 data-editable>05 · Marketing activities</h2><p data-editable><strong>Description:</strong> Exposure and relationship history create different responses.</p><p data-editable><strong>Examples:</strong> Advertising, promotions, channels, loyalty programs, and sales contact.</p></section>
         </div>
-      `, "split-title-slide")
-    },
-    "7": {
-      html: slide("Five Sources of Customer Heterogeneity <span class=\"title-part\">Part 2</span>", `
-        <div class="source-list source-list-three">
-          <section class="source-item"><h2 data-editable>3. Functional needs</h2><ul class="slide-list"><li data-editable><strong>Description:</strong> Customers hire an offering to solve different practical problems.</li><li data-editable><strong>Examples:</strong> Convenience, reliability, speed, safety, and performance.</li></ul></section>
-          <section class="source-item"><h2 data-editable>4. Self-identity and image</h2><ul class="slide-list"><li data-editable><strong>Description:</strong> Choices express identity or signal membership in a social group.</li><li data-editable><strong>Examples:</strong> Style, status, sustainability values, and professional identity.</li></ul></section>
-          <section class="source-item"><h2 data-editable>5. Marketing activities</h2><ul class="slide-list"><li data-editable><strong>Description:</strong> Different exposures and relationship histories create different responses.</li><li data-editable><strong>Examples:</strong> Advertising, promotions, channels, loyalty programs, and sales contact.</li></ul></section>
-        </div>
-      `, "split-title-slide")
+      `, "source-five-slide")
     },
     "8": {
       html: slide("Customer Heterogeneity: A Fundamental Assumption of Marketing Strategy", `
@@ -118,7 +112,7 @@
             </div>
             <p class="discussion-question" data-editable>How can a regulatory change reveal previously latent segments based on price, convenience, stigma, and technology preference?</p>
           </div>
-          <figure class="hero-photo"><img src="../../assets/images/cases/airpods-hearing-aid.jpg" alt="Apple Hearing Aid Feature with AirPods Pro"><figcaption data-editable>Consumer electronics enter a regulated health category</figcaption></figure>
+          <figure class="hero-photo"><img src="../../assets/images/cases/airpods-hearing-aid.jpg" alt="Apple Hearing Aid Feature with AirPods Pro"></figure>
         </div>
         ${source("Sources: U.S. FDA OTC Hearing Aids rule (2022); FDA authorization of Apple Hearing Aid Feature (2024). Image: Apple Newsroom.")}
       `, "case-slide")
