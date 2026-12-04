@@ -235,10 +235,146 @@ predicted = classifier.predict(X_test)`)}
   revisions["27"] = {
     html: slide("From Segmentation to Targeting", `
       <div class="dentmax-transition">
-        <p class="lead" data-editable>The DentMax exercise identified four groups with different preferences and behaviors. A usable segment must be distinct, meaningful, reachable, and large or valuable enough to serve.</p>
-        <div><strong data-editable>Next decision</strong><p data-editable>Which segments should a firm prioritize, and what position should it build for them?</p></div>
-        <p data-editable>We now use a separate MBA program example to practice the targeting and positioning decisions.</p>
+        <p class="lead" data-editable>We found four DentMax segments. They differ in size, product priorities, purchase history, and attention to DentMax versus competitors.</p>
+        <div><strong data-editable>Next decision</strong><p data-editable>Which groups should DentMax protect or pursue—and where can it win credibly?</p></div>
+        <p data-editable>Segmentation describes the market. Targeting compares opportunities with the firm’s ability to serve each group.</p>
       </div>
+      ${credit}
     `, "dentmax-transition-slide")
   };
+
+  revisions["28"] = {
+    html: slide("Targeting: Which Dentists Should DentMax Serve?", `
+      <p class="dentmax-target-lead" data-editable>Targeting chooses which segments deserve resources. A large segment can still be unattractive when the firm has little chance of winning it.</p>
+      <div class="dentmax-two-panels">
+        <section><h2 data-editable>Market attractiveness</h2><p data-editable>How many dentists are in the segment? What is the economic opportunity? Are they willing to pay for the offering?</p><strong data-editable>Question: Is this group worth pursuing?</strong></section>
+        <section><h2 data-editable>Competitive strength</h2><p data-editable>Do DentMax’s quality, integration, service, and channels fit this group better than competitors’ alternatives?</p><strong data-editable>Question: Can DentMax win here?</strong></section>
+      </div>
+      <p class="dentmax-bottom-note" data-editable>The GE Matrix places these two judgments on separate axes. The following classroom scores are proxies, not precise forecasts.</p>
+      ${credit}
+    `, "dentmax-targeting-slide")
+  };
+
+  revisions["29"] = {
+    html: slide("DentMax: Four Different Targeting Prospects", `
+      <div class="dentmax-four-cards">
+        <section><span data-editable>12% of dentists</span><h2 data-editable>Loyalists</h2><p data-editable>Highest DentMax booth time; strong quality fit and established purchases.</p><strong data-editable>Protect and deepen</strong></section>
+        <section><span data-editable>22% of dentists</span><h2 data-editable>Switchables</h2><p data-editable>High historical sales, but much more time at competitor booths; value integration.</p><strong data-editable>Investigate growth</strong></section>
+        <section><span data-editable>49% of dentists</span><h2 data-editable>Generalists</h2><p data-editable>Largest group; higher price importance and weaker fit with a premium quality position.</p><strong data-editable>Be selective</strong></section>
+        <section><span data-editable>17% of dentists</span><h2 data-editable>Apathetics</h2><p data-editable>Little booth engagement, low historical sales, and very high price importance.</p><strong data-editable>Low priority</strong></section>
+      </div>
+      <p class="dentmax-bottom-note" data-editable>These are working hypotheses from segment profiles. A target decision still needs profitability and growth evidence.</p>
+      ${credit}
+    `, "dentmax-four-slide")
+  };
+
+  revisions["30"] = {
+    html: slide("DentMax: Building an Illustrative GE Matrix", `
+      <div class="dentmax-scoring">
+        <div class="dentmax-score-method">
+          <section><h2 data-editable>Attractiveness proxy</h2><p data-editable><strong>70%</strong> segment share × mean historical DentMax sales index</p><p data-editable><strong>30%</strong> lower stated price importance</p></section>
+          <section><h2 data-editable>Competitive strength proxy</h2><p data-editable><strong>70%</strong> quality and diagnostic-flexibility importance versus price importance</p><p data-editable><strong>30%</strong> DentMax share of time at the three brands’ booths</p></section>
+        </div>
+        <table aria-label="Illustrative DentMax GE scores"><thead><tr><th>Segment</th><th>Attractiveness</th><th>Strength</th></tr></thead><tbody data-editable><tr><th>Loyalists</th><td>60</td><td>100</td></tr><tr><th>Switchables</th><td>81</td><td>35</td></tr><tr><th>Generalists</th><td>50</td><td>19</td></tr><tr><th>Apathetics</th><td>0</td><td>4</td></tr></tbody></table>
+      </div>
+      <p class="dentmax-scoring-caveat" data-editable>Each component is rescaled relative to these four groups. Historical DentMax sales are not total market potential; price importance is not willingness to pay. Growth, margins, and competitor performance are missing.</p>
+      ${credit}
+    `, "dentmax-scoring-slide")
+  };
+
+  revisions["31"] = {
+    html: slide("DentMax Targeting: GE Matrix", `
+      <div class="dentmax-chart-layout">
+        <figure><img src="../../assets/images/cases/dentmax/ge-matrix.svg" alt="Illustrative DentMax GE Matrix with Loyalists, Switchables, Generalists and Apathetics"><figcaption data-editable>Bubble size shows segment share; both axis scores are classroom proxies.</figcaption></figure>
+        <div><h2 data-editable>Read the trade-offs</h2><p data-editable><strong>Loyalists:</strong> strongest DentMax position, smaller segment.</p><p data-editable><strong>Switchables:</strong> attractive pool, but weaker current position.</p><p data-editable><strong>Generalists:</strong> large, yet price sensitive and a weaker fit.</p><p class="dentmax-chart-caution" data-editable>Change the weights in the notebook to test how stable this picture is.</p></div>
+      </div>
+      ${credit}
+    `, "dentmax-chart-slide")
+  };
+
+  revisions["32"] = {
+    html: slide("DentMax: A Targeting Decision", `
+      <div class="dentmax-decision">
+        <section><span>01</span><h2 data-editable>Protect Loyalists</h2><p data-editable>Maintain the quality and diagnostic-flexibility strengths they value. Use product evidence and trusted peer or professional channels to reinforce the relationship.</p></section>
+        <section><span>02</span><h2 data-editable>Pursue Switchables selectively</h2><p data-editable>They buy substantially but spend more time with competitors. Test whether better integration, technical support, and communication can win them back profitably.</p></section>
+        <section><span>03</span><h2 data-editable>Do not chase every dentist</h2><p data-editable>Generalists and Apathetics are more price focused. A premium DentMax offer may struggle without a distinct lower-cost proposition.</p></section>
+      </div>
+      <p class="dentmax-bottom-note" data-editable>The matrix guides a discussion; final investment needs margin, acquisition cost, growth, and competitor-response estimates.</p>
+      ${credit}
+    `, "dentmax-decision-slide")
+  };
+
+  revisions["33"] = {
+    html: slide("Positioning: A Relative Place in Dentists’ Minds", `
+      <div class="dentmax-position-intro">
+        <div><h2 data-editable>A positioning choice answers</h2><ol data-editable><li><strong>For whom?</strong> Choose a target group.</li><li><strong>What benefit?</strong> Focus on a need that group values.</li><li><strong>Why DentMax?</strong> Provide evidence that it can deliver better than alternatives.</li></ol></div>
+        <div><h2 data-editable>For DentMax</h2><p data-editable>Loyalists already value its premium imaging strengths. Switchables offer a growth opportunity, but their interest in software integration and competitor booths demands a more complete promise.</p><p data-editable>Product performance, service, and communication must support the same position.</p></div>
+      </div>
+      <p class="dentmax-position-template" data-editable>For [target dentists], DentMax provides [valued benefit] because [credible proof].</p>
+      ${credit}
+    `, "dentmax-position-slide")
+  };
+
+  revisions["34"] = {
+    html: slide("DentMax: What Do Switchables Value?", `
+      <div class="dentmax-position-evidence">
+        <section><h2 data-editable>What the segment reports</h2><p data-editable>Image quality <strong>6.01 / 7</strong></p><p data-editable>Software integration <strong>6.23 / 7</strong></p><p data-editable>Price importance <strong>6.00 / 7</strong></p><p data-editable>Trust in peers <strong>6.97 / 7</strong>; Internet ads <strong>6.01 / 7</strong></p></section>
+        <section><h2 data-editable>What its behavior suggests</h2><p data-editable>Mean time at competitors’ booths: <strong>78 minutes</strong></p><p data-editable>Mean time at DentMax booth: <strong>36 minutes</strong></p><p data-editable>Switchables have the highest historical sales index, yet still investigate alternatives.</p></section>
+      </div>
+      <p class="dentmax-bottom-note" data-editable>Need ratings describe what matters to dentists. They do not reveal how dentists rate each brand on those needs.</p>
+      ${credit}
+    `, "dentmax-evidence-slide")
+  };
+
+  revisions["35"] = {
+    html: slide("Perceptual Map: A Brand-Position Proxy", `
+      <div class="dentmax-chart-layout">
+        <figure><img src="../../assets/images/cases/dentmax/brand-map.svg" alt="Three-brand positioning map based on textbook rankings for image quality and diagnostic flexibility"><figcaption data-editable>Source: textbook Table 2.5. Higher coordinates mean better third-party rank.</figcaption></figure>
+        <div><h2 data-editable>What this map shows</h2><p data-editable>DentMax ranks first for image quality and diagnostic flexibility, but third for low price.</p><p data-editable>DentMed ranks first on low price; OxyMax lies between the rivals on flexibility.</p><p class="dentmax-chart-caution" data-editable>This is an ordinal brand-position proxy, not a perceptual map estimated from the 2,300 dentists. Direct brand ratings would be needed for that.</p></div>
+      </div>
+      ${credit}
+    `, "dentmax-chart-slide")
+  };
+
+  revisions["36"] = {
+    html: slide("DentMax: Interpret the Positioning Gap", `
+      <div class="dentmax-gap">
+        <section><span>Known</span><h2 data-editable>A defensible quality position</h2><p data-editable>The case’s third-party rankings place DentMax first on image quality and diagnostic flexibility. Switchables also care about image quality.</p></section>
+        <section><span>Unverified</span><h2 data-editable>Workflow and support advantage</h2><p data-editable>Switchables rate software integration highly. The workbook does not tell us how they perceive DentMax versus rivals on integration or technical assistance.</p></section>
+        <section><span>Next evidence</span><h2 data-editable>Test before promising</h2><p data-editable>Collect brand ratings, test software compatibility and service experience, then compare whether the proposed message changes consideration.</p></section>
+      </div>
+      <p class="dentmax-bottom-note" data-editable>Do not place segment need scores on the brand map as if importance ratings and brand rankings used the same scale.</p>
+      ${credit}
+    `, "dentmax-gap-slide")
+  };
+
+  revisions["37"] = {
+    html: slide("DentMax: Positioning Statement and Actions", `
+      <div class="dentmax-position-actions">
+        <div><h2 data-editable>Proposed positioning hypothesis</h2><p data-editable>“For dentists who want precise digital diagnosis without disrupting their workflow, DentMax offers leading image quality and diagnostic flexibility, together with dependable integration and support.”</p><small data-editable>Validate the integration and support claims against actual product and competitor evidence before using this promise externally.</small></div>
+        <div>
+          <section><h2 data-editable>Offering</h2><p data-editable>Test compatibility and simplify onboarding; maintain diagnostic performance.</p></section>
+          <section><h2 data-editable>Message</h2><p data-editable>Show quality proof and workflow demonstrations, not an unsupported low-price claim.</p></section>
+          <section><h2 data-editable>Channels</h2><p data-editable>Use peer recommendations and credible digital content where Switchables look for information.</p></section>
+        </div>
+      </div>
+      ${credit}
+    `, "dentmax-actions-slide")
+  };
+
+  revisions["39"] = {
+    html: slide("DentMax: The Complete STP Process", `
+      <div class="dentmax-stp-finish">
+        <section><span>01</span><h2 data-editable>Segmenting</h2><p data-editable>Survey factors reveal four groups: Loyalists, Switchables, Generalists, and Apathetics.</p><strong data-editable>Who differs?</strong></section>
+        <section><span>02</span><h2 data-editable>Targeting</h2><p data-editable>Protect Loyalists; test a selective growth plan for Switchables. GE scores are classroom proxies.</p><strong data-editable>Whom should DentMax serve?</strong></section>
+        <section><span>03</span><h2 data-editable>Positioning</h2><p data-editable>Lead with credible imaging strengths; validate integration and service before promising them.</p><strong data-editable>Why choose DentMax?</strong></section>
+      </div>
+      <p class="dentmax-bottom-note" data-editable>Next: apply the same three questions to your own firm.</p>
+      ${credit}
+    `, "dentmax-stp-slide")
+  };
+
+  revisions["52"].html = revisions["52"].html.replace(
+    "through the MBA case", "through the DentMax case"
+  );
 })();

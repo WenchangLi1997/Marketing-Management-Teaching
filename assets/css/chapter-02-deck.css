@@ -1015,6 +1015,71 @@ body {
 .dentmax-transition > div strong { color: #16345c; font-size: 21px; }
 .dentmax-transition > div p { margin-top: 5px; font-size: 19px; }
 .dentmax-transition > p:last-child { color: #516070; font-size: 17px; }
+.dentmax-target-lead { margin: 8px 0 15px !important; font-size: 19px; line-height: 1.2; }
+.dentmax-two-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; height: 245px; }
+.dentmax-two-panels section { padding: 19px 22px; border-top: 4px solid #b33a42; background: #f6f7f9; }
+.dentmax-two-panels p { min-height: 118px; font-size: 17px; line-height: 1.22; }
+.dentmax-two-panels strong { display: block; padding-top: 9px; border-top: 1px solid #ced9e4; color: #16345c; font-size: 16px; }
+.dentmax-bottom-note { margin-top: 15px !important; padding: 10px 13px; border-left: 3px solid #b33a42; background: #edf2f7; color: #16345c; font-size: 15px; line-height: 1.2; }
+.dentmax-four-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; height: 306px; }
+.dentmax-four-cards section { display: grid; grid-template-rows: 23px 40px 1fr auto; gap: 8px; padding: 16px 15px; border-top: 4px solid #b33a42; background: #f6f7f9; }
+.dentmax-four-cards span { color: #b33a42; font-size: 14px; font-weight: 700; }
+.dentmax-four-cards h2 { margin: 0; font-size: 20px; }
+.dentmax-four-cards p { font-size: 15px; line-height: 1.18; }
+.dentmax-four-cards strong { padding-top: 8px; border-top: 1px solid #ced9e4; color: #16345c; font-size: 14px; }
+.dentmax-scoring { display: grid; grid-template-columns: 1.25fr .75fr; gap: 20px; height: 294px; }
+.dentmax-score-method { display: grid; grid-template-rows: 1fr 1fr; gap: 11px; }
+.dentmax-score-method section { padding: 13px 16px; border-left: 4px solid #b33a42; background: #f6f7f9; }
+.dentmax-score-method h2 { margin-bottom: 7px; font-size: 18px; }
+.dentmax-score-method p { margin-top: 5px; font-size: 15px; line-height: 1.16; }
+.dentmax-scoring table { width: 100%; height: 100%; border-collapse: collapse; font-size: 15px; }
+.dentmax-scoring th, .dentmax-scoring td { padding: 7px 8px; border-bottom: 1px solid #d5dfe9; text-align: center; }
+.dentmax-scoring th:first-child { text-align: left; }
+.dentmax-scoring thead th { color: #fff; background: #16345c; font-size: 14px; }
+.dentmax-scoring tbody tr:nth-child(even) { background: #f3f6f9; }
+.dentmax-scoring-caveat { margin-top: 11px !important; color: #516070; font-size: 12.5px; line-height: 1.2; }
+.dentmax-chart-layout { display: grid; grid-template-columns: 1.55fr .65fr; gap: 15px; height: 350px; }
+.dentmax-chart-layout figure { display: grid; grid-template-rows: minmax(0, 1fr) auto; align-items: center; min-width: 0; margin: 0; }
+.dentmax-chart-layout img { display: block; width: 100%; max-height: 325px; object-fit: contain; }
+.dentmax-chart-layout figcaption { color: #516070; text-align: center; font-size: 11px; }
+.dentmax-chart-layout > div { padding: 13px 14px; border-left: 4px solid #b33a42; background: #f6f7f9; }
+.dentmax-chart-layout > div h2 { font-size: 19px; }
+.dentmax-chart-layout > div p { margin-top: 11px; font-size: 14px; line-height: 1.2; }
+.dentmax-chart-layout > div .dentmax-chart-caution { padding-top: 10px; border-top: 1px solid #ced9e4; color: #516070; font-size: 12.5px; }
+.dentmax-decision { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; height: 294px; }
+.dentmax-decision section { padding: 18px 17px; border-top: 4px solid #b33a42; background: #f6f7f9; }
+.dentmax-decision span { color: #b33a42; font-size: 23px; }
+.dentmax-decision h2 { margin: 16px 0 10px; font-size: 19px; }
+.dentmax-decision p { font-size: 16px; line-height: 1.2; }
+.dentmax-position-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 21px; height: 275px; }
+.dentmax-position-intro > div { padding: 19px 21px; border-top: 4px solid #b33a42; background: #f6f7f9; }
+.dentmax-position-intro ol { margin: 14px 0 0; padding-left: 24px; }
+.dentmax-position-intro li { margin-bottom: 14px; font-size: 17px; line-height: 1.17; }
+.dentmax-position-intro p { margin-top: 14px; font-size: 16px; line-height: 1.2; }
+.dentmax-position-template { margin-top: 16px !important; padding: 14px; color: #fff; background: #16345c; text-align: center; font-size: 19px; }
+.dentmax-position-evidence { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; height: 296px; }
+.dentmax-position-evidence section { padding: 20px 22px; border-top: 4px solid #b33a42; background: #f6f7f9; }
+.dentmax-position-evidence p { margin-top: 15px; font-size: 18px; line-height: 1.2; }
+.dentmax-gap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; height: 292px; }
+.dentmax-gap section { padding: 17px 17px; border-top: 4px solid #b33a42; background: #f6f7f9; }
+.dentmax-gap span { color: #b33a42; font-size: 15px; font-weight: 700; text-transform: uppercase; }
+.dentmax-gap h2 { margin-top: 17px; font-size: 18px; }
+.dentmax-gap p { margin-top: 15px; font-size: 15.5px; line-height: 1.2; }
+.dentmax-position-actions { display: grid; grid-template-columns: 1.05fr .95fr; gap: 20px; height: 350px; }
+.dentmax-position-actions > div:first-child { padding: 22px 23px; background: #16345c; color: #fff; }
+.dentmax-position-actions > div:first-child h2 { color: #fff; }
+.dentmax-position-actions > div:first-child p { margin-top: 25px; font-size: 19px; line-height: 1.25; }
+.dentmax-position-actions > div:first-child small { display: block; margin-top: 22px; color: #d9e4ef; font-size: 13px; line-height: 1.2; }
+.dentmax-position-actions > div:last-child { display: grid; grid-template-rows: repeat(3, 1fr); gap: 9px; }
+.dentmax-position-actions section { padding: 11px 15px; border-left: 4px solid #b33a42; background: #f6f7f9; }
+.dentmax-position-actions section h2 { font-size: 18px; }
+.dentmax-position-actions section p { font-size: 14.5px; line-height: 1.16; }
+.dentmax-stp-finish { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; height: 302px; }
+.dentmax-stp-finish section { display: grid; grid-template-rows: 34px 34px 1fr auto; gap: 8px; padding: 17px 18px; border-top: 4px solid #b33a42; background: #f6f7f9; }
+.dentmax-stp-finish span { color: #b33a42; font-size: 24px; }
+.dentmax-stp-finish h2 { margin: 0; }
+.dentmax-stp-finish p { font-size: 16px; line-height: 1.2; }
+.dentmax-stp-finish strong { padding-top: 9px; border-top: 1px solid #ced9e4; color: #16345c; font-size: 15px; }
 
 @media print {
   .custom-slide { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
