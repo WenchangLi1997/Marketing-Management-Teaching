@@ -54,21 +54,21 @@ window.courseData = {
       date: "25-Jan-2027",
       title: "Principle 1 · Part 2: Framework, case workshop, and AI Frontier",
       description:
-        "The inputs, outputs, and process of the customer heterogeneity framework, followed by an INSEAD Boats case workshop in SPSS and an AI Frontier on semantic clustering of Amazon Fine Food Reviews.",
+        "The customer heterogeneity framework, followed by a Smartwatch market segmentation case workshop in Python and an AI Frontier on semantic clustering of Amazon Fine Food Reviews.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-03-clustering-ai.html" },
           { label: "PDF", url: "./materials/slides/week-03-clustering-ai.pdf" },
         ],
         data: [
-          { label: "Boats dataset", url: "./materials/data/week-03-boats.csv" },
+          { label: "Smartwatch case dataset (Excel)", url: "./materials/data/SmartWatch%20Data%20File.xlsx" },
           { label: "Amazon Fine Food Reviews (1k)", url: "./materials/data/week-03-fine-food-reviews-1k.csv" },
         ],
         code: [
+          { label: "Smartwatch segmentation notebook", url: "./materials/code/Week_03_SmartWatch_Market_Segmentation.ipynb" },
           { label: "Amazon review clustering notebook", url: "./materials/code/Week03_AI_Frontier_Amazon_Review_Clustering.ipynb" },
         ],
         other: [
-          { label: "INSEAD segmentation guide", url: "https://inseaddataanalytics.github.io/INSEADAnalytics/CourseSessions/InClassProcess/MarketSegmentationProcessInClass.html" },
           { label: "Executed Amazon notebook", url: "./materials/code/Week03_AI_Frontier_Amazon_Review_Clustering.html" },
           { label: "Open Amazon notebook in Colab", url: "https://colab.research.google.com/github/wenchangli1997/Marketing-Management-Teaching/blob/main/materials/code/Week03_AI_Frontier_Amazon_Review_Clustering.ipynb" },
         ],

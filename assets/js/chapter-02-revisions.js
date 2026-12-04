@@ -428,7 +428,7 @@
     "52": {
       pageNumber: "48",
       html: slide("Week 2 Recap and Next Week", `
-        <div class="recap-layout"><section><h2 data-editable>Covered today</h2><ul class="slide-list" data-editable><li>Why all customers differ</li><li>Five sources of heterogeneity and latent demand</li><li>Evolution from mass marketing to STP and customer centricity</li><li>Factor analysis, clustering, classification, targeting, and positioning through the MBA case</li></ul></section><section><h2 data-editable>Next week</h2><ul class="slide-list" data-editable><li>The customer heterogeneity framework</li><li>INSEAD Boats case workshop in SPSS</li><li>AI Frontier: embedding-based segmentation</li></ul></section></div>
+        <div class="recap-layout"><section><h2 data-editable>Covered today</h2><ul class="slide-list" data-editable><li>Why all customers differ</li><li>Five sources of heterogeneity and latent demand</li><li>Evolution from mass marketing to STP and customer centricity</li><li>Factor analysis, clustering, classification, targeting, and positioning through the MBA case</li></ul></section><section><h2 data-editable>Next week</h2><ul class="slide-list" data-editable><li>The customer heterogeneity framework</li><li>Smartwatch market case workshop: K-means in Python</li><li>AI Frontier: embedding-based segmentation</li></ul></section></div>
       `)
     },
     "week2-takeaways": {
@@ -462,7 +462,7 @@
           <p class="week2-agenda-subtitle" data-editable>Framework, case workshop, AI Frontier, and takeaways.</p>
           <div class="week2-session-plan">
             <section><time>00–40</time><div><h2 data-editable>FRAMEWORK</h2><p data-editable>Inputs, outputs, and the process for managing customer heterogeneity</p></div></section>
-            <section><time>40–115</time><div><h2 data-editable>CASE WORKSHOP</h2><p data-editable>Explore the INSEAD Boats data and factor analysis in SPSS</p></div></section>
+            <section><time>40–115</time><div><h2 data-editable>CASE WORKSHOP</h2><p data-editable>Segment the Smartwatch market with K-means in Python</p></div></section>
             <section><time>115–155</time><div><h2 data-editable>AI FRONTIER</h2><p data-editable>Semantic clustering of Amazon Fine Food Reviews</p></div></section>
             <section><time>155–170</time><div><h2 data-editable>TAKEAWAYS</h2><p data-editable>Connect framework, workshop, and text embeddings</p></div></section>
           </div>
@@ -519,82 +519,14 @@
     },
     "week3-agenda-case": {
       pageNumber: "12",
-      html: sectionAgenda("Case Workshop", "Apply the framework to the INSEAD Boats survey.", ["Framework", "Case Workshop", "AI Frontier", "Takeaways"], 1)
-    },
-    "boats-case": {
-      pageNumber: "13",
-      html: slide("INSEAD Boats Case", `
-        <div class="boats-case-intro">
-          <div>
-            <p class="lead" data-editable>The Boats case comes from INSEAD’s Data Science for Business teaching materials. It uses customer survey data to connect purchase drivers with market segmentation.</p>
-            <h2 data-editable>Business questions</h2>
-            <ul class="slide-list" data-editable>
-              <li>Which attributes drive customers’ boat purchase decisions?</li>
-              <li>Do customers form distinct market segments?</li>
-              <li>How should the company adapt product development and brand positioning?</li>
-            </ul>
-          </div>
-          <div class="boats-process" aria-label="Boats case analytical process">
-            <span data-editable>Survey responses</span><b aria-hidden="true">→</b><span data-editable>Factor analysis</span><b aria-hidden="true">→</b><span data-editable>Market segments</span><b aria-hidden="true">→</b><span data-editable>Business decisions</span>
-          </div>
-        </div>
-        ${source("Source: INSEAD Data Science for Business, A Market Segmentation and Purchase Drivers Process.")}
-      `, "boats-case-slide")
-    },
-    "boats-data": {
-      pageNumber: "14",
-      html: slide("Boats Survey Data", `
-        <div class="boats-data-layout">
-          <div class="boats-data-summary"><strong data-editable>2,813</strong><span data-editable>respondents</span><strong data-editable>82</strong><span data-editable>variables</span></div>
-          <div class="boats-variable-list">
-            <section><h2 data-editable>RESPID</h2><p data-editable>Unique respondent identifier.</p></section>
-            <section><h2 data-editable>Q1.1 to Q1.29</h2><p data-editable>Twenty-nine five-point attitude ratings. These variables enter the factor analysis.</p></section>
-            <section><h2 data-editable>Q2 to Q18</h2><p data-editable>Additional survey measures for later segmentation and purchase-driver analyses.</p></section>
-          </div>
-        </div>
-        <p class="boats-focus" data-editable>Workshop focus today: inspect the data and reduce the 29 attitude items to a smaller set of interpretable factors.</p>
-      `, "boats-data-slide")
-    },
-    "boats-import": {
-      pageNumber: "15",
-      html: slide("SPSS: Import the Boats Data", `
-        <div class="boats-screenshot-wide"><img src="../../assets/images/cases/week3-boats-spss-import-v1.png" alt="SPSS Data View showing the imported Boats survey data"></div>
-        <ol class="boats-inline-steps" data-editable><li>Open <strong>week-03-boats.csv</strong>.</li><li>Confirm that the survey columns are numeric.</li><li>Check for 2,813 cases and 82 variables.</li></ol>
-      `, "boats-screenshot-slide")
-    },
-    "boats-descriptives": {
-      pageNumber: "16",
-      html: slide("SPSS: Descriptive Statistics", `
-        <div class="boats-descriptive-layout">
-          <figure><img src="../../assets/images/cases/week3-boats-descriptives-v1.png" alt="SPSS descriptive statistics for Boats attitude variables"></figure>
-          <div><h2 data-editable>Initial checks</h2><ul class="slide-list" data-editable><li>Each displayed Q1 item has 2,813 observations.</li><li>The observed range is 1 to 5, consistent with the survey scale.</li><li>Means range from 2.86 to 4.25 in the displayed output.</li><li>Standard deviations range from 0.72 to 1.15, so the items contain useful variation.</li></ul><p class="interpretation-note" data-editable>Before factor analysis, investigate missing values, impossible codes, and variables with almost no variation.</p></div>
-        </div>
-      `, "boats-descriptive-slide")
-    },
-    "boats-factor-setup": {
-      pageNumber: "17",
-      html: slide("SPSS: Factor Analysis Setup", `
-        <div class="boats-factor-layout"><figure><img src="../../assets/images/cases/week3-boats-factor-dialog-v1.png" alt="SPSS Factor Analysis dialog with Q1 attitude variables selected"></figure><ol class="boats-factor-steps" data-editable><li>Open <strong>Analyze</strong>, then <strong>Dimension Reduction</strong>, then <strong>Factor</strong>.</li><li>Move Q1.1 through Q1.29 into the Variables box.</li><li>Request KMO and Bartlett’s test.</li><li>Request the scree plot and an initial factor solution.</li></ol></div>
-      `, "boats-factor-slide")
-    },
-    "boats-factor-kmo": {
-      pageNumber: "18",
-      html: slide("Are the Attitude Items Suitable for Factor Analysis?", `
-        <div class="boats-result-layout"><figure class="kmo-result"><img src="../../assets/images/cases/week3-boats-kmo-bartlett-v1.png" alt="SPSS KMO and Bartlett test output"></figure><div class="boats-result-copy"><p data-editable><strong>KMO = .942.</strong> The items share enough common variance to support factor analysis.</p><p data-editable><strong>Bartlett’s test: χ²(406) = 28,455.393, p &lt; .001.</strong> The correlation matrix differs significantly from an identity matrix.</p><p class="result-conclusion" data-editable>Conclusion: the 29 attitude items are suitable for extracting a smaller set of factors.</p></div></div>
-      `, "boats-result-slide compact-title-slide")
-    },
-    "boats-factor-scree": {
-      pageNumber: "19",
-      html: slide("How Many Factors?", `
-        <div class="boats-scree-layout"><figure><img src="../../assets/images/cases/week3-boats-scree-plot-v1.png" alt="SPSS scree plot for the 29 Boats attitude variables"></figure><div><h2 data-editable>Reading the plot</h2><ul class="slide-list" data-editable><li>The curve drops sharply across the first components.</li><li>The elbow appears after Component 5.</li><li>The first five components have eigenvalues above 1.</li></ul><p class="result-conclusion" data-editable>Use five factors as the starting solution, then confirm the choice with rotated loadings and managerial interpretability.</p></div></div>
-      `, "boats-scree-slide")
+      html: sectionAgenda("Case Workshop", "Apply the framework to the Smartwatch market survey.", ["Framework", "Case Workshop", "AI Frontier", "Takeaways"], 1)
     },
     "week3-agenda-ai": {
-      pageNumber: "20",
+      pageNumber: "22",
       html: sectionAgenda("AI Frontier", "Extend segmentation from survey ratings to customer language.", ["Framework", "Case Workshop", "AI Frontier", "Takeaways"], 2)
     },
     "ai-intuition": {
-      pageNumber: "21",
+      pageNumber: "23",
       html: slide("Semantic Clustering with Text Embeddings", `
         <div class="amazon-intuition-layout">
           <div class="amazon-intuition-copy">
@@ -618,7 +550,7 @@
       `, "amazon-intuition-slide")
     },
     "ai-case": {
-      pageNumber: "22",
+      pageNumber: "24",
       html: slide("Case: Amazon Fine Food Reviews", `
         <div class="amazon-case-layout">
           <div class="amazon-case-copy">
@@ -644,7 +576,7 @@
       `, "amazon-case-slide")
     },
     "ai-colab": {
-      pageNumber: "23",
+      pageNumber: "25",
       html: slide("Running the Case in Google Colab", `
         <div class="amazon-colab-layout">
           <div class="amazon-colab-steps">
@@ -670,7 +602,7 @@ model = SentenceTransformer(
       `, "amazon-colab-slide")
     },
     "ai-descriptive-ratings": {
-      pageNumber: "24",
+      pageNumber: "26",
       html: slide("Sample Overview and Star Ratings", `
         <div class="amazon-descriptive-layout">
           <div class="amazon-metrics">
@@ -686,7 +618,7 @@ model = SentenceTransformer(
       `, "amazon-descriptive-slide")
     },
     "ai-descriptive-length": {
-      pageNumber: "25",
+      pageNumber: "27",
       html: slide("Review Length and Text Preparation", `
         <div class="amazon-length-layout">
           <figure class="amazon-chart"><img src="../../assets/images/cases/week3-amazon-review-length-v1.png" alt="Distribution of Amazon Fine Food Review word counts"><figcaption data-editable>Review bodies range from 20 to 517 words.</figcaption></figure>
@@ -706,7 +638,7 @@ model = SentenceTransformer(
       `, "amazon-length-slide")
     },
     "ai-embedding-code": {
-      pageNumber: "26",
+      pageNumber: "28",
       html: slide("From Review Text to Embeddings", `
         <div class="amazon-code-layout">
           <pre class="amazon-code-block"><code data-editable>model = SentenceTransformer(
@@ -730,7 +662,7 @@ embeddings = model.encode(
       `, "amazon-code-slide")
     },
     "ai-clustering": {
-      pageNumber: "27",
+      pageNumber: "29",
       html: slide("K-means Clustering in the Embedding Space", `
         <div class="amazon-cluster-layout">
           <div>
@@ -756,7 +688,7 @@ df["Cluster"] = kmeans.fit_predict(embeddings) + 1</code></pre>
       `, "amazon-cluster-slide")
     },
     "ai-pca": {
-      pageNumber: "28",
+      pageNumber: "30",
       html: slide("PCA View of the Four Review Clusters", `
         <div class="amazon-pca-layout">
           <figure><img src="../../assets/images/cases/week3-amazon-pca-clusters-v1.png" alt="PCA projection of four Amazon review clusters"><figcaption data-editable>Notebook output, execution count 13.</figcaption></figure>
@@ -773,7 +705,7 @@ df["Cluster"] = kmeans.fit_predict(embeddings) + 1</code></pre>
       `, "amazon-pca-slide")
     },
     "ai-cluster-profiles": {
-      pageNumber: "29",
+      pageNumber: "31",
       html: slide("Interpreting the Four Semantic Clusters", `
         <div class="amazon-profile-grid">
           <section><span class="cluster-chip c1">Cluster 1</span><h2 data-editable>Dog treats and pet food</h2><p data-editable><strong>138 reviews, 13.8%</strong><br>Mean rating 4.18<br>Representative reviews discuss ingredients, chewing, quality, and value for pets.</p></section>
@@ -786,10 +718,10 @@ df["Cluster"] = kmeans.fit_predict(embeddings) + 1</code></pre>
       `, "amazon-profile-slide")
     },
     "week3-takeaways": {
-      pageNumber: "30",
+      pageNumber: "32",
       html: slide("Takeaways", `
         <ol class="takeaways-list">
-          <li><span>01</span><p data-editable>The Boats workshop uses factor analysis to reduce structured survey items before segmentation.</p></li>
+          <li><span>01</span><p data-editable>The Smartwatch workshop uses K-means to form three survey segments; scaling and variable selection change the assignments.</p></li>
           <li><span>02</span><p data-editable>Text embeddings provide a numerical representation of meaning for unstructured customer reviews.</p></li>
           <li><span>03</span><p data-editable>K-means identified four overlapping review themes in the 384-dimensional embedding space.</p></li>
           <li><span>04</span><p data-editable>PCA supports visualization, but the two plotted dimensions capture only 11.8% of total variance.</p></li>
