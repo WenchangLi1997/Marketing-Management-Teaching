@@ -822,11 +822,11 @@ body {
 }
 
 #deck[data-week="4"] .opening-agenda .week4-session-plan section { min-height: 57px; }
-#deck[data-week="4"] .section-agenda-canvas .week4-five-part-agenda section {
-  min-height: 58px;
+#deck[data-week="4"] .section-agenda-canvas .week4-section-agenda section {
+  min-height: 69px;
   padding: 7px 0;
 }
-#deck[data-week="4"] .section-agenda-canvas .week4-five-part-agenda h2 {
+#deck[data-week="4"] .section-agenda-canvas .week4-section-agenda h2 {
   font-size: 20px;
   line-height: 1.08;
 }
@@ -909,4 +909,70 @@ body {
 }
 #deck[data-week="4"] #slide-3 .ppt-text[data-shape-name="Content Placeholder 2"] .ppt-bullet-sub {
   font-size: 19px !important;
+}
+
+/* Funai product image and case discussion on slide 14. */
+#deck[data-week="4"] .funai-case-layout {
+  display: grid;
+  grid-template-columns: 1.08fr .92fr;
+  align-items: center;
+  gap: 24px;
+  height: 365px;
+}
+#deck[data-week="4"] .funai-case-copy {
+  font-size: 17px;
+  line-height: 1.29;
+}
+#deck[data-week="4"] .funai-case-copy li { margin-bottom: 15px; }
+#deck[data-week="4"] .funai-product-photo { margin: 0; }
+#deck[data-week="4"] .funai-product-photo a { display: block; }
+#deck[data-week="4"] .funai-product-photo img {
+  display: block;
+  width: 100%;
+  height: 242px;
+  object-fit: contain;
+}
+#deck[data-week="4"] .funai-product-photo figcaption {
+  margin-top: 8px;
+  color: #586674;
+  font-size: 10.5px;
+  line-height: 1.2;
+}
+#deck[data-week="4"] .funai-product-photo figcaption a { display: inline; }
+
+/* Give the segmentation explanation more breathing room. */
+#deck[data-week="4"] #slide-16 .ppt-text[data-shape-name="Content Placeholder 2"] .ppt-paragraph {
+  line-height: 1.34 !important;
+}
+#deck[data-week="4"] #slide-16 .ppt-text[data-shape-name="Content Placeholder 2"] .ppt-bullet-main:not(:first-child) {
+  margin-top: 16px !important;
+}
+#deck[data-week="4"] #slide-16 .ppt-text[data-shape-name="Content Placeholder 2"] .ppt-bullet-sub:not(:first-child) {
+  margin-top: 9px !important;
+}
+
+/* Keep the AER framework image clear of the page footer. */
+#deck[data-week="4"] #slide-17 .ppt-image[data-shape-name="Picture 4"] {
+  top: 96px !important;
+  height: 410px !important;
+}
+
+/* Original Chapter 3 hotel diagram, inserted after the AER framework. */
+#deck[data-week="4"] .hotel-aer-figure {
+  display: grid;
+  place-items: center;
+  height: 405px;
+  margin: 0;
+}
+#deck[data-week="4"] .hotel-aer-figure a {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+#deck[data-week="4"] .hotel-aer-figure img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
 }

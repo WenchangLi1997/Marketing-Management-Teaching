@@ -11,13 +11,12 @@
 
   const agendaItems = [
     "Introduction",
-    "Approaches",
-    "Framework",
-    "Managing Customer Dynamics Example",
+    "Approaches for Managing Customer Dynamics",
+    "Framework for Managing Customer Dynamics",
     "Takeaways"
   ];
   const agenda = active => slide("Agenda", `
-    <div class="vertical-agenda dynamics-agenda week4-five-part-agenda">
+    <div class="vertical-agenda dynamics-agenda week4-section-agenda">
       ${agendaItems.map((item, index) => `<section class="${active === index + 1 ? "active" : ""}"><span>${String(index + 1).padStart(2, "0")}</span><div><h2 data-editable>${item}</h2></div></section>`).join("")}
     </div>
   `, "agenda-slide");
@@ -46,7 +45,7 @@
     "2": {
       html: `
         <article class="week4-agenda-layout">
-          <p class="week4-agenda-kicker" data-editable>AGENDA · FIVE PARTS</p>
+          <p class="week4-agenda-kicker" data-editable>AGENDA · FOUR PARTS</p>
           <h1 data-editable>From changing needs to customer decisions</h1>
           <p class="week4-agenda-subtitle" data-editable>Marketing Principle #2: All Customers Change</p>
           <div class="week4-session-plan">
@@ -97,6 +96,29 @@
       `, "case-slide nike-hoka-slide")
     },
     "9": { html: agenda(2) },
+    "15": {
+      html: slide("Example: Funai (Japan)", `
+        <div class="funai-case-layout">
+          <ul class="slide-list funai-case-copy" data-editable>
+            <li>The VCR was developed in the 1950s. At its peak in the 1980s, more than 10 million VCR units were in use in the United States.</li>
+            <li>Households later shifted to DVDs and then streaming services.</li>
+            <li>Funai struggled as demand for VCRs declined. In 2016, it stopped production, citing weak sales and difficulty obtaining parts.</li>
+            <li>Changing customer preferences and new products ended Funai’s VCR production.</li>
+          </ul>
+          <figure class="funai-product-photo">
+            <a href="https://commons.wikimedia.org/wiki/File:Funai_VHS_Video_recorder_2000s_1.jpg" target="_blank" rel="noopener noreferrer"><img src="../../assets/images/cases/funai-vhs-recorder.jpg" alt="Funai VHS video recorder from the early 2000s"></a>
+            <figcaption>Funai VHS recorder. Photo: <a href="https://commons.wikimedia.org/wiki/File:Funai_VHS_Video_recorder_2000s_1.jpg" target="_blank" rel="noopener noreferrer">Digitalsignal / Wikimedia Commons</a>, CC BY-SA 3.0.</figcaption>
+          </figure>
+        </div>
+      `, "funai-case-slide")
+    },
+    "hotel-aer-example": {
+      html: slide("Dynamic Segmentation: Hotel Example", `
+        <figure class="hotel-aer-figure">
+          <a href="../../assets/images/chapter-03-elements/slide-55-object-00.png" target="_blank" rel="noopener noreferrer"><img src="../../assets/images/chapter-03-elements/slide-55-object-00.png" alt="Hotel customer segments across acquisition, expansion, and retention, with migration paths and triggers"></a>
+        </figure>
+      `, "hotel-aer-slide")
+    },
     "18": {
       html: slide("Hidden Markov Models and Dynamic Segmentation", `
         <div class="hmm-intuition">
@@ -321,7 +343,7 @@
         <div class="madrigal-deliverable"><div><h2 data-editable>Diagnostic</h2><ul class="slide-list" data-editable><li>Which customer metrics explain the firm’s recent growth?</li><li>Where does the customer base show weakening acquisition quality or retention?</li><li>Which customer groups account for current and future value?</li></ul></div><div><h2 data-editable>Recommendation</h2><ul class="slide-list" data-editable><li>Prioritize one acquisition, development, or retention problem.</li><li>Connect the proposed action to a measurable customer outcome.</li><li>State which analysis would confirm or reject the recommendation.</li></ul></div></div><p class="case-access"><a href="https://store.hbr.org/product/madrigal-conducting-a-customer-base-audit/524046" target="_blank" rel="noopener">Official case and teaching-material access</a><span data-editable>Confirm the teaching dataset and instructor resources with Harvard Business Publishing.</span></p>
       `, "madrigal-slide")
     },
-    "60": { html: agenda(5) },
+    "60": { html: agenda(4) },
     "61": {
       html: slide("Managing Customer Dynamics: Takeaways", `
         <div class="dynamics-takeaways"><section><strong data-editable>Observe customer histories</strong><p data-editable>Cross-sectional totals can hide changes in acquisition quality, retention, and customer mix.</p></section><section><strong data-editable>Compare cohorts and segments</strong><p data-editable>Customer averages become more useful when managers identify who changed and when.</p></section><section><strong data-editable>Connect analysis to action</strong><p data-editable>Customer value supports resource allocation only when the firm links metrics to acquisition, development, or retention decisions.</p></section></div>
