@@ -84,6 +84,9 @@ window.courseData = {
         slides: [
           { label: "Web", url: "./materials/slides/week-04-customer-dynamics.html" },
         ],
+        data: [
+          { label: "TKL case dataset (Excel)", url: "./materials/data/TKL%20Case%20Data%20File_UPDATED.xlsx" },
+        ],
         code: [
           { label: "TKL customer churn notebook", url: "./materials/code/Week_04_TKL_Customer_Churn_Choice_Models.ipynb" },
         ],
