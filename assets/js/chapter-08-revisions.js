@@ -34,7 +34,7 @@
           <h1 data-editable>Marketing Management</h1>
           <h2 data-editable>Week 8 · Managing Resource Trade-Offs</h2>
           <p class="cover-principle" data-editable>Marketing Principle #4: All Resources Are Limited</p>
-          <p class="cover-author" data-editable>Yixing Chen</p>
+          <p class="cover-author" data-editable>Yixing Chen | Associate Professor of Marketing</p>
         </article>`,
       className: "full-bleed allocation-cover-canvas",
       pageNumber: "1"

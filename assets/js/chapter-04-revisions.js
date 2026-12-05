@@ -25,6 +25,18 @@
   `, "agenda-slide");
 
   window.chapter4Revisions = {
+    "week7-cover": {
+      html: `
+        <article class="advantage-cover">
+          <p class="cover-school" data-editable>Lee Kong Chian School of Business, Singapore Management University</p>
+          <h1 data-editable>Marketing Management</h1>
+          <h2 data-editable>Week 7 · Managing Sustainable Competitive Advantage</h2>
+          <p class="cover-principle" data-editable>Marketing Principle #3: All Competitors React</p>
+          <p class="cover-author" data-editable>Yixing Chen | Associate Professor of Marketing</p>
+        </article>`,
+      className: "full-bleed advantage-cover-canvas",
+      pageNumber: "1"
+    },
     "1": {
       html: `
         <article class="advantage-cover">
@@ -32,7 +44,7 @@
           <h1 data-editable>Marketing Management</h1>
           <h2 data-editable>Week 6 · Managing Sustainable Competitive Advantage</h2>
           <p class="cover-principle" data-editable>Marketing Principle #3: All Competitors React</p>
-          <p class="cover-author" data-editable>Yixing Chen</p>
+          <p class="cover-author" data-editable>Yixing Chen | Associate Professor of Marketing</p>
         </article>`,
       className: "full-bleed advantage-cover-canvas",
       pageNumber: "1"

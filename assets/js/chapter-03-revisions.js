@@ -33,7 +33,7 @@
           <h1 data-editable>Marketing Management</h1>
           <h2 data-editable>Week 4 · Managing Customer Dynamics</h2>
           <p class="cover-principle" data-editable>Marketing Principle #2: All Customers Change</p>
-          <p class="cover-author" data-editable>Yixing Chen</p>
+          <p class="cover-author" data-editable>Yixing Chen | Associate Professor of Marketing</p>
         </article>`,
       className: "full-bleed dynamics-cover-canvas",
       pageNumber: "1"
