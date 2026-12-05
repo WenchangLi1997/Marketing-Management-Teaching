@@ -757,27 +757,13 @@ body {
   color: #202124;
   font-size: 15px;
 }
-#deck[data-week="4"] .week4-cover-symbol {
+#deck[data-week="4"] .week4-change-symbol {
   position: absolute;
-  right: 80px;
-  bottom: 81px;
-  display: flex;
-  gap: 13px;
-  align-items: center;
+  right: 72px;
+  bottom: 73px;
+  width: 170px;
+  height: 76px;
 }
-#deck[data-week="4"] .week4-cover-symbol span {
-  width: 28px;
-  height: 28px;
-  border: 4px solid #173f63;
-  border-radius: 50%;
-  background: #fff;
-}
-#deck[data-week="4"] .week4-cover-symbol span:nth-child(2) {
-  width: 40px;
-  height: 40px;
-  border-color: #c91f2c;
-}
-#deck[data-week="4"] .week4-cover-symbol span:nth-child(3) { border-color: #16798b; }
 
 #deck[data-week="4"] .week4-agenda-layout {
   width: 100%;
@@ -815,7 +801,7 @@ body {
   display: grid;
   grid-template-columns: 90px 1fr;
   align-items: center;
-  min-height: 78px;
+  min-height: 57px;
   padding: 9px 18px;
   background: #f3f5f6;
 }
@@ -835,10 +821,88 @@ body {
   font-size: 14px;
 }
 
+#deck[data-week="4"] .opening-agenda .week4-session-plan section { min-height: 57px; }
+#deck[data-week="4"] .section-agenda-canvas .week4-five-part-agenda section {
+  min-height: 58px;
+  padding: 7px 0;
+}
+#deck[data-week="4"] .section-agenda-canvas .week4-five-part-agenda h2 {
+  font-size: 20px;
+  line-height: 1.08;
+}
+
+/* A single, editable table replaces the former two-slide source list. */
+#deck[data-week="4"] .combined-dynamics-sources {
+  grid-template-columns: 1.15fr .57fr 1.68fr;
+}
+#deck[data-week="4"] .combined-dynamics-sources .source-heading span {
+  padding: 8px 11px;
+  font-size: 14px;
+}
+#deck[data-week="4"] .combined-dynamics-sources section > * {
+  min-height: 68px;
+  padding: 9px 11px;
+}
+#deck[data-week="4"] .combined-dynamics-sources h2 {
+  font-size: 15px;
+  line-height: 1.1;
+}
+#deck[data-week="4"] .combined-dynamics-sources h2 small {
+  margin-top: 3px;
+  font-size: 11px;
+}
+#deck[data-week="4"] .combined-dynamics-sources strong { font-size: 14px; }
+#deck[data-week="4"] .combined-dynamics-sources p {
+  font-size: 13.2px;
+  line-height: 1.18;
+}
+
+/* Marketing Principle #2 uses the same readable statement treatment as Week 2. */
+#deck[data-week="4"] .dynamics-principle-slide .custom-title {
+  font-size: 27px;
+  white-space: nowrap;
+}
+#deck[data-week="4"] .dynamics-principle-layout {
+  display: grid;
+  align-content: start;
+  gap: 31px;
+  height: 383px;
+}
+#deck[data-week="4"] .dynamics-principle-list {
+  font-size: 20px;
+  line-height: 1.25;
+}
+#deck[data-week="4"] .dynamics-principle-list li { margin-bottom: 17px; }
+#deck[data-week="4"] .dynamics-principle {
+  display: flex;
+  min-height: 84px;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 24px;
+  border-radius: 12px;
+  color: #fff;
+  background: #163f63;
+  text-align: center;
+  font-size: 19px;
+  line-height: 1.2;
+}
+
+/* Imported body slides have no paragraph-before values in the original deck. */
+#deck[data-week="4"] .ppt-text[data-shape-name^="Content Placeholder"] .ppt-paragraph {
+  line-height: 1.23;
+}
+#deck[data-week="4"] .ppt-text[data-shape-name^="Content Placeholder"] .ppt-bullet-main:not(:first-child) {
+  margin-top: 11px !important;
+}
+#deck[data-week="4"] .ppt-text[data-shape-name^="Content Placeholder"] .ppt-bullet-sub:not(:first-child) {
+  margin-top: 5px !important;
+}
+#deck[data-week="4"] .custom-body { line-height: 1.27; }
+
 /* The imported PowerPoint body text on slide 3 needs a readable presentation size. */
 #deck[data-week="4"] #slide-3 .ppt-text[data-shape-name="Content Placeholder 2"] .ppt-paragraph {
   font-size: 20px !important;
-  line-height: 1.19;
+  line-height: 1.23;
 }
 #deck[data-week="4"] #slide-3 .ppt-text[data-shape-name="Content Placeholder 2"] .ppt-paragraph span {
   font-size: inherit !important;

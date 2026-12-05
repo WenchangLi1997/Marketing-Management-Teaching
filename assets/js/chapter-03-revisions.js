@@ -9,19 +9,16 @@
 
   const source = text => `<p class="slide-source" data-editable>${text}</p>`;
 
+  const agendaItems = [
+    "Introduction",
+    "Approaches",
+    "Framework",
+    "Managing Customer Dynamics Example",
+    "Takeaways"
+  ];
   const agenda = active => slide("Agenda", `
-    <div class="vertical-agenda dynamics-agenda">
-      <section class="${active === 1 ? "active" : ""}"><span>01</span><div><h2 data-editable>Introduction</h2><p data-editable>Why customer needs and behavior change over time</p></div></section>
-      <section class="${active === 2 ? "active" : ""}"><span>02</span><div><h2 data-editable>Lifecycle and dynamic segmentation</h2><p data-editable>Lifecycle logic, AER, hidden states, and migration</p></div></section>
-      <section class="${active === 3 ? "active" : ""}"><span>03</span><div><h2 data-editable>Customer value and choice</h2><p data-editable>CLV, RFM, lost customers, and choice models</p></div></section>
-    </div>
-  `, "agenda-slide");
-
-  const week5Agenda = active => slide("Agenda", `
-    <div class="vertical-agenda dynamics-agenda week-five-agenda">
-      <section class="${active === 1 ? "active" : ""}"><span>01</span><div><h2 data-editable>Framework</h2><p data-editable>Inputs, outputs, and the process for managing customer dynamics</p></div></section>
-      <section class="${active === 2 ? "active" : ""}"><span>02</span><div><h2 data-editable>Case workshop</h2><p data-editable>Madrigal customer-base audit using four years of transactions</p></div></section>
-      <section class="${active === 3 ? "active" : ""}"><span>03</span><div><h2 data-editable>Takeaways</h2><p data-editable>Customer dynamics as a source of sustainable growth decisions</p></div></section>
+    <div class="vertical-agenda dynamics-agenda week4-five-part-agenda">
+      ${agendaItems.map((item, index) => `<section class="${active === index + 1 ? "active" : ""}"><span>${String(index + 1).padStart(2, "0")}</span><div><h2 data-editable>${item}</h2></div></section>`).join("")}
     </div>
   `, "agenda-slide");
 
@@ -32,7 +29,15 @@
           <p class="week4-cover-kicker" data-editable>WEEK 4 · MARKETING PRINCIPLE #2</p>
           <h1 data-editable>All Customers Change</h1>
           <p class="week4-cover-subtitle" data-editable>MANAGING CUSTOMER DYNAMICS</p>
-          <div class="week4-cover-symbol" aria-hidden="true"><span></span><span></span><span></span></div>
+          <svg class="week4-change-symbol" viewBox="0 0 170 76" role="img" aria-label="Customer needs changing over time">
+            <path d="M17 54H151" fill="none" stroke="#a8b4bd" stroke-width="2"/>
+            <path d="M28 48C53 45 66 38 83 34S121 25 143 15" fill="none" stroke="#173f63" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="28" cy="48" r="7" fill="#fff" stroke="#173f63" stroke-width="3"/>
+            <circle cx="83" cy="34" r="9" fill="#fff" stroke="#c91f2c" stroke-width="3"/>
+            <circle cx="143" cy="15" r="11" fill="#fff" stroke="#173f63" stroke-width="3"/>
+            <path d="m135 18 8-3-2 9" fill="none" stroke="#c91f2c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M17 59v5m67-5v5m67-5v5" stroke="#a8b4bd" stroke-width="2"/>
+          </svg>
           <p class="week4-cover-author" data-editable>Yixing Chen &nbsp;|&nbsp; Associate Professor of Marketing</p>
         </article>`,
       className: "week4-cover-canvas",
@@ -41,35 +46,38 @@
     "2": {
       html: `
         <article class="week4-agenda-layout">
-          <p class="week4-agenda-kicker" data-editable>AGENDA · 170-MINUTE PLAN, FLEXIBLE</p>
-          <h1 data-editable>First: why customers change. Then: how to respond.</h1>
-          <p class="week4-agenda-subtitle" data-editable>Introduction, dynamic segmentation, and customer value.</p>
+          <p class="week4-agenda-kicker" data-editable>AGENDA · FIVE PARTS</p>
+          <h1 data-editable>From changing needs to customer decisions</h1>
+          <p class="week4-agenda-subtitle" data-editable>Marketing Principle #2: All Customers Change</p>
           <div class="week4-session-plan">
-            <section><time>00–40</time><div><h2 data-editable>INTRODUCTION</h2><p data-editable>Why customer needs and behavior change over time</p></div></section>
-            <section><time>40–105</time><div><h2 data-editable>LIFECYCLE AND DYNAMIC SEGMENTATION</h2><p data-editable>Lifecycle logic, AER, hidden states, and migration</p></div></section>
-            <section><time>105–170</time><div><h2 data-editable>CUSTOMER VALUE AND CHOICE</h2><p data-editable>CLV, RFM, lost customers, and choice models</p></div></section>
+            ${agendaItems.map((item, index) => `<section><time>${String(index + 1).padStart(2, "0")}</time><div><h2 data-editable>${item}</h2></div></section>`).join("")}
           </div>
         </article>`,
       pageNumber: "2"
     },
     "5": {
-      html: slide("Five Sources of Customer Dynamics: Individual Level", `
-        <div class="dynamics-source-table">
+      html: slide("Five Sources of Customer Dynamics", `
+        <div class="dynamics-source-table combined-dynamics-sources">
           <div class="source-heading"><span>Dimension</span><span>Rate of change</span><span>Example</span></div>
-          <section><h2 data-editable>Discrete life events</h2><strong data-editable>Immediate</strong><p data-editable>Becoming a parent may change preferences for cars, travel, housing, and restaurants.</p></section>
-          <section><h2 data-editable>Typical lifecycle or maturation</h2><strong data-editable>Slow</strong><p data-editable>As people age, they may seek more comfort and health while becoming less willing to switch.</p></section>
-          <section><h2 data-editable>Product learning effects</h2><strong data-editable>Medium</strong><p data-editable>Experience can increase demand for specialized features or make customers more price sensitive.</p></section>
+          <section><h2 data-editable>Discrete life events<small>Individual level</small></h2><strong data-editable>Immediate</strong><p data-editable>Becoming a parent may change preferences for cars, travel, housing, and restaurants.</p></section>
+          <section><h2 data-editable>Typical lifecycle or maturation<small>Individual level</small></h2><strong data-editable>Slow</strong><p data-editable>As people age, they may seek more comfort and health while becoming less willing to switch.</p></section>
+          <section><h2 data-editable>Product learning effects<small>Individual level</small></h2><strong data-editable>Medium</strong><p data-editable>Experience can increase demand for specialized features or make customers more price sensitive.</p></section>
+          <section><h2 data-editable>Product lifecycle<small>Product market level</small></h2><strong data-editable>Medium</strong><p data-editable>Early buyers may value novelty and performance. Later buyers may focus more on price, reliability, and compatibility.</p></section>
+          <section><h2 data-editable>Economy, government, industry, and culture<small>Environmental level</small></h2><strong data-editable>Slow to immediate</strong><p data-editable>Regulation, inflation, technology, or a cultural shift can rapidly change what customers value and how they buy.</p></section>
         </div>
       `)
     },
-    "6": {
-      html: slide("Five Sources of Customer Dynamics: Market and Environment", `
-        <div class="dynamics-source-table market-sources">
-          <div class="source-heading"><span>Dimension</span><span>Rate of change</span><span>Example</span></div>
-          <section><h2 data-editable>Product market level<br><small>Product lifecycle</small></h2><strong data-editable>Medium</strong><p data-editable>Early buyers may value novelty and performance. Later buyers may focus more on price, reliability, and compatibility.</p></section>
-          <section><h2 data-editable>Environmental level<br><small>Economy, government, industry, and culture</small></h2><strong data-editable>Slow to immediate</strong><p data-editable>Regulation, inflation, technology, or a cultural shift can rapidly change what customers value and how they buy.</p></section>
+    "6": { hidden: true },
+    "7": {
+      html: slide("Customer Dynamics: A Fundamental Assumption of Marketing Strategy", `
+        <div class="dynamics-principle-layout">
+          <ul class="slide-list dynamics-principle-list" data-editable>
+            <li>Thus, customer dynamics are a fundamental “problem” that all firms must address when developing an effective marketing strategy.</li>
+            <li>Customers change; failure to understand and address these dynamics will lead to poor business performance.</li>
+          </ul>
+          <div class="dynamics-principle" data-editable><strong>Marketing principle #2:</strong>&nbsp;all customers change and an effective marketing strategy must manage customer dynamics.</div>
         </div>
-      `)
+      `, "dynamics-principle-slide")
     },
     "8": {
       html: slide("Example: Nike vs. HOKA", `
@@ -280,13 +288,13 @@
         <div class="bleach-example"><div><h2 data-editable>Problem</h2><p data-editable>A retailer considers introducing Brand C into a category dominated by Brands A and B.</p><h2 data-editable>Data</h2><p data-editable>Transactions record sales, prices, and promotional intensity for the two incumbent brands.</p></div><div><h2 data-editable>Model insights</h2><ul class="slide-list" data-editable><li>Lower price increases a brand’s share but can shift demand across all alternatives.</li><li>More frequent promotion raises sales, although the effect differs by brand.</li><li>The retailer introduces Brand C as a lower-price option supported by frequent promotions.</li></ul><p class="caveat" data-editable>Full data and model diagnostics are required before treating these elasticities as precise forecasts.</p></div></div>
       `)
     },
-    "49": { html: week5Agenda(1) },
+    "49": { html: agenda(3) },
     "50": {
       html: slide("Framework for Managing Customer Dynamics", `
         <div class="dynamics-framework"><div class="framework-column inputs"><h2 data-editable>Inputs</h2><section><strong data-editable>Your customers</strong><span data-editable>Sales, margins, costs, behavior, and needs over time</span></section><section><strong data-editable>Past marketing programs</strong><span data-editable>Customer responses linked to actions and cost</span></section><section><strong data-editable>Lost customers</strong><span data-editable>Cause of defection and recovery evidence</span></section></div><div class="framework-arrow">→</div><div class="framework-engine"><h2 data-editable>Approaches and analyses</h2><p data-editable>Lifecycle and AER · Dynamic segmentation · Lost customer analysis</p><p data-editable>CLV · HMM · Choice models · Factor, cluster, and classification analyses</p></div><div class="framework-arrow">→</div><div class="framework-column outputs"><h2 data-editable>Outputs</h2><section><strong data-editable>Dynamic segmentation</strong><span data-editable>Personas, value, and migration paths</span></section><section><strong data-editable>AER positioning</strong><span data-editable>How to position the firm for each stage</span></section><section><strong data-editable>AER strategies</strong><span data-editable>Actions that best fit each persona and stage</span></section></div></div>
       `, "framework-slide")
     },
-    "54": { html: week5Agenda(2) },
+    "54": { html: agenda(4) },
     "55": {
       html: slide("Madrigal: Why Audit the Customer Base?", `
         <div class="madrigal-opening"><div><p class="lead" data-editable>Madrigal is a U.S. retailer with roughly 20 years of operating history and a loyalty program. A new CEO discovers that the company lacks a systematic view of its customers.</p><ul class="slide-list" data-editable><li>Management reports describe products and total sales more clearly than customer behavior.</li><li>The company cannot explain whether growth comes from more customers, better customers, or temporary spending changes.</li><li>The CMO must turn transaction records into a diagnosis of customer-base health.</li></ul></div><p class="discussion-question" data-editable>What would you want to know before recommending a sustainable growth strategy?</p></div>
@@ -313,7 +321,7 @@
         <div class="madrigal-deliverable"><div><h2 data-editable>Diagnostic</h2><ul class="slide-list" data-editable><li>Which customer metrics explain the firm’s recent growth?</li><li>Where does the customer base show weakening acquisition quality or retention?</li><li>Which customer groups account for current and future value?</li></ul></div><div><h2 data-editable>Recommendation</h2><ul class="slide-list" data-editable><li>Prioritize one acquisition, development, or retention problem.</li><li>Connect the proposed action to a measurable customer outcome.</li><li>State which analysis would confirm or reject the recommendation.</li></ul></div></div><p class="case-access"><a href="https://store.hbr.org/product/madrigal-conducting-a-customer-base-audit/524046" target="_blank" rel="noopener">Official case and teaching-material access</a><span data-editable>Confirm the teaching dataset and instructor resources with Harvard Business Publishing.</span></p>
       `, "madrigal-slide")
     },
-    "60": { html: week5Agenda(3) },
+    "60": { html: agenda(5) },
     "61": {
       html: slide("Managing Customer Dynamics: Takeaways", `
         <div class="dynamics-takeaways"><section><strong data-editable>Observe customer histories</strong><p data-editable>Cross-sectional totals can hide changes in acquisition quality, retention, and customer mix.</p></section><section><strong data-editable>Compare cohorts and segments</strong><p data-editable>Customer averages become more useful when managers identify who changed and when.</p></section><section><strong data-editable>Connect analysis to action</strong><p data-editable>Customer value supports resource allocation only when the firm links metrics to acquisition, development, or retention decisions.</p></section></div>
