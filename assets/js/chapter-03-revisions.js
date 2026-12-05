@@ -12,6 +12,7 @@
   const agendaItems = [
     "Introduction",
     "Approaches for Managing Customer Dynamics",
+    "Case Workshop",
     "Framework for Managing Customer Dynamics",
     "Takeaways"
   ];
@@ -45,7 +46,7 @@
     "2": {
       html: `
         <article class="week4-agenda-layout">
-          <p class="week4-agenda-kicker" data-editable>AGENDA · FOUR PARTS</p>
+          <p class="week4-agenda-kicker" data-editable>AGENDA · FIVE PARTS</p>
           <h1 data-editable>From changing needs to customer decisions</h1>
           <p class="week4-agenda-subtitle" data-editable>Marketing Principle #2: All Customers Change</p>
           <div class="week4-session-plan">
@@ -373,7 +374,7 @@
         <div class="bleach-example"><div><h2 data-editable>Problem</h2><p data-editable>A retailer considers introducing Brand C into a category dominated by Brands A and B.</p><h2 data-editable>Data</h2><p data-editable>Transactions record sales, prices, and promotional intensity for the two incumbent brands.</p></div><div><h2 data-editable>Model insights</h2><ul class="slide-list" data-editable><li>Lower price increases a brand’s share but can shift demand across all alternatives.</li><li>More frequent promotion raises sales, although the effect differs by brand.</li><li>The retailer introduces Brand C as a lower-price option supported by frequent promotions.</li></ul><p class="caveat" data-editable>Full data and model diagnostics are required before treating these elasticities as precise forecasts.</p></div></div>
       `)
     },
-    "49": { html: agenda(3) },
+    "49": { html: agenda(4) },
     "50": {
       html: slide("Framework for Managing Customer Dynamics", `
         <div class="dynamics-framework"><div class="framework-column inputs"><h2 data-editable>Inputs</h2><section><strong data-editable>Your customers</strong><span data-editable>Sales, margins, costs, behavior, and needs over time</span></section><section><strong data-editable>Past marketing programs</strong><span data-editable>Customer responses linked to actions and cost</span></section><section><strong data-editable>Lost customers</strong><span data-editable>Cause of defection and recovery evidence</span></section></div><div class="framework-arrow">→</div><div class="framework-engine"><h2 data-editable>Approaches and analyses</h2><p data-editable>Lifecycle and AER · Dynamic segmentation · Lost customer analysis</p><p data-editable>CLV · HMM · Choice models · Factor, cluster, and classification analyses</p></div><div class="framework-arrow">→</div><div class="framework-column outputs"><h2 data-editable>Outputs</h2><section><strong data-editable>Dynamic segmentation</strong><span data-editable>Personas, value, and migration paths</span></section><section><strong data-editable>AER positioning</strong><span data-editable>How to position the firm for each stage</span></section><section><strong data-editable>AER strategies</strong><span data-editable>Actions that best fit each persona and stage</span></section></div></div>
@@ -406,7 +407,7 @@
         <div class="madrigal-deliverable"><div><h2 data-editable>Diagnostic</h2><ul class="slide-list" data-editable><li>Which customer metrics explain the firm’s recent growth?</li><li>Where does the customer base show weakening acquisition quality or retention?</li><li>Which customer groups account for current and future value?</li></ul></div><div><h2 data-editable>Recommendation</h2><ul class="slide-list" data-editable><li>Prioritize one acquisition, development, or retention problem.</li><li>Connect the proposed action to a measurable customer outcome.</li><li>State which analysis would confirm or reject the recommendation.</li></ul></div></div><p class="case-access"><a href="https://store.hbr.org/product/madrigal-conducting-a-customer-base-audit/524046" target="_blank" rel="noopener">Official case and teaching-material access</a><span data-editable>Confirm the teaching dataset and instructor resources with Harvard Business Publishing.</span></p>
       `, "madrigal-slide")
     },
-    "60": { html: agenda(4) },
+    "60": { html: agenda(5) },
     "61": {
       html: slide("Managing Customer Dynamics: Takeaways", `
         <div class="dynamics-takeaways"><section><strong data-editable>Observe customer histories</strong><p data-editable>Cross-sectional totals can hide changes in acquisition quality, retention, and customer mix.</p></section><section><strong data-editable>Compare cohorts and segments</strong><p data-editable>Customer averages become more useful when managers identify who changed and when.</p></section><section><strong data-editable>Connect analysis to action</strong><p data-editable>Customer value supports resource allocation only when the firm links metrics to acquisition, development, or retention decisions.</p></section></div>

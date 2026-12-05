@@ -79,15 +79,13 @@ window.courseData = {
       date: "1-Feb-2027",
       title: "Principle 2: Customer dynamics",
       description:
-        "Customer dynamics in one session: introduction, lifecycle and AER logic, hidden Markov models, customer lifetime value, RFM, choice models, the managing customer dynamics framework, and the Madrigal case workshop. Cases also include Nike versus HOKA and Blue Apron.",
+        "Marketing Principle #2: why customers change, how to manage acquisition, expansion, and retention, and how customer lifetime value and choice models inform decisions. The TKL case workshop applies separate choice models to acquisition and expansion before bringing the analyses together in the managing customer dynamics framework.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-04-customer-dynamics.html" },
         ],
-        other: [
-          { label: "Blue Apron case access", url: "https://store.hbr.org/product/blue-apron-turning-around-the-struggling-meal-kit-market-leader/W73C09" },
-          { label: "Madrigal case access", url: "https://store.hbr.org/product/madrigal-conducting-a-customer-base-audit/524046" },
-          { label: "Customer-Base Audit discussion guide", url: "https://dhjhkxawhe8q4.cloudfront.net/penn-university-press/wp-content/uploads/2023/12/04095250/The-Customer-Base-Audit-Discussion-Guide.pdf" },
+        code: [
+          { label: "TKL customer churn notebook", url: "./materials/code/Week_04_TKL_Customer_Churn_Choice_Models.ipynb" },
         ],
       },
     },

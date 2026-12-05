@@ -214,7 +214,7 @@
 
     const pageNumber = document.createElement("div");
     pageNumber.className = "slide-number";
-    pageNumber.textContent = revision?.pageNumber || key;
+    pageNumber.textContent = index + 1;
     pageNumber.setAttribute("aria-hidden", "true");
     canvas.append(pageNumber);
 
