@@ -719,3 +719,130 @@ body {
   .ppt-canvas { transform: none !important; }
   .slide:last-child { page-break-after: auto; }
 }
+
+/* Week 4 opening pages follow the Week 3 cover and timed agenda. */
+#deck[data-week="4"] .week4-cover {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 58px 66px 54px;
+  background: #fff;
+}
+#deck[data-week="4"] .week4-cover-kicker {
+  margin: 0;
+  color: #173f63;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+#deck[data-week="4"] .week4-cover h1 {
+  margin: 38px 0 0;
+  color: #102c42;
+  font-size: 49px;
+  font-weight: 600;
+  line-height: 1.02;
+}
+#deck[data-week="4"] .week4-cover-subtitle {
+  margin: 26px 0 0;
+  color: #173f63;
+  font-size: 15px;
+  letter-spacing: .025em;
+}
+#deck[data-week="4"] .week4-cover-author {
+  position: absolute;
+  bottom: 80px;
+  left: 66px;
+  margin: 0;
+  color: #202124;
+  font-size: 15px;
+}
+#deck[data-week="4"] .week4-cover-symbol {
+  position: absolute;
+  right: 80px;
+  bottom: 81px;
+  display: flex;
+  gap: 13px;
+  align-items: center;
+}
+#deck[data-week="4"] .week4-cover-symbol span {
+  width: 28px;
+  height: 28px;
+  border: 4px solid #173f63;
+  border-radius: 50%;
+  background: #fff;
+}
+#deck[data-week="4"] .week4-cover-symbol span:nth-child(2) {
+  width: 40px;
+  height: 40px;
+  border-color: #c91f2c;
+}
+#deck[data-week="4"] .week4-cover-symbol span:nth-child(3) { border-color: #16798b; }
+
+#deck[data-week="4"] .week4-agenda-layout {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 29px 52px 46px;
+}
+#deck[data-week="4"] .week4-agenda-kicker {
+  margin: 0 0 7px;
+  color: #173f63;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .09em;
+}
+#deck[data-week="4"] .week4-agenda-layout h1 {
+  margin: 0;
+  padding-bottom: 13px;
+  border-bottom: 2px solid #c91f2c;
+  color: #102c42;
+  font-size: 31px;
+  font-weight: 600;
+  line-height: 1.04;
+}
+#deck[data-week="4"] .week4-agenda-subtitle {
+  margin: 7px 0 0;
+  color: #667078;
+  font-size: 15px;
+}
+#deck[data-week="4"] .week4-session-plan {
+  display: grid;
+  gap: 8px;
+  margin-top: 21px;
+}
+#deck[data-week="4"] .week4-session-plan section {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  align-items: center;
+  min-height: 78px;
+  padding: 9px 18px;
+  background: #f3f5f6;
+}
+#deck[data-week="4"] .week4-session-plan time {
+  color: #173f63;
+  font-size: 17px;
+  font-weight: 700;
+}
+#deck[data-week="4"] .week4-session-plan h2 {
+  margin: 0 0 2px;
+  color: #102c42;
+  font-size: 17px;
+}
+#deck[data-week="4"] .week4-session-plan p {
+  margin: 0;
+  color: #667078;
+  font-size: 14px;
+}
+
+/* The imported PowerPoint body text on slide 3 needs a readable presentation size. */
+#deck[data-week="4"] #slide-3 .ppt-text[data-shape-name="Content Placeholder 2"] .ppt-paragraph {
+  font-size: 20px !important;
+  line-height: 1.19;
+}
+#deck[data-week="4"] #slide-3 .ppt-text[data-shape-name="Content Placeholder 2"] .ppt-paragraph span {
+  font-size: inherit !important;
+}
+#deck[data-week="4"] #slide-3 .ppt-text[data-shape-name="Content Placeholder 2"] .ppt-bullet-sub {
+  font-size: 19px !important;
+}

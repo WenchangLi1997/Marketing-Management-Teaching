@@ -28,17 +28,30 @@
   window.chapter3Revisions = {
     "1": {
       html: `
-        <article class="dynamics-cover">
-          <p class="cover-school" data-editable>Lee Kong Chian School of Business, Singapore Management University</p>
-          <h1 data-editable>Marketing Management</h1>
-          <h2 data-editable>Week 4 · Managing Customer Dynamics</h2>
-          <p class="cover-principle" data-editable>Marketing Principle #2: All Customers Change</p>
-          <p class="cover-author" data-editable>Yixing Chen | Associate Professor of Marketing</p>
+        <article class="week4-cover">
+          <p class="week4-cover-kicker" data-editable>WEEK 4 · MARKETING PRINCIPLE #2</p>
+          <h1 data-editable>All Customers Change</h1>
+          <p class="week4-cover-subtitle" data-editable>MANAGING CUSTOMER DYNAMICS</p>
+          <div class="week4-cover-symbol" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p class="week4-cover-author" data-editable>Yixing Chen &nbsp;|&nbsp; Associate Professor of Marketing</p>
         </article>`,
-      className: "full-bleed dynamics-cover-canvas",
+      className: "week4-cover-canvas",
       pageNumber: "1"
     },
-    "2": { html: agenda(1) },
+    "2": {
+      html: `
+        <article class="week4-agenda-layout">
+          <p class="week4-agenda-kicker" data-editable>AGENDA · 170-MINUTE PLAN, FLEXIBLE</p>
+          <h1 data-editable>First: why customers change. Then: how to respond.</h1>
+          <p class="week4-agenda-subtitle" data-editable>Introduction, dynamic segmentation, and customer value.</p>
+          <div class="week4-session-plan">
+            <section><time>00–40</time><div><h2 data-editable>INTRODUCTION</h2><p data-editable>Why customer needs and behavior change over time</p></div></section>
+            <section><time>40–105</time><div><h2 data-editable>LIFECYCLE AND DYNAMIC SEGMENTATION</h2><p data-editable>Lifecycle logic, AER, hidden states, and migration</p></div></section>
+            <section><time>105–170</time><div><h2 data-editable>CUSTOMER VALUE AND CHOICE</h2><p data-editable>CLV, RFM, lost customers, and choice models</p></div></section>
+          </div>
+        </article>`,
+      pageNumber: "2"
+    },
     "5": {
       html: slide("Five Sources of Customer Dynamics: Individual Level", `
         <div class="dynamics-source-table">
