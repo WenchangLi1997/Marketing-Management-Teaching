@@ -115,7 +115,7 @@
     "hotel-aer-example": {
       html: slide("Dynamic Segmentation: Hotel Example", `
         <figure class="hotel-aer-figure">
-          <a href="../../assets/images/chapter-03-elements/slide-55-object-00.png" target="_blank" rel="noopener noreferrer"><img src="../../assets/images/chapter-03-elements/slide-55-object-00.png" alt="Hotel customer segments across acquisition, expansion, and retention, with migration paths and triggers"></a>
+          <a href="../../assets/images/chapter-03-elements/hotel-dynamic-segmentation-user.png" target="_blank" rel="noopener noreferrer"><img src="../../assets/images/chapter-03-elements/hotel-dynamic-segmentation-user.png" alt="Hotel customer segments across acquisition, expansion, and retention, with migration paths and triggers"></a>
         </figure>
       `, "hotel-aer-slide")
     },
@@ -183,6 +183,15 @@
           <p class="discussion-question" data-editable>Which customer signals would tell a manager that a relationship is moving toward a communal or damaged state?</p>
         </div>
       `)
+    },
+    "26": {
+      html: slide("CLV Approach: Australia and New Zealand CMO Survey", `
+        <ul class="slide-list clv-survey-points" data-editable>
+          <li>A survey asked 255 CMOs and marketing directors in Australia and New Zealand about their use of customer lifetime value.</li>
+          <li>Respondents who always measured each customer’s lifetime value reported an average 16% annual increase in their marketing budget, versus 0% among those who did not measure it.</li>
+          <li>About 75% of respondents reported some level of CLV activity within their organization.</li>
+        </ul>
+      `, "clv-survey-slide")
     },
     "27": {
       html: slide("CLV Accounts for Varying Profits Across Customers", `
@@ -330,9 +339,14 @@
       `)
     },
     "42": {
-      html: slide("Choice Models and Diminishing Sensitivity", `
-        <div class="choice-curve-layout"><div class="choice-curve"><span class="axis-y" data-editable>Marginal effect of marketing</span><span class="axis-x" data-editable>Probability of choosing the alternative</span><i class="curve-line"></i><b class="midpoint" data-editable>0.5</b></div><div><ul class="slide-list" data-editable><li>Choice models assume that customers select the option with the highest individual utility.</li><li>Marketing has the greatest marginal effect for customers who are close to indifferent.</li><li>Additional effort has less effect when the choice probability is already near zero or one.</li></ul></div></div>
-      `)
+      html: slide("Choice (Logit) Models Integrate Important Characteristics of Consumer Behavior", `
+        <figure class="choice-original-figure"><img src="../../assets/images/chapter-03-elements/slide-42-choice-chart.png" alt="Original Chapt 3 slide 42 chart: marketing actions have the greatest marginal impact when the probability of choosing an alternative is 0.5"></figure>
+        <ul class="slide-list choice-original-points" data-editable>
+          <li>Consumers make rational choices based on their individual utility, with diminishing sensitivity to marketing effort.</li>
+          <li>Marketing has the highest effect on people who are “sitting on the fence” (i.e., a 0.5 probability of choosing an alternative).</li>
+        </ul>
+        <p class="slide-source" data-editable>See Data Analytic Technique 3.2 for more details. Chart reproduced from Chapt 3, slide 42.</p>
+      `, "choice-original-slide")
     },
     "44": {
       html: slide("Choice Model Example: MBA Program Inputs", `

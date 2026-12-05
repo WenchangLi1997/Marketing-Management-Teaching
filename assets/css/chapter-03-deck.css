@@ -961,20 +961,59 @@ body {
 #deck[data-week="4"] .hotel-aer-figure {
   display: grid;
   place-items: center;
-  height: 345px;
+  height: 330px;
+  overflow: hidden;
   margin: 0;
 }
 #deck[data-week="4"] .hotel-aer-figure a {
   display: grid;
   place-items: center;
   width: 100%;
-  height: 100%;
+  height: 330px;
 }
 #deck[data-week="4"] .hotel-aer-figure img {
   display: block;
+  width: 100%;
+  height: 320px;
   max-width: 100%;
-  max-height: 100%;
+  max-height: 320px;
   object-fit: contain;
+}
+
+/* The CLV survey now uses the space previously occupied by a tiny image. */
+#deck[data-week="4"] .clv-survey-slide .custom-title { font-size: 29px; }
+#deck[data-week="4"] .clv-survey-points {
+  padding-top: 22px;
+  font-size: 24px;
+  line-height: 1.32;
+}
+#deck[data-week="4"] .clv-survey-points li { margin-bottom: 29px; }
+
+/* The original logit chart replaces the schematic drawing. */
+#deck[data-week="4"] .choice-original-slide .custom-title {
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  font-size: 27px;
+  line-height: 1.02;
+}
+#deck[data-week="4"] .choice-original-figure {
+  width: 700px;
+  margin: 0 auto 9px;
+}
+#deck[data-week="4"] .choice-original-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#deck[data-week="4"] .choice-original-points {
+  font-size: 18px;
+  line-height: 1.16;
+}
+#deck[data-week="4"] .choice-original-points li { margin-bottom: 7px; }
+#deck[data-week="4"] .choice-original-slide .slide-source {
+  margin-top: 6px;
+  color: #69737b;
+  font-size: 10px;
 }
 
 /* Original Chapter 3 CLV arguments, with readable vector formulas and figure. */
