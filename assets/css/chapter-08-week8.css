@@ -190,6 +190,15 @@
   max-height: 410px;
   object-fit: contain;
 }
+#deck[data-week="8"] .week8-metrics-diagram .week8-image-link img {
+  max-width: 720px;
+  max-height: 350px;
+}
+#deck[data-week="8"] .week8-framework-original-slide .custom-title { font-size: 28px; }
+#deck[data-week="8"] .week8-framework-original-slide .week8-image-link img {
+  max-width: 870px;
+  max-height: 390px;
+}
 #deck[data-week="8"] .week8-metrics-loyalty .custom-title { font-size: 28px; }
 #deck[data-week="8"] .week8-loyalty-split {
   display: grid;

@@ -98,6 +98,7 @@
     "45": { html: metricsImage("Types of Metrics", 45, "week8-metrics-table", "Original Chapt 8 slide 45: marketing functions, marketing terms, and financial analogs") },
     "46": { html: metricsImage("Net Marketing Contribution as a Chain Ratio", 46, "week8-metrics-chain", "Original Chapt 8 slide 46 net marketing contribution chain ratio, without the note bubble") },
     "47": { html: metricsImage("MROS and MROI Can Benchmark Entities", 47, "week8-metrics-benchmark", "Original Chapt 8 slide 47 marketing return on sales and marketing return on investment diagram") },
-    "48": { html: metricsImage("Effective Marketing Dashboards Capture Multiple Views", 48, "week8-metrics-dashboard", "Original Chapt 8 slide 48 internal and external performance dashboard") }
+    "48": { html: metricsImage("Effective Marketing Dashboards Capture Multiple Views", 48, "week8-metrics-dashboard", "Original Chapt 8 slide 48 internal and external performance dashboard") },
+    "51": { html: imageSlide("Managing Resource Trade-Offs: Framework Overview", "framework-overview-source-51.png", "week8-framework-original-slide", "Original Chapt 8 slide 51 diagram showing inputs, approaches and processes, and outputs for managing resource trade-offs") }
   });
 })();
