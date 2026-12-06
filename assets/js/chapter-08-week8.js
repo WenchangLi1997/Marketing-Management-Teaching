@@ -1,0 +1,63 @@
+(() => {
+  "use strict";
+
+  // Week 8 has its own course sequence. Keep these overrides separate from the
+  // shared chapter source so Week 9 and the original editable content are intact.
+  const items = [
+    ["Introduction", "Why limited and interdependent resources create trade-offs"],
+    ["Approaches for Managing Resource Trade-Offs", "Heuristics, attribution, response models, optimization, and metrics"],
+    ["Case Workshop", "Workshop content to be added"],
+    ["Framework for Managing Resource Trade-Offs", "Inputs, outputs, and the five-step allocation process"],
+    ["Takeaways", "How to connect evidence, budgets, and decisions"]
+  ];
+
+  const rows = active => items.map(([title, description], index) => `
+    <section class="${active === index + 1 ? "active" : ""}">
+      <span>${String(index + 1).padStart(2, "0")}</span>
+      <div><h2 data-editable>${title}</h2><p data-editable>${description}</p></div>
+    </section>`).join("");
+
+  const cover = `
+    <article class="allocation-week-cover">
+      <p class="allocation-cover-kicker" data-editable>WEEK 8 · MARKETING PRINCIPLE #4</p>
+      <h1 data-editable>All Resources Are Limited</h1>
+      <p class="allocation-cover-subtitle" data-editable>MANAGING RESOURCE TRADE-OFFS</p>
+      <svg class="allocation-resource-symbol" viewBox="0 0 184 84" role="img" aria-label="A fixed budget divided across three priorities">
+        <path d="M17 18h150M17 70h150" fill="none" stroke="#173f63" stroke-width="2"/>
+        <rect x="18" y="27" width="42" height="32" rx="4" fill="#173f63"/>
+        <rect x="64" y="27" width="57" height="32" rx="4" fill="#c91f2c"/>
+        <rect x="125" y="27" width="42" height="32" rx="4" fill="#8fb0c8"/>
+        <path d="M60 23v40M121 23v40" stroke="#fff" stroke-width="2"/>
+      </svg>
+      <p class="allocation-cover-author" data-editable>Yixing Chen &nbsp;|&nbsp; Associate Professor of Marketing</p>
+    </article>`;
+
+  const openingAgenda = `
+    <article class="allocation-opening-agenda">
+      <p class="allocation-agenda-kicker" data-editable>WEEK 8 · AGENDA · FIVE PARTS</p>
+      <h1 data-editable>From limited resources to better allocation decisions</h1>
+      <div class="allocation-session-plan">${rows(0)}</div>
+    </article>`;
+
+  const sectionAgenda = active => `
+    <article class="custom-layout agenda-slide week8-agenda-slide">
+      <h1 class="custom-title" data-editable>Agenda</h1>
+      <div class="custom-body"><div class="vertical-agenda week8-vertical-agenda">${rows(active)}</div></div>
+    </article>`;
+
+  const workshop = `
+    <article class="custom-layout week8-workshop-slide">
+      <h1 class="custom-title" data-editable>Case Workshop</h1>
+      <div class="custom-body"><div class="week8-workshop-space" aria-hidden="true"></div></div>
+    </article>`;
+
+  Object.assign(window.chapter8Revisions, {
+    "1": { html: cover, className: "allocation-week-cover-canvas", pageNumber: "1" },
+    "2": { html: openingAgenda, className: "allocation-opening-agenda-canvas" },
+    "13": { html: sectionAgenda(2) },
+    "week8-agenda-case": { html: sectionAgenda(3) },
+    "week8-case-placeholder": { html: workshop },
+    "week8-agenda-framework": { html: sectionAgenda(4) },
+    "week8-agenda-takeaways": { html: sectionAgenda(5) }
+  });
+})();

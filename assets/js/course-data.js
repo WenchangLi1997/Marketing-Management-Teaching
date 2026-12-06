@@ -148,20 +148,10 @@ window.courseData = {
       date: "8-Mar-2027",
       title: "Principle 4: Resource trade-offs",
       description:
-        "Resource trade-offs in one session: introduction, attribution and response models, optimization, marketing metrics, the resource-allocation framework, and the Double Machine Learning case workshop.",
+        "Introduction to limited resources; approaches to resource allocation, including attribution, response models, optimization, and marketing metrics; a case workshop to be added; and the framework for managing resource trade-offs.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-08-resource-tradeoffs.html" },
-        ],
-        data: [
-          { label: "SkyLink workshop dataset", url: "./materials/data/week-09-dml-marketing-allocation.csv" },
-        ],
-        code: [
-          { label: "Python DML workshop", url: "./materials/code/week-09-dml-workshop.py" },
-        ],
-        other: [
-          { label: "DoubleML documentation", url: "https://docs.doubleml.org/" },
-          { label: "Chernozhukov et al. (2018)", url: "https://academic.oup.com/ectj/article/21/1/C1/5056401" },
         ],
       },
     },
