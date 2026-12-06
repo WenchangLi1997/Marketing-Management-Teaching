@@ -9,48 +9,78 @@
 
   const source = text => `<p class="slide-source" data-editable>${text}</p>`;
 
-  const week6Agenda = active => slide("Agenda", `
+  const week6AgendaItems = [
+    ["Introduction", "Why competitive reactions make a durable advantage essential"],
+    ["Approaches for Managing Sustainable Competitive Advantage", "Brand, offering, and relationship equity; marketing experiments"],
+    ["Case Workshop", "Case materials will be added"]
+  ];
+  const week7AgendaItems = [
+    ["Framework for Managing Sustainable Competitive Advantage", "Inputs, outputs, and the AER and BOR grids"],
+    ["Case Workshop", "Case materials will be added"],
+    ["AI Frontier", "Identifying market structure from social engagement"]
+  ];
+  const sectionAgenda = (items, active) => slide("Agenda", `
     <div class="vertical-agenda advantage-agenda">
-      <section class="${active === 1 ? "active" : ""}"><span>01</span><div><h2 data-editable>Introduction</h2><p data-editable>Why competitive reactions make sustainable advantage essential</p></div></section>
-      <section class="${active === 2 ? "active" : ""}"><span>02</span><div><h2 data-editable>Approaches</h2><p data-editable>Brand, offering, and relationship equity—and how to measure them</p></div></section>
+      ${items.map(([title, description], index) => `<section class="${active === index + 1 ? "active" : ""}"><span>${String(index + 1).padStart(2, "0")}</span><div><h2 data-editable>${title}</h2><p data-editable>${description}</p></div></section>`).join("")}
     </div>
   `, "agenda-slide");
-
-  const week7Agenda = active => slide("Agenda", `
-    <div class="vertical-agenda advantage-agenda week-seven-agenda">
-      <section class="${active === 1 ? "active" : ""}"><span>01</span><div><h2 data-editable>Framework</h2><p data-editable>Inputs, outputs, and the process for managing sustainable advantage</p></div></section>
-      <section class="${active === 2 ? "active" : ""}"><span>02</span><div><h2 data-editable>AI Frontier</h2><p data-editable>Inferring dynamic market structure from social-engagement embeddings</p></div></section>
-      <section class="${active === 3 ? "active" : ""}"><span>03</span><div><h2 data-editable>Takeaways</h2><p data-editable>Connecting customer value, competitive response, and defensibility</p></div></section>
-    </div>
-  `, "agenda-slide");
+  const openingAgenda = (week, items, headline) => `
+    <article class="advantage-opening-agenda">
+      <p class="advantage-agenda-kicker" data-editable>WEEK ${week} · AGENDA · THREE PARTS</p>
+      <h1 data-editable>${headline}</h1>
+      <div class="advantage-session-plan">
+        ${items.map(([title, description], index) => `<section><span>${String(index + 1).padStart(2, "0")}</span><div><h2 data-editable>${title}</h2><p data-editable>${description}</p></div></section>`).join("")}
+      </div>
+    </article>`;
+  const advantageCover = week => `
+    <article class="advantage-week-cover">
+      <p class="advantage-cover-kicker" data-editable>WEEK ${week} · MARKETING PRINCIPLE #3</p>
+      <h1 data-editable>All Competitors React</h1>
+      <p class="advantage-cover-subtitle" data-editable>MANAGING SUSTAINABLE COMPETITIVE ADVANTAGE</p>
+      <svg class="advantage-reaction-symbol" viewBox="0 0 170 76" role="img" aria-label="Competing responses around a defensible advantage">
+        <path d="M84 8 111 19v19c0 13-9 23-27 30-18-7-27-17-27-30V19Z" fill="#f7f9fb" stroke="#173f63" stroke-width="3"/>
+        <path d="m72 38 9 9 18-20" fill="none" stroke="#c91f2c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M9 31h34m-8-8 8 8-8 8M161 48h-34m8-8-8 8 8 8" fill="none" stroke="#173f63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p class="advantage-cover-author" data-editable>Yixing Chen &nbsp;|&nbsp; Associate Professor of Marketing</p>
+    </article>`;
+  const workshopPlaceholder = slide("Case Workshop", `
+    <div class="advantage-workshop-placeholder"><span data-editable>Case materials to be added</span></div>
+  `, "advantage-workshop-slide");
 
   window.chapter4Revisions = {
     "week7-cover": {
-      html: `
-        <article class="advantage-cover">
-          <p class="cover-school" data-editable>Lee Kong Chian School of Business, Singapore Management University</p>
-          <h1 data-editable>Marketing Management</h1>
-          <h2 data-editable>Week 7 · Managing Sustainable Competitive Advantage</h2>
-          <p class="cover-principle" data-editable>Marketing Principle #3: All Competitors React</p>
-          <p class="cover-author" data-editable>Yixing Chen | Associate Professor of Marketing</p>
-        </article>`,
-      className: "full-bleed advantage-cover-canvas",
+      html: advantageCover(7),
+      className: "advantage-week-cover-canvas",
       pageNumber: "1"
     },
     "1": {
-      html: `
-        <article class="advantage-cover">
-          <p class="cover-school" data-editable>Lee Kong Chian School of Business, Singapore Management University</p>
-          <h1 data-editable>Marketing Management</h1>
-          <h2 data-editable>Week 6 · Managing Sustainable Competitive Advantage</h2>
-          <p class="cover-principle" data-editable>Marketing Principle #3: All Competitors React</p>
-          <p class="cover-author" data-editable>Yixing Chen | Associate Professor of Marketing</p>
-        </article>`,
-      className: "full-bleed advantage-cover-canvas",
+      html: advantageCover(6),
+      className: "advantage-week-cover-canvas",
       pageNumber: "1"
     },
-    "2": { html: week6Agenda(1) },
-    "13": { html: week6Agenda(2) },
+    "2": { html: openingAgenda(6, week6AgendaItems, "From competitive reaction to a defensible position") },
+    "12": {
+      html: slide("Competitive Reaction: A Fundamental Assumption of Marketing Strategy", `
+        <div class="competition-principle-layout">
+          <p data-editable>Competitors can displace firms in many different ways:</p>
+          <ul class="slide-list" data-editable>
+            <li>Technical innovations can launch a disruptive offering.</li>
+            <li>Rivals can exploit changes in customers’ desires and the environment.</li>
+            <li>Entrepreneurs constantly seek better ways to solve a problem.</li>
+            <li>“Me-too” competitors can improve an existing execution.</li>
+          </ul>
+          <p data-editable>Managers therefore need to anticipate reactions and build advantages that withstand competitive attacks.</p>
+          <div class="competition-principle-statement"><span data-editable><strong>Marketing principle #3:</strong> all competitors react, so a firm must manage its sustainable competitive advantage.</span></div>
+        </div>
+      `, "competition-principle-slide")
+    },
+    "13": { html: sectionAgenda(week6AgendaItems, 2) },
+    "week6-agenda-case": { html: sectionAgenda(week6AgendaItems, 3) },
+    "week6-case-placeholder": { html: workshopPlaceholder },
+    "week7-opening-agenda": { html: openingAgenda(7, week7AgendaItems, "From the SCA framework to new market structure") },
+    "week7-agenda-case": { html: sectionAgenda(week7AgendaItems, 2) },
+    "week7-case-placeholder": { html: workshopPlaceholder },
 
     "24": {
       html: slide("Marketing Experiments", `
@@ -137,9 +167,9 @@
       `, "experiment-slide")
     },
 
-    "33": { html: week7Agenda(1) },
-    "44": { html: week7Agenda(3) },
-    "49": { html: week7Agenda(2) },
+    "33": { html: sectionAgenda(week7AgendaItems, 1) },
+    "44": { hidden: true },
+    "49": { html: sectionAgenda(week7AgendaItems, 3) },
     "50": {
       html: slide("AI Frontier: Identifying Market Structure from Social Engagement", `
         <div class="ai-opening">

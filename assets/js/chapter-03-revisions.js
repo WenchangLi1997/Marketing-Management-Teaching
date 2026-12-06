@@ -46,11 +46,15 @@
     "2": {
       html: `
         <article class="week4-agenda-layout">
-          <p class="week4-agenda-kicker" data-editable>AGENDA · FIVE PARTS</p>
+          <p class="week4-agenda-kicker" data-editable>AGENDA · 170-MINUTE PLAN, FLEXIBLE</p>
           <h1 data-editable>From changing needs to customer decisions</h1>
-          <p class="week4-agenda-subtitle" data-editable>Marketing Principle #2: All Customers Change</p>
+          <p class="week4-agenda-subtitle" data-editable>Introduction, approaches, a TKL case workshop, framework, and takeaways.</p>
           <div class="week4-session-plan">
-            ${agendaItems.map((item, index) => `<section><time>${String(index + 1).padStart(2, "0")}</time><div><h2 data-editable>${item}</h2></div></section>`).join("")}
+            <section><time>00–25</time><div><h2 data-editable>INTRODUCTION</h2><p data-editable>Why and how customers change</p></div></section>
+            <section><time>25–100</time><div><h2 data-editable>APPROACHES FOR MANAGING CUSTOMER DYNAMICS</h2><p data-editable>Lifecycle, dynamic segmentation, CLV, and choice models</p></div></section>
+            <section><time>100–140</time><div><h2 data-editable>CASE WORKSHOP</h2><p data-editable>Acquisition and expansion choice models in the TKL case</p></div></section>
+            <section><time>140–160</time><div><h2 data-editable>FRAMEWORK FOR MANAGING CUSTOMER DYNAMICS</h2><p data-editable>Connect inputs, analyses, and AER decisions</p></div></section>
+            <section><time>160–170</time><div><h2 data-editable>TAKEAWAYS</h2><p data-editable>What to carry into the next principle</p></div></section>
           </div>
         </article>`,
       pageNumber: "2"
@@ -75,7 +79,7 @@
             <li>Thus, customer dynamics are a fundamental “problem” that all firms must address when developing an effective marketing strategy.</li>
             <li>Customers change; failure to understand and address these dynamics will lead to poor business performance.</li>
           </ul>
-          <div class="dynamics-principle" data-editable><strong>Marketing principle #2:</strong>&nbsp;all customers change and an effective marketing strategy must manage customer dynamics.</div>
+          <div class="dynamics-principle"><span data-editable><strong>Marketing principle #2:</strong> all customers change and an effective marketing strategy must manage customer dynamics.</span></div>
         </div>
       `, "dynamics-principle-slide")
     },

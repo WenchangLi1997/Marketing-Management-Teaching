@@ -883,9 +883,10 @@ body {
   color: #fff;
   background: #163f63;
   text-align: center;
-  font-size: 19px;
+  font-size: 17px;
   line-height: 1.2;
 }
+#deck[data-week="4"] .dynamics-principle span { white-space: nowrap; }
 
 /* Imported body slides have no paragraph-before values in the original deck. */
 #deck[data-week="4"] .ppt-text[data-shape-name^="Content Placeholder"] .ppt-paragraph {

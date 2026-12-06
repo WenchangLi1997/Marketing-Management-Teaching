@@ -105,7 +105,7 @@ window.courseData = {
       date: "15-Feb-2027",
       title: "Principle 3 · Part 1: Sustainable competitive advantage",
       description:
-        "Why competitor reactions make sustainable advantage essential, followed by market-based sources of advantage, brand–offering–relationship equity, and marketing experiments for measuring incremental impact.",
+        "Introduction and approaches for managing sustainable competitive advantage: competitor reactions, brand–offering–relationship equity, and marketing experiments. A case workshop section is reserved for forthcoming materials.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-06-sustainable-competitive-advantage.html" },
@@ -116,9 +116,9 @@ window.courseData = {
     {
       number: 7,
       date: "22-Feb-2027",
-      title: "Principle 3 · Part 2: Framework and AI Frontier",
+      title: "Principle 3 · Part 2: Framework, Case Workshop, and AI Frontier",
       description:
-        "The sustainable-advantage framework connects market and competitor inputs to brand, offering, and relationship outcomes. The AI Frontier uses social-engagement embeddings to discover dynamic market structure beyond predefined categories.",
+        "The sustainable-advantage framework connects market and competitor inputs to brand, offering, and relationship outcomes. A case workshop section is reserved for forthcoming materials. The AI Frontier uses social-engagement embeddings to discover dynamic market structure.",
       ai: "AI Frontier 3: Embedding-based market structure from social engagement",
       resources: {
         slides: [
