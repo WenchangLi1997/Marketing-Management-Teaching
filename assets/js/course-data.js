@@ -7,10 +7,9 @@ window.courseData = {
     {
       number: 1,
       date: "11-Jan-2027",
-      title: "Introduction, syllabus, Four Principles, and Python warm-up",
+      title: "An Evidence-Based Approach to Better Marketing Decisions",
       description:
-        "Course orientation and an overview of the four recurring marketing problems. The session also introduces the role of analytics and provides a short Python warm-up in Google Colab.",
-      ai: "Brief overview of AI in marketing",
+        "A Ferrari boardroom case introduces evidence-based marketing decisions and the four marketing principles. The week also covers the course syllabus and an optional customer satisfaction analysis using Python in Google Colab.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-01-introduction.html" },
@@ -33,9 +32,9 @@ window.courseData = {
     {
       number: 2,
       date: "18-Jan-2027",
-      title: "Principle 1 · Part 1: Customer heterogeneity",
+      title: "Marketing Principle #1 · Part 1: All Customers Differ",
       description:
-        "Customer heterogeneity, the evolution of approaches for managing it, and the STP and customer-centric approaches. Cases include Macy’s versus TJ Maxx, the U.S. OTC hearing-aid market, Spotify, DentMax, and Sainsbury’s.",
+        "Why customers differ, how firms moved from mass marketing to STP and customer-centric approaches, and how DentMax applies factor analysis, clustering, classification, targeting, and positioning. Other examples include Macy’s versus TJ Maxx, OTC hearing aids, Spotify, and Sainsbury’s.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-02-segmentation.html" },
@@ -52,9 +51,9 @@ window.courseData = {
     {
       number: 3,
       date: "25-Jan-2027",
-      title: "Principle 1 · Part 2: Framework, case workshop, and AI Frontier",
+      title: "Marketing Principle #1 · Part 2: Framework, Case Workshop, and AI Frontier",
       description:
-        "The customer heterogeneity framework, followed by a Smartwatch market segmentation case workshop in Python and an AI Frontier on semantic clustering of Amazon Fine Food Reviews.",
+        "The framework for managing customer heterogeneity leads into a Smartwatch segmentation workshop using K-means in Python. The AI Frontier then uses text embeddings to cluster Amazon Fine Food Reviews.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-03-clustering-ai.html" },
@@ -77,9 +76,9 @@ window.courseData = {
     {
       number: 4,
       date: "1-Feb-2027",
-      title: "Principle 2: Customer dynamics",
+      title: "Marketing Principle #2: All Customers Change",
       description:
-        "Marketing Principle #2: why customers change, how to manage acquisition, expansion, and retention, and how customer lifetime value and choice models inform decisions. The TKL case workshop applies separate choice models to acquisition and expansion before bringing the analyses together in the managing customer dynamics framework.",
+        "Why customers change and how lifecycle thinking, dynamic segmentation, customer lifetime value, and choice models guide acquisition, expansion, and retention. A TKL case workshop compares acquisition and expansion models before the framework brings the decisions together.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-04-customer-dynamics.html" },
@@ -95,7 +94,7 @@ window.courseData = {
     {
       number: 5,
       date: "8-Feb-2027",
-      title: "Holiday · No class",
+      title: "Holiday · No Class",
       description: "No class is scheduled this week.",
       noClass: true,
       resources: {},
@@ -103,9 +102,9 @@ window.courseData = {
     {
       number: 6,
       date: "15-Feb-2027",
-      title: "Principle 3 · Part 1: Sustainable competitive advantage",
+      title: "Marketing Principle #3 · Part 1: All Competitors React",
       description:
-        "Introduction and approaches for managing sustainable competitive advantage: competitor reactions, brand–offering–relationship equity, and marketing experiments. The Exteriors Inc. workshop uses conjoint analysis to compare responses to a competitive attack.",
+        "Why competitors react and how brand, offering, and relationship equity can support a sustainable competitive advantage. Marketing experiments and an Exteriors Inc. conjoint analysis workshop connect those approaches to a competitive response.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-06-sustainable-competitive-advantage.html" },
@@ -122,10 +121,10 @@ window.courseData = {
     {
       number: 7,
       date: "22-Feb-2027",
-      title: "Principle 3 · Part 2: Framework, Case Workshop, and AI Frontier",
+      title: "Marketing Principle #3 · Part 2: Framework, Case Workshop, and AI Frontier",
       description:
-        "The sustainable-advantage framework connects market and competitor inputs to brand, offering, and relationship outcomes. The MobilMax case workshop uses conjoint analysis to design a new tablet. The AI Frontier uses social-engagement embeddings to discover dynamic market structure.",
-      ai: "AI Frontier 3: Embedding-based market structure from social engagement",
+        "The sustainable competitive advantage framework links inputs and decisions through AER and BOR grids. A MobilMax conjoint analysis workshop evaluates a new tablet, followed by an AI Frontier on market structure learned from social engagement.",
+      ai: "AI Frontier 3: Embedding-Based Market Structure from Social Engagement",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-07-sca-ai-frontier.html" },
@@ -146,9 +145,9 @@ window.courseData = {
     {
       number: 8,
       date: "8-Mar-2027",
-      title: "Principle 4: Resource trade-offs",
+      title: "Marketing Principle #4: All Resources Are Limited",
       description:
-        "Introduction to limited resources and analytical approaches to allocation. The BRT Tribune case workshop estimates advertising response and compares fixed-budget sales force allocations. Marketing metrics and the resource trade-offs framework connect the analysis to management decisions.",
+        "Why limited resources require trade-offs, how attribution and response models support allocation, and how BRT Tribune compares fixed-budget sales force allocations. Marketing metrics and the framework for managing resource trade-offs complete the week.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-08-resource-tradeoffs.html" },
@@ -164,14 +163,14 @@ window.courseData = {
     {
       number: 9,
       date: "15-Mar-2027",
-      title: "Interesting topics",
+      title: "Interesting Topics",
       description: "Topics and materials will be announced later.",
       resources: {},
     },
     {
       number: 10,
       date: "22-Mar-2027",
-      title: "Exam practice",
+      title: "Exam Practice",
       description: "Practice applying the course principles and analytical frameworks to exam-style questions.",
       resources: {},
     },
