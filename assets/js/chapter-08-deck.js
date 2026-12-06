@@ -90,6 +90,9 @@
       if (shape.verticalAnchor === 2) box.style.justifyContent = "center";
 
       for (const paragraph of shape.paragraphs) {
+        // PowerPoint placeholders often end with empty bulleted paragraphs.
+        // Ignore them so they do not render as stray dots or arrows.
+        if (!paragraph.text?.trim()) continue;
         const row = document.createElement("p");
         row.className = "ppt-paragraph";
         row.style.marginTop = `${shape.h < 40 ? 0 : paragraph.before || 0}px`;

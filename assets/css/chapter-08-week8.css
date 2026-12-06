@@ -1,4 +1,10 @@
 /* Week 8 only. Matches the Week 7 cover and five-part agenda. */
+#deck[data-week="8"] .slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 #deck[data-week="8"] .allocation-week-cover-canvas,
 #deck[data-week="8"] .allocation-week-cover-canvas .custom-slide { background: #fff; }
 
@@ -131,4 +137,47 @@
   height: 345px;
   border: 1px solid #e1e7eb;
   background: #f7f9fa;
+}
+
+/* High-resolution figures from the supplied Chapter 8 deck and portfolio image. */
+#deck[data-week="8"] .week8-original-image-slide .custom-title {
+  max-width: 856px;
+  font-size: 27px;
+  white-space: nowrap;
+}
+#deck[data-week="8"] .week8-original-image-slide .custom-body {
+  display: grid;
+  place-items: center;
+  height: 422px;
+}
+#deck[data-week="8"] .week8-image-link {
+  display: block;
+  line-height: 0;
+  text-align: center;
+}
+#deck[data-week="8"] .week8-original-image-slide .week8-image-link img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+}
+#deck[data-week="8"] .week8-portfolio-slide .custom-body {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+}
+#deck[data-week="8"] .week8-portfolio-slide .week8-image-link img {
+  display: block;
+  width: 780px;
+  max-width: 100%;
+  height: auto;
+}
+#deck[data-week="8"] .week8-portfolio-questions {
+  margin: 12px 0 0;
+  color: #102c42;
+  font-size: 19px;
+  line-height: 1.1;
+  text-align: center;
 }

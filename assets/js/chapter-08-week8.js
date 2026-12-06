@@ -51,10 +51,34 @@
       <div class="custom-body"><div class="week8-workshop-space" aria-hidden="true"></div></div>
     </article>`;
 
+  const imageSlide = (title, filename, imageClass, alt) => `
+    <article class="custom-layout week8-original-image-slide ${imageClass}">
+      <h1 class="custom-title" data-editable>${title}</h1>
+      <div class="custom-body">
+        <a class="week8-image-link" href="../../assets/images/chapter-08-week8/${filename}" target="_blank" rel="noopener noreferrer" aria-label="Open the original figure at full size">
+          <img src="../../assets/images/chapter-08-week8/${filename}" alt="${alt}" />
+        </a>
+      </div>
+    </article>`;
+
   Object.assign(window.chapter8Revisions, {
     "1": { html: cover, className: "allocation-week-cover-canvas", pageNumber: "1" },
     "2": { html: openingAgenda, className: "allocation-opening-agenda-canvas" },
+    "5": { html: `
+      <article class="custom-layout week8-portfolio-slide">
+        <h1 class="custom-title" data-editable>Firms Often Make Poor Allocation Decisions</h1>
+        <div class="custom-body">
+          <a class="week8-image-link" href="../../assets/images/chapter-08-week8/portfolio-comparison.png" target="_blank" rel="noopener noreferrer" aria-label="Open the two portfolio charts at full size">
+            <img src="../../assets/images/chapter-08-week8/portfolio-comparison.png" alt="Portfolio A and Portfolio B across the product life cycle" />
+          </a>
+          <p class="week8-portfolio-questions" data-editable>How do these portfolios differ? &nbsp; Which is stronger? &nbsp; Why would this happen?</p>
+        </div>
+      </article>` },
+    "8": { html: imageSlide("Sources of Resource Trade-Offs", "sources-resource-tradeoffs-1.png", "week8-table-slide", "Original Chapt 8 table: limited resources, customer needs, and product life cycle") },
+    "9": { html: imageSlide("Sources of Resource Trade-Offs, Con’t.", "sources-resource-tradeoffs-2.png", "week8-table-slide", "Original Chapt 8 table: competitive changes and marketing effectiveness") },
     "13": { html: sectionAgenda(2) },
+    "14": { html: imageSlide("Evolution of Approaches for Managing Resource Trade-Offs", "evolution-approaches.png", "week8-evolution-slide", "Original Chapt 8 diagram of the heuristic and data eras") },
+    "23": { html: imageSlide("Components of Experimental Attribution", "experimental-attribution-components.png", "week8-attribution-slide", "Original Chapt 8 table of intervention, outcome, design, and control group") },
     "week8-agenda-case": { html: sectionAgenda(3) },
     "week8-case-placeholder": { html: workshop },
     "week8-agenda-framework": { html: sectionAgenda(4) },
