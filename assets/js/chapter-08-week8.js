@@ -79,6 +79,7 @@
     "13": { html: sectionAgenda(2) },
     "14": { html: imageSlide("Evolution of Approaches for Managing Resource Trade-Offs", "evolution-approaches.png", "week8-evolution-slide", "Original Chapt 8 diagram of the heuristic and data eras") },
     "23": { html: imageSlide("Components of Experimental Attribution", "experimental-attribution-components.png", "week8-attribution-slide", "Original Chapt 8 table of intervention, outcome, design, and control group") },
+    "34": { html: imageSlide("Examples: Response Model’s Functional Form", "response-model-functional-forms.png", "week8-functional-forms-slide", "Original Chapt 8 diagrams of linear, saturation, and S-shaped response functions") },
     "week8-agenda-case": { html: sectionAgenda(3) },
     "week8-case-placeholder": { html: workshop },
     "week8-agenda-framework": { html: sectionAgenda(4) },
