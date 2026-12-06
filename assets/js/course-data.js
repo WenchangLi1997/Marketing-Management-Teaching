@@ -105,11 +105,17 @@ window.courseData = {
       date: "15-Feb-2027",
       title: "Principle 3 · Part 1: Sustainable competitive advantage",
       description:
-        "Introduction and approaches for managing sustainable competitive advantage: competitor reactions, brand–offering–relationship equity, and marketing experiments. A case workshop section is reserved for forthcoming materials.",
+        "Introduction and approaches for managing sustainable competitive advantage: competitor reactions, brand–offering–relationship equity, and marketing experiments. The Exteriors Inc. workshop uses conjoint analysis to compare responses to a competitive attack.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-06-sustainable-competitive-advantage.html" },
           { label: "PDF", url: "./materials/slides/week-06-sustainable-competitive-advantage.pdf" },
+        ],
+        data: [
+          { label: "Exteriors Inc. case data (Excel)", url: "./materials/data/EINC%20Case%20Data%20File%20%281%29.xlsx" },
+        ],
+        code: [
+          { label: "Exteriors Inc. conjoint notebook", url: "./materials/code/EINC_Conjoint_Analysis.ipynb" },
         ],
       },
     },

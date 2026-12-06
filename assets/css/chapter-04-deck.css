@@ -853,6 +853,71 @@ body {
   font-size: 23px;
 }
 
+/* Week 6: original source figures and Exteriors Inc. case workshop. */
+#deck[data-week="6"] .einc-slide .custom-title { font-size: 29px; white-space: nowrap; }
+#deck[data-week="6"] .einc-original-slide .custom-title { font-size: 26px; }
+#deck[data-week="6"] .einc-original-slide .custom-body { display: flex; justify-content: center; }
+.einc-original-figure { position: relative; margin: 0; width: 100%; text-align: center; }
+.einc-original-figure a { display: block; line-height: 0; }
+.einc-original-figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.einc-source-table img { width: 852px; }
+.einc-source-evolution img { height: 392px; }
+.einc-original-figure figcaption { margin-top: 5px; color: #667078; font-size: 10px; line-height: 1.1; }
+.einc-slide .slide-source { bottom: 0; font-size: 9px !important; }
+.einc-context-grid { display: grid; grid-template-columns: 1.04fr .96fr; gap: 26px; align-items: stretch; padding-top: 20px; }
+.einc-lead { color: #26313b; font-size: 22px; line-height: 1.22; }
+.einc-question { margin-top: 24px !important; padding: 16px 18px; border-left: 4px solid #c91f2c; background: #f3f5f6; font-size: 18px; line-height: 1.24; }
+.einc-option-list { display: grid; gap: 12px; }
+.einc-option-list section { display: grid; grid-template-columns: 48px 1fr; gap: 12px; align-items: center; min-height: 86px; padding: 14px 18px; background: #f3f5f6; }
+.einc-option-list section > span { color: #c91f2c; font-size: 22px; font-weight: 700; }
+.einc-option-list strong { color: #102c42; font-size: 21px; }
+.einc-option-list p { margin-top: 5px; font-size: 17px; }
+.einc-stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 9px; }
+.einc-stat-row section { padding: 14px 20px; border-top: 4px solid #c91f2c; background: #f3f5f6; }
+.einc-stat-row strong { display: block; color: #173f63; font-size: 31px; line-height: 1; }
+.einc-stat-row span { display: block; margin-top: 4px; color: #4b555c; font-size: 15px; }
+.einc-attribute-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 15px; margin-top: 19px; }
+.einc-attribute-grid section { padding: 13px 17px; background: #f3f5f6; }
+.einc-attribute-grid h2 { font-size: 20px; }
+.einc-attribute-grid p { font-size: 16px; }
+.einc-note { margin-top: 16px !important; color: #4b555c; font-size: 14.5px; line-height: 1.18; }
+.einc-model-grid { display: grid; grid-template-columns: 1fr .96fr; gap: 32px; padding-top: 14px; }
+.einc-model-grid > div > p { font-size: 17px; line-height: 1.25; }
+.einc-model-steps { display: grid; gap: 10px; margin-top: 19px; }
+.einc-model-steps p { padding: 10px 13px; background: #f3f5f6; font-size: 16px; line-height: 1.2; }
+.einc-code { margin: 15px 0 0; padding: 18px; overflow: hidden; border-left: 4px solid #c91f2c; background: #102c42; color: #fff; font: 17px/1.45 Consolas, "Courier New", monospace; }
+.einc-model-fit { display: grid; gap: 4px; margin-top: 23px; padding: 15px 18px; background: #f3f5f6; }
+.einc-model-fit strong { color: #173f63; font-size: 27px; }
+.einc-model-fit span { font-size: 15px; }
+.einc-result-figure { margin: 0; }
+.einc-result-figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.einc-utilities-slide .einc-result-figure img { width: 820px; }
+.einc-inline-insights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; margin-top: 14px; }
+.einc-inline-insights p { padding: 11px 13px; background: #f3f5f6; font-size: 15px; line-height: 1.16; }
+.einc-inline-insights strong { color: #173f63; font-size: 20px; }
+.einc-chart-split { display: grid; grid-template-columns: 1.38fr .62fr; gap: 27px; align-items: center; margin-top: 13px; }
+.einc-importance-slide .einc-result-figure img { width: 590px; }
+.einc-chart-copy { padding: 14px 16px; border-left: 4px solid #c91f2c; background: #f3f5f6; }
+.einc-chart-copy h2 { margin-bottom: 14px; }
+.einc-chart-copy p { margin: 11px 0; font-size: 17px; }
+.einc-chart-copy strong { color: #173f63; }
+.einc-tradeoff-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 23px; }
+.einc-tradeoff-grid section { min-height: 143px; padding: 17px 19px; border-top: 4px solid #c91f2c; background: #f3f5f6; }
+.einc-tradeoff-grid span { display: block; font-size: 16px; }
+.einc-tradeoff-grid strong { display: block; margin-top: 9px; color: #173f63; font-size: 31px; }
+.einc-tradeoff-grid p { margin-top: 5px; color: #4b555c; font-size: 15px; }
+.einc-tradeoff-explain { display: grid; grid-template-columns: 1fr 1fr; gap: 19px; margin-top: 20px; }
+.einc-tradeoff-explain p { padding: 15px 17px; background: #f3f5f6; font-size: 17px; line-height: 1.24; }
+.einc-scenarios-slide .einc-result-figure img { width: 676px; }
+.einc-scenario-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-top: 10px; }
+.einc-scenario-row p { padding: 9px 10px; background: #f3f5f6; font-size: 13.5px; line-height: 1.1; }
+.einc-scenario-row strong { color: #173f63; }
+.einc-takeaways { display: grid; gap: 13px; margin-top: 18px; }
+.einc-takeaways section { display: grid; grid-template-columns: 52px 1fr; gap: 17px; align-items: start; min-height: 91px; padding: 13px 19px; background: #f3f5f6; }
+.einc-takeaways section > span { color: #c91f2c; font-size: 22px; font-weight: 700; }
+.einc-takeaways h2 { margin: 0 0 5px; font-size: 20px; }
+.einc-takeaways p { font-size: 16px; line-height: 1.2; }
+
 /* Week 6 case photos and crisp, editable source diagrams. */
 #deck[data-week="6"] .sca-photo-case {
   display: grid;

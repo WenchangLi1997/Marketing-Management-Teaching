@@ -12,7 +12,7 @@
   const week6AgendaItems = [
     ["Introduction", "Why competitive reactions make a durable advantage essential"],
     ["Approaches for Managing Sustainable Competitive Advantage", "Brand, offering, and relationship equity; marketing experiments"],
-    ["Case Workshop", "Case materials will be added"]
+    ["Case Workshop", "Exteriors Inc.: conjoint analysis for a competitive response"]
   ];
   const week7AgendaItems = [
     ["Framework for Managing Sustainable Competitive Advantage", "Inputs, outputs, and the AER and BOR grids"],
