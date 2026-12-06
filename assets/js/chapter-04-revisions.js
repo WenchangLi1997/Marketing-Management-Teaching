@@ -16,7 +16,7 @@
   ];
   const week7AgendaItems = [
     ["Framework for Managing Sustainable Competitive Advantage", "Inputs, outputs, and the AER and BOR grids"],
-    ["Case Workshop", "Case materials will be added"],
+    ["Case Workshop", "MobilMax: new product development with conjoint analysis"],
     ["AI Frontier", "Identifying market structure from social engagement"]
   ];
   const sectionAgenda = (items, active) => slide("Agenda", `

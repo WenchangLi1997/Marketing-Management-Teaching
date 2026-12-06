@@ -918,6 +918,74 @@ body {
 .einc-takeaways h2 { margin: 0 0 5px; font-size: 20px; }
 .einc-takeaways p { font-size: 16px; line-height: 1.2; }
 
+/* Week 7: source-figure corrections and MobilMax conjoint workshop. */
+#deck[data-week="7"] .mobilmax-slide .custom-title { font-size: 28px; white-space: nowrap; }
+#deck[data-week="7"] .mobilmax-slide .slide-source { bottom: 0; font-size: 8.5px !important; }
+.mobilmax-figure { margin: 0; }
+.mobilmax-figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.mobilmax-source-figure-slide .custom-body { display: grid; place-items: start center; }
+.mobilmax-framework-figure img { width: 800px; }
+.mobilmax-connections-figure img { width: 550px; }
+.mobilmax-three-steps { display: grid; gap: 16px; margin-top: 22px; }
+.mobilmax-three-steps section { display: grid; grid-template-columns: 52px 1fr; gap: 17px; align-items: start; min-height: 100px; padding: 14px 19px; background: #f3f5f6; }
+.mobilmax-three-steps section > span { color: #c91f2c; font-size: 22px; font-weight: 700; }
+.mobilmax-three-steps h2 { margin: 0 0 7px; font-size: 21px; }
+.mobilmax-three-steps p { font-size: 17px; line-height: 1.2; }
+.mobilmax-grid-explain { display: grid; grid-template-columns: 445px 1fr; gap: 29px; align-items: center; margin-top: 10px; }
+.mobilmax-grid-explain .mobilmax-figure img { width: 445px; max-height: 360px; object-fit: contain; }
+.mobilmax-grid-explain > div > p { margin-bottom: 18px; font-size: 18px; line-height: 1.2; }
+.mobilmax-grid-explain .slide-list { margin-top: 11px; font-size: 17px; }
+.mobilmax-grid-explain .slide-list li { margin-bottom: 8px; }
+.mobilmax-intro { display: grid; grid-template-columns: 1.05fr .95fr; gap: 27px; margin-top: 20px; }
+.mobilmax-intro .lead { font-size: 21px; line-height: 1.22; }
+.mobilmax-question { margin-top: 22px !important; padding: 16px 18px; border-left: 4px solid #c91f2c; background: #f3f5f6; font-size: 18px; line-height: 1.2; }
+.mobilmax-proposals { display: grid; gap: 11px; }
+.mobilmax-proposals section { display: grid; grid-template-columns: 46px 1fr; gap: 12px; align-items: center; min-height: 89px; padding: 13px 17px; background: #f3f5f6; }
+.mobilmax-proposals section > span { color: #c91f2c; font-size: 22px; font-weight: 700; }
+.mobilmax-proposals strong { color: #102c42; font-size: 21px; }
+.mobilmax-proposals p { margin-top: 5px; font-size: 16px; }
+.mobilmax-stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; margin-top: 8px; }
+.mobilmax-stat-row section { padding: 12px 17px; border-top: 4px solid #c91f2c; background: #f3f5f6; }
+.mobilmax-stat-row strong { display: block; color: #173f63; font-size: 29px; line-height: 1; }
+.mobilmax-stat-row span { display: block; margin-top: 4px; font-size: 15px; }
+.mobilmax-attributes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 19px; }
+.mobilmax-attributes section { min-height: 90px; padding: 12px 15px; background: #f3f5f6; }
+.mobilmax-attributes h2 { margin: 0 0 6px; font-size: 19px; }
+.mobilmax-attributes p { font-size: 15px; line-height: 1.15; }
+.mobilmax-note { margin-top: 14px !important; color: #4b555c; font-size: 14px; line-height: 1.19; }
+.mobilmax-model { display: grid; grid-template-columns: 1fr .92fr; gap: 31px; margin-top: 17px; }
+.mobilmax-model h2 { margin-bottom: 14px; }
+.mobilmax-model > div > p { margin-bottom: 18px; font-size: 18px; line-height: 1.23; }
+.mobilmax-code { margin: 0; padding: 18px; border-left: 4px solid #c91f2c; background: #102c42; color: #fff; font: 16px/1.5 Consolas, "Courier New", monospace; }
+.mobilmax-fit { display: grid; gap: 5px; margin-top: 18px; padding: 14px 18px; background: #f3f5f6; }
+.mobilmax-fit strong { color: #173f63; font-size: 27px; }
+.mobilmax-fit span { font-size: 15px; }
+.mobilmax-partworth-figure img { width: 820px; }
+.mobilmax-insights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
+.mobilmax-insights p { padding: 9px 12px; background: #f3f5f6; font-size: 14.5px; line-height: 1.1; }
+.mobilmax-insights strong { color: #173f63; font-size: 18px; }
+.mobilmax-result-split { display: grid; grid-template-columns: 590px 1fr; gap: 23px; align-items: center; margin-top: 17px; }
+.mobilmax-result-split .mobilmax-figure img { width: 590px; }
+.mobilmax-result-copy { padding: 15px 18px; border-left: 4px solid #c91f2c; background: #f3f5f6; }
+.mobilmax-result-copy h2 { margin-bottom: 14px; font-size: 19px; }
+.mobilmax-result-copy p { margin: 9px 0; font-size: 17px; }
+.mobilmax-result-copy strong { color: #173f63; }
+.mobilmax-scenario-split { grid-template-columns: 590px 1fr; }
+.mobilmax-decision-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 23px; margin-top: 22px; }
+.mobilmax-top-profile { display: grid; align-content: center; min-height: 260px; padding: 21px; border-top: 5px solid #c91f2c; background: #f3f5f6; }
+.mobilmax-top-profile span { font-size: 17px; line-height: 1.2; }
+.mobilmax-top-profile strong { display: block; margin: 20px 0; color: #173f63; font-size: 38px; }
+.mobilmax-top-profile p { font-size: 18px; line-height: 1.2; }
+.mobilmax-next-tests { padding: 22px; background: #f3f5f6; }
+.mobilmax-next-tests h2 { font-size: 22px; }
+.mobilmax-next-tests .slide-list { margin-top: 23px; font-size: 18px; line-height: 1.2; }
+.mobilmax-next-tests .slide-list li { margin-bottom: 15px; }
+.mobilmax-takeaways { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; margin-top: 13px; }
+.mobilmax-takeaways section { display: grid; grid-template-columns: 38px 1fr; gap: 11px; min-height: 164px; padding: 16px 17px; background: #f3f5f6; }
+.mobilmax-takeaways section > span { color: #c91f2c; font-size: 20px; font-weight: 700; }
+.mobilmax-takeaways h2 { margin: 0 0 7px; font-size: 19px; }
+.mobilmax-takeaways p { font-size: 15.5px; line-height: 1.2; }
+
 /* Week 6 case photos and crisp, editable source diagrams. */
 #deck[data-week="6"] .sca-photo-case {
   display: grid;

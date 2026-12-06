@@ -124,12 +124,18 @@ window.courseData = {
       date: "22-Feb-2027",
       title: "Principle 3 · Part 2: Framework, Case Workshop, and AI Frontier",
       description:
-        "The sustainable-advantage framework connects market and competitor inputs to brand, offering, and relationship outcomes. A case workshop section is reserved for forthcoming materials. The AI Frontier uses social-engagement embeddings to discover dynamic market structure.",
+        "The sustainable-advantage framework connects market and competitor inputs to brand, offering, and relationship outcomes. The MobilMax case workshop uses conjoint analysis to design a new tablet. The AI Frontier uses social-engagement embeddings to discover dynamic market structure.",
       ai: "AI Frontier 3: Embedding-based market structure from social engagement",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-07-sca-ai-frontier.html" },
           { label: "PDF", url: "./materials/slides/week-07-sca-ai-frontier.pdf" },
+        ],
+        data: [
+          { label: "MobilMax case data (Excel)", url: "./materials/data/MobilMax%20Case%20Data%20File%20%281%29.xlsx" },
+        ],
+        code: [
+          { label: "MobilMax conjoint notebook", url: "./materials/code/Week_07_MobilMax_Conjoint_Analysis.ipynb" },
         ],
         other: [
           { label: "Yang, Zhang, and Kannan (2021)", url: "https://journals.sagepub.com/doi/10.1177/00222429211033585" },
