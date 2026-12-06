@@ -82,6 +82,88 @@
     "week7-agenda-case": { html: sectionAgenda(week7AgendaItems, 2) },
     "week7-case-placeholder": { html: workshopPlaceholder },
 
+    "5": {
+      html: slide("Example: Tesco (UK)", `
+        <div class="sca-photo-case">
+          <ul class="slide-list" data-editable>
+            <li>At the time of the source case, Tesco was the world’s third-largest retailer and had expanded into markets including the United States.</li>
+            <li>Its Fresh & Easy stores did not build a sustainable competitive advantage for US shoppers.</li>
+            <li>The format emphasized large stores and broad assortments, while many customers preferred smaller stores with deeper assortments in selected categories.</li>
+            <li>Tesco overestimated consumers’ preferences for local brands and exited the US market in 2013.</li>
+          </ul>
+          <figure><img src="../../assets/images/cases/tesco-fresh-easy.jpg" alt="Fresh & Easy store in California, Tesco’s former US grocery venture"><figcaption>Fresh & Easy, California. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fresh%26easy_on_Hollywood.jpg" target="_blank" rel="noopener noreferrer">Tom Arthur / Wikimedia Commons</a>, CC BY-SA 2.0.</figcaption></figure>
+        </div>
+        ${source("Case narrative: Palmatier and Sridhar, Marketing Strategy Based on First Principles and Data Analytics, Chapter 4.")}
+      `, "sca-photo-case-slide")
+    },
+    "8": {
+      html: slide("Example: Starbucks (US)", `
+        <div class="sca-photo-case">
+          <ul class="slide-list" data-editable>
+            <li>In the original case, Starbucks’ brand had strong emotional appeal and was valued at $5.4 billion.</li>
+            <li>Distinctive drinks and store environments reinforced its offering equity.</li>
+            <li>Regular customers could build relationships with local employees who remembered orders or greeted them by name.</li>
+            <li>Brand, offering, and relationship equity worked together to support loyalty and make imitation difficult.</li>
+            <li>Starbucks continued to innovate through tea products and mobile payment.</li>
+          </ul>
+          <figure><img src="../../assets/images/cases/starbucks-coffee-shop.png" alt="Starbucks Coffee retail storefront"><figcaption>Starbucks store. Photo: <a href="https://commons.wikimedia.org/wiki/File:Starbucks_Coffee_restaurant.png" target="_blank" rel="noopener noreferrer">TylerMascola / Wikimedia Commons</a>, CC0.</figcaption></figure>
+        </div>
+        ${source("Case narrative: Palmatier and Sridhar, Chapter 4. Brand valuation is historical, not a current estimate.")}
+      `, "sca-photo-case-slide")
+    },
+    "9": {
+      html: slide("Example: Maruti (India)", `
+        <div class="sca-photo-case">
+          <ul class="slide-list" data-editable>
+            <li>Maruti Suzuki led India’s domestic automobile market for nearly 30 years, in part because restrictions limited entry by foreign firms.</li>
+            <li>As the market liberalized, new competitors increased pressure on Maruti.</li>
+            <li>The case asks whether a long-standing market leader can reinvent its offering for younger, more affluent customers.</li>
+          </ul>
+          <figure><img src="../../assets/images/cases/maruti-showroom.jpg" alt="Maruti Suzuki dealership in Salem, India"><figcaption>Maruti Suzuki showroom. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maruti_showroom.JPG" target="_blank" rel="noopener noreferrer">Surya Prakash S. A. / Wikimedia Commons</a>, CC BY-SA 3.0.</figcaption></figure>
+        </div>
+        ${source("Case narrative: Palmatier and Sridhar, Chapter 4.")}
+      `, "sca-photo-case-slide")
+    },
+    "10": {
+      html: slide("Market-Based Sources of Sustainable Competitive Advantage", `
+        <table class="sca-sources-table">
+          <colgroup><col class="sca-col-source"><col class="sca-col-barrier"><col class="sca-col-market"><col class="sca-col-examples"></colgroup>
+          <thead><tr><th data-editable>Source</th><th data-editable>Barriers to duplication</th><th data-editable>Where most effective</th><th data-editable>Examples</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-editable>Brands</th><td data-editable>Brand images reside in consumers’ minds, making them hard to duplicate. Awareness supports habitual buying and identity benefits.</td><td data-editable>Large consumer markets: soft drinks, beer, fashion, automobiles</td><td data-editable>BMW<br>Anheuser-Busch</td></tr>
+            <tr><th scope="row" data-editable>Offerings</th><td data-editable>Cost benefits, performance advantages, and access to distribution channels</td><td data-editable>Most markets; technology-based businesses such as software and electronics</td><td data-editable>Apple iPhone<br>Bose<br>Tesla</td></tr>
+            <tr><th scope="row" data-editable>Relationships</th><td data-editable>Trust, commitment, and interpersonal reciprocal bonds are difficult to build or duplicate.</td><td data-editable>Business-to-business markets, services, and complex products such as test equipment, haircuts, and financial services</td><td data-editable>Edward Jones<br>Grainger</td></tr>
+          </tbody>
+        </table>
+        ${source("Source: Palmatier and Sridhar, Chapter 4, original slide 10. Recreated as editable HTML for legibility.")}
+      `, "sca-sources-slide")
+    },
+    "14": {
+      html: slide("Evolution of Approaches for Managing Sustainable Competitive Advantage", `
+        <div class="sca-evolution">
+          <div class="sca-era-headings">
+            <section><h2 data-editable>Pre-industrial age</h2><p data-editable>Personal relationships are the strongest barrier to competitive attacks.</p></section>
+            <section><h2 data-editable>Industrial revolution</h2><p data-editable>Brands signal product quality to dispersed buyers.</p></section>
+            <section><h2 data-editable>Technology revolution</h2><p data-editable>Offerings and innovation become key differentiators.</p></section>
+            <section><h2 data-editable>Services revolution</h2><p data-editable>All three BOR sources matter; relationships grow in importance as services expand (85% of US GNP in the original slide).</p></section>
+          </div>
+          <div class="sca-era-bars" aria-label="Sources of sustainable competitive advantage across four eras">
+            <div class="sca-bar relationships"><span data-editable>Relationships</span></div>
+            <div class="sca-bar brands"><span data-editable>Brands</span></div>
+            <div class="sca-bar offerings"><span data-editable>Offerings</span></div>
+          </div>
+          <h3 data-editable>Factors affecting the sources of advantage</h3>
+          <div class="sca-era-factors">
+            <section><p data-editable>Producers also marketed and retailed. Buyers and sellers were nearby. Cobblers, farmers, tailors, and Silk Road traders relied on direct relationships and trust.</p></section>
+            <section><p data-editable>Mass production created scale; customers spread geographically and middlemen emerged. Firms used promotion and family brands such as Ferrari, J.C. Penney, and Gillette to signal quality.</p></section>
+            <section><p data-editable>Products shifted toward digital and knowledge-based value. Rapid change raised the importance of innovation; Apple and Google surpassed Coca-Cola in the original brand-value example.</p></section>
+            <section><p data-editable>Disintermediation removed some middlemen, while services grew. IBM moved toward business solutions; financial services expanded through firms such as HSBC and Wells Fargo.</p></section>
+          </div>
+        </div>
+        ${source("Source: Palmatier and Sridhar, Chapter 4, original slide 14. Recreated as editable HTML for legibility.")}
+      `, "sca-evolution-slide")
+    },
+
     "24": {
       html: slide("Marketing Experiments", `
         <div class="experiment-overview">
