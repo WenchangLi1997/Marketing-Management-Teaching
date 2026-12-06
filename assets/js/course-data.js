@@ -148,10 +148,16 @@ window.courseData = {
       date: "8-Mar-2027",
       title: "Principle 4: Resource trade-offs",
       description:
-        "Introduction to limited resources; approaches to resource allocation, including attribution, response models, optimization, and marketing metrics; a case workshop to be added; and the framework for managing resource trade-offs.",
+        "Introduction to limited resources and analytical approaches to allocation. The BRT Tribune case workshop estimates advertising response and compares fixed-budget sales force allocations. Marketing metrics and the resource trade-offs framework connect the analysis to management decisions.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-08-resource-tradeoffs.html" },
+        ],
+        data: [
+          { label: "BRT Tribune case data (Excel)", url: "./materials/data/BRT%20Case%20Data_jkim.xlsx" },
+        ],
+        code: [
+          { label: "BRT Tribune allocation notebook", url: "./materials/code/Week_08_BRT_Tribune_Resource_Allocation.ipynb" },
         ],
       },
     },

@@ -5,15 +5,17 @@
   // shared chapter source so Week 9 and the original editable content are intact.
   const items = [
     ["Introduction", "Why limited and interdependent resources create trade-offs"],
-    ["Approaches for Managing Resource Trade-Offs", "Heuristics, attribution, response models, optimization, and metrics"],
-    ["Case Workshop", "Workshop content to be added"],
+    ["Approaches for Managing Resource Trade-Offs", "Heuristics, attribution, response models, and optimization"],
+    ["Case Workshop", "BRT Tribune: estimate response and reallocate a fixed sales force budget"],
+    ["Marketing Metrics and Performance Measurement", "Loyalty, financial metrics, and dashboards"],
     ["Framework for Managing Resource Trade-Offs", "Inputs, outputs, and the five-step allocation process"],
     ["Takeaways", "How to connect evidence, budgets, and decisions"]
   ];
+  const times = ["00–25", "25–85", "85–125", "125–145", "145–160", "160–170"];
 
-  const rows = active => items.map(([title, description], index) => `
+  const rows = (active, timed = false) => items.map(([title, description], index) => `
     <section class="${active === index + 1 ? "active" : ""}">
-      <span>${String(index + 1).padStart(2, "0")}</span>
+      <span>${timed ? times[index] : String(index + 1).padStart(2, "0")}</span>
       <div><h2 data-editable>${title}</h2><p data-editable>${description}</p></div>
     </section>`).join("");
 
@@ -34,21 +36,15 @@
 
   const openingAgenda = `
     <article class="allocation-opening-agenda">
-      <p class="allocation-agenda-kicker" data-editable>WEEK 8 · AGENDA · FIVE PARTS</p>
+      <p class="allocation-agenda-kicker" data-editable>WEEK 8 · AGENDA · 170-MINUTE PLAN, FLEXIBLE</p>
       <h1 data-editable>From limited resources to better allocation decisions</h1>
-      <div class="allocation-session-plan">${rows(0)}</div>
+      <div class="allocation-session-plan">${rows(0, true)}</div>
     </article>`;
 
   const sectionAgenda = active => `
     <article class="custom-layout agenda-slide week8-agenda-slide">
       <h1 class="custom-title" data-editable>Agenda</h1>
       <div class="custom-body"><div class="vertical-agenda week8-vertical-agenda">${rows(active)}</div></div>
-    </article>`;
-
-  const workshop = `
-    <article class="custom-layout week8-workshop-slide">
-      <h1 class="custom-title" data-editable>Case Workshop</h1>
-      <div class="custom-body"><div class="week8-workshop-space" aria-hidden="true"></div></div>
     </article>`;
 
   const imageSlide = (title, filename, imageClass, alt) => `
@@ -60,6 +56,9 @@
         </a>
       </div>
     </article>`;
+
+  const metricsImage = (title, number, imageClass, alt) => imageSlide(
+    title, `metrics-source-${number}.png`, `week8-metrics-source ${imageClass}`, alt);
 
   Object.assign(window.chapter8Revisions, {
     "1": { html: cover, className: "allocation-week-cover-canvas", pageNumber: "1" },
@@ -81,8 +80,24 @@
     "23": { html: imageSlide("Components of Experimental Attribution", "experimental-attribution-components.png", "week8-attribution-slide", "Original Chapt 8 table of intervention, outcome, design, and control group") },
     "34": { html: imageSlide("Examples: Response Model’s Functional Form", "response-model-functional-forms.png", "week8-functional-forms-slide", "Original Chapt 8 diagrams of linear, saturation, and S-shaped response functions") },
     "week8-agenda-case": { html: sectionAgenda(3) },
-    "week8-case-placeholder": { html: workshop },
-    "week8-agenda-framework": { html: sectionAgenda(4) },
-    "week8-agenda-takeaways": { html: sectionAgenda(5) }
+    "week8-agenda-metrics": { html: sectionAgenda(4) },
+    "week8-agenda-framework": { html: sectionAgenda(5) },
+    "week8-agenda-takeaways": { html: sectionAgenda(6) },
+    "39": { html: `
+      <article class="custom-layout week8-metrics-loyalty">
+        <h1 class="custom-title" data-editable>However, Some Measures of Loyalty Are Misleading</h1>
+        <div class="custom-body week8-loyalty-split">
+          <div><p data-editable><strong>Loyalty</strong> combines attitudes and behavior that signal a motivation to maintain a relationship.</p>
+          <p data-editable><strong>Attitudes</strong> capture beliefs and feelings relative to competitors.</p>
+          <p data-editable><strong>Behaviors</strong> capture repurchase and word of mouth.</p></div>
+          <img src="../../assets/images/chapter-08-week8/metrics-source-39.png" alt="Chapt 8 slide 39: relative attitude by repurchase and word-of-mouth behavior" />
+        </div>
+      </article>` },
+    "41": { html: metricsImage("Growth by Word of Mouth", 41, "week8-metrics-graphs", "Original Chapt 8 slide 41: net promoters and three-year growth for airlines and car rentals") },
+    "43": { html: metricsImage("Loyalty Is Better Than Accounting Metrics, but…", 43, "week8-metrics-diagram", "Original Chapt 8 slide 43: marketing mix, customer equity, intermediate metrics, and accounting outcomes") },
+    "45": { html: metricsImage("Types of Metrics", 45, "week8-metrics-table", "Original Chapt 8 slide 45: marketing functions, marketing terms, and financial analogs") },
+    "46": { html: metricsImage("Net Marketing Contribution as a Chain Ratio", 46, "week8-metrics-chain", "Original Chapt 8 slide 46 net marketing contribution chain ratio, without the note bubble") },
+    "47": { html: metricsImage("MROS and MROI Can Benchmark Entities", 47, "week8-metrics-benchmark", "Original Chapt 8 slide 47 marketing return on sales and marketing return on investment diagram") },
+    "48": { html: metricsImage("Effective Marketing Dashboards Capture Multiple Views", 48, "week8-metrics-dashboard", "Original Chapt 8 slide 48 internal and external performance dashboard") }
   });
 })();
