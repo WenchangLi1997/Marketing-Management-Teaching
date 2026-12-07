@@ -313,6 +313,38 @@
         </div>
       `, "rbc-clv-slide")
     },
+    "blue-apron-clv-2017": {
+      html: slide("Example: Blue Apron — When Customer Growth Destroys Value", `
+        <div class="blueapron-2017">
+          <div class="blueapron-background">
+            <strong data-editable>BACKGROUND</strong>
+            <p data-editable>Blue Apron, a meal-kit delivery company, grew customers and revenue rapidly before its 2017 IPO. Daniel McCarthy used public disclosures to model the customer economics beneath that growth.</p>
+          </div>
+          <h2 class="blueapron-kpi-heading" data-editable>Key Findings</h2>
+          <div class="blueapron-kpis" aria-label="McCarthy’s 2017 model estimates">
+            <section><strong data-editable>72%</strong><span data-editable>Estimated churn within six months</span></section>
+            <section><strong data-editable>$147</strong><span data-editable>Estimated customer acquisition cost, Q1 2017</span></section>
+            <section><strong data-editable>~70%</strong><span data-editable>Recent new customers estimated not to break even</span></section>
+          </div>
+          <p class="blueapron-estimate-note" data-editable>McCarthy’s model estimates from 2017 public disclosures; these are not Blue Apron’s current operating results.</p>
+          <div class="blueapron-lower">
+            <section class="blueapron-insights">
+              <h2 data-editable>Managerial Insights</h2>
+              <ul data-editable>
+                <li>Fast acquisition can raise revenue without creating long-term customer value.</li>
+                <li>High churn creates an “acquisition treadmill”: firms must keep paying to replace lost customers.</li>
+                <li>Optimize customer lifetime value, not acquisition volume alone.</li>
+              </ul>
+            </section>
+            <section class="blueapron-decision">
+              <div class="blueapron-takeaway"><strong data-editable>KEY TAKEAWAY</strong><p data-editable>Growth creates value only when lifetime profit justifies acquisition cost.</p></div>
+              <div class="blueapron-question"><strong data-editable>DISCUSS</strong><p data-editable>Acquire more customers or improve retention? What additional evidence would decide?</p></div>
+            </section>
+          </div>
+          <p class="blueapron-citation">McCarthy, D. (2017). <a href="https://medium.com/@danielmc999/a-detailed-look-at-blue-aprons-challenging-unit-economics-81349ca2cb12" target="_blank" rel="noopener noreferrer" contenteditable="false"><em>A Detailed Look at Blue Apron’s Challenging Unit Economics</em> ↗</a></p>
+        </div>
+      `, "blueapron-2017-slide")
+    },
     "35": {
       html: slide("Generalizations on AER Strategies from CLV Analysis", `
         <ul class="slide-list aer-clv-generalizations" data-editable>

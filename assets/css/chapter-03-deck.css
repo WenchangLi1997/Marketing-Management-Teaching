@@ -1217,3 +1217,28 @@ body {
 #deck[data-week="4"] .tkl-action-flow p { margin-top: 14px; font-size: 18px; }
 #deck[data-week="4"] .tkl-action-flow b { color: #c91f2c; font-size: 30px; }
 #deck[data-week="4"] .tkl-takeaway-closing { margin-top: 23px; font-size: 21px; line-height: 1.24; }
+
+/* Historical Blue Apron CLV example, placed immediately after the RBC example. */
+#deck[data-week="4"] .blueapron-2017-slide .custom-title { margin-bottom: 14px; font-size: 31px; }
+#deck[data-week="4"] .blueapron-2017-slide .custom-body { height: 416px; }
+#deck[data-week="4"] .blueapron-2017 { position: relative; height: 100%; }
+#deck[data-week="4"] .blueapron-background { display: grid; grid-template-columns: 98px 1fr; gap: 12px; align-items: start; }
+#deck[data-week="4"] .blueapron-background strong { padding-top: 3px; color: #173f63; font-size: 12px; letter-spacing: .07em; }
+#deck[data-week="4"] .blueapron-background p { font-size: 17px; line-height: 1.17; }
+#deck[data-week="4"] .blueapron-kpi-heading { margin: 10px 0 0; color: #173f63; font-size: 18px; }
+#deck[data-week="4"] .blueapron-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 6px; }
+#deck[data-week="4"] .blueapron-kpis section { min-height: 100px; padding: 10px 14px; border-top: 4px solid #c91f2c; background: #f2f5f7; }
+#deck[data-week="4"] .blueapron-kpis strong { display: block; color: #173f63; font-size: 35px; line-height: 1; }
+#deck[data-week="4"] .blueapron-kpis span { display: block; margin-top: 6px; font-size: 15px; line-height: 1.1; }
+#deck[data-week="4"] .blueapron-estimate-note { margin-top: 8px; color: #5d6770; font-size: 12px; line-height: 1.17; }
+#deck[data-week="4"] .blueapron-lower { display: grid; grid-template-columns: 1.03fr .97fr; gap: 22px; margin-top: 14px; }
+#deck[data-week="4"] .blueapron-insights h2 { margin: 0 0 7px; color: #173f63; font-size: 18px; }
+#deck[data-week="4"] .blueapron-insights ul { margin: 0; padding-left: 19px; }
+#deck[data-week="4"] .blueapron-insights li { margin-bottom: 6px; font-size: 15px; line-height: 1.16; }
+#deck[data-week="4"] .blueapron-insights li::marker { color: #c91f2c; }
+#deck[data-week="4"] .blueapron-decision { display: grid; gap: 10px; }
+#deck[data-week="4"] .blueapron-decision > div { padding: 9px 12px; border-left: 4px solid #c91f2c; background: #f7f8f9; }
+#deck[data-week="4"] .blueapron-decision strong { color: #173f63; font-size: 11px; letter-spacing: .07em; }
+#deck[data-week="4"] .blueapron-decision p { margin-top: 3px; font-size: 15px; line-height: 1.13; }
+#deck[data-week="4"] .blueapron-citation { position: absolute; right: 0; bottom: 1px; left: 0; color: #5d6770; font-size: 10.5px; line-height: 1.1; }
+#deck[data-week="4"] .blueapron-citation a { color: #173f63; text-decoration: underline; text-underline-offset: 2px; }
