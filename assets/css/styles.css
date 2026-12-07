@@ -114,6 +114,7 @@ h1 {
 }
 
 .course-information p { margin-bottom: 0; }
+.course-information .syllabus-link { margin-top: 12px; font-weight: 600; }
 
 .week {
   padding: 30px 0 32px;

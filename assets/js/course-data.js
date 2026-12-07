@@ -82,6 +82,7 @@ window.courseData = {
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-04-customer-dynamics.html" },
+          { label: "PDF", url: "./materials/slides/week-04-customer-dynamics.pdf" },
         ],
         data: [
           { label: "TKL case dataset (Excel)", url: "./materials/data/TKL%20Case%20Data%20File_UPDATED.xlsx" },
@@ -151,6 +152,7 @@ window.courseData = {
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-08-resource-tradeoffs.html" },
+          { label: "PDF", url: "./materials/slides/week-08-resource-tradeoffs.pdf" },
         ],
         data: [
           { label: "BRT Tribune case data (Excel)", url: "./materials/data/BRT%20Case%20Data_jkim.xlsx" },
@@ -163,9 +165,17 @@ window.courseData = {
     {
       number: 9,
       date: "15-Mar-2027",
-      title: "Interesting Topics",
-      description: "Topics and materials will be announced later.",
-      resources: {},
+      title: "Interesting Topics and Team Case Analysis Report",
+      description:
+        "Interesting topic: IKEA Alsulaiman’s 2026 Prompted Catalogue in Saudi Arabia and Bahrain turns a 992-word printed prompt and a room photo into AI-assisted room ideas and a list of IKEA products. We will discuss personalization, the journey from inspiration to purchase, and the limits of AI-generated product information. Team case analysis report details will follow.",
+      resources: {
+        other: [
+          { label: "IKEA Prompted Catalogue (official site)", url: "https://promptedcatalogue.ikea.com.sa/" },
+          { label: "Original IKEA prompt (PDF)", url: "https://promptedcatalogue.ikea.com.sa/assets/The-Prompted-Catalogue-EN.pdf?v=20261129" },
+          { label: "Campaign background (IKEA statement)", url: "https://www.prnewswire.com/news-releases/ikea-alsulaiman-reimagines-the-iconic-catalogue-with-a-single-prompt-unlocking-endless-inspiration-for-every-home-302956876.html" },
+          { label: "Industry coverage (Campaign Middle East)", url: "https://campaignme.com/ikea-alsulaiman-uses-ai-to-reimagine-its-traditional-catalogue/" },
+        ],
+      },
     },
     {
       number: 10,
