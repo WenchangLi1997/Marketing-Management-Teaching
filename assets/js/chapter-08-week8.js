@@ -21,7 +21,7 @@
 
   const cover = `
     <article class="allocation-week-cover">
-      <p class="allocation-cover-kicker" data-editable>WEEK 8 · MARKETING PRINCIPLE #4</p>
+      <p class="allocation-cover-kicker" data-editable>WEEK 8 · First Principle #4</p>
       <h1 data-editable>All Resources Are Limited</h1>
       <p class="allocation-cover-subtitle" data-editable>MANAGING RESOURCE TRADE-OFFS</p>
       <svg class="allocation-resource-symbol" viewBox="0 0 184 84" role="img" aria-label="A fixed budget divided across three priorities">
@@ -99,6 +99,6 @@
     "46": { html: metricsImage("Net Marketing Contribution as a Chain Ratio", 46, "week8-metrics-chain", "Original Chapt 8 slide 46 net marketing contribution chain ratio, without the note bubble") },
     "47": { html: metricsImage("MROS and MROI Can Benchmark Entities", 47, "week8-metrics-benchmark", "Original Chapt 8 slide 47 marketing return on sales and marketing return on investment diagram") },
     "48": { html: metricsImage("Effective Marketing Dashboards Capture Multiple Views", 48, "week8-metrics-dashboard", "Original Chapt 8 slide 48 internal and external performance dashboard") },
-    "51": { html: imageSlide("Managing Resource Trade-Offs: Framework Overview", "framework-overview-source-51.png", "week8-framework-original-slide", "Original Chapt 8 slide 51 diagram showing inputs, approaches and processes, and outputs for managing resource trade-offs") }
+    "51": { html: imageSlide("Managing Resource Trade-Offs: Framework Overview", "framework-overview-fp.svg", "week8-framework-original-slide", "Chapt 8 slide 51 diagram showing FP inputs, approaches and processes, and outputs for managing resource trade-offs") }
   });
 })();

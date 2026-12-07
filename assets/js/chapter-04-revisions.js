@@ -34,7 +34,7 @@
     </article>`;
   const advantageCover = week => `
     <article class="advantage-week-cover">
-      <p class="advantage-cover-kicker" data-editable>WEEK ${week} · MARKETING PRINCIPLE #3</p>
+      <p class="advantage-cover-kicker" data-editable>WEEK ${week} · First Principle #3</p>
       <h1 data-editable>All Competitors React</h1>
       <p class="advantage-cover-subtitle" data-editable>MANAGING SUSTAINABLE COMPETITIVE ADVANTAGE</p>
       <svg class="advantage-reaction-symbol" viewBox="0 0 170 76" role="img" aria-label="Competing responses around a defensible advantage">
@@ -71,7 +71,7 @@
             <li>“Me-too” competitors can improve an existing execution.</li>
           </ul>
           <p data-editable>Managers therefore need to anticipate reactions and build advantages that withstand competitive attacks.</p>
-          <div class="competition-principle-statement"><span data-editable><strong>Marketing principle #3:</strong> all competitors react, so a firm must manage its sustainable competitive advantage.</span></div>
+          <div class="competition-principle-statement"><span data-editable><strong>First Principle #3:</strong> all competitors react, so a firm must manage its sustainable competitive advantage.</span></div>
         </div>
       `, "competition-principle-slide")
     },

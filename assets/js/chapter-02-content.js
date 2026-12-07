@@ -98,14 +98,14 @@ window.chapter2Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "Marketing Principle #1\r",
+              "text": "First Principle #1\r",
               "indent": 1,
               "align": 2,
               "before": 0,
               "after": 0,
               "runs": [
                 {
-                  "text": "Marketing Principle #1\r",
+                  "text": "First Principle #1\r",
                   "font": "Cambria",
                   "size": 28,
                   "bold": -1,
@@ -1901,14 +1901,14 @@ window.chapter2Content = {
           "verticalAnchor": 3,
           "paragraphs": [
             {
-              "text": "Marketing principle #1: all customers differ and an effective marketing strategy must manage ever-present customer heterogeneity ",
+              "text": "First Principle #1: all customers differ and an effective marketing strategy must manage ever-present customer heterogeneity ",
               "indent": 1,
               "align": 2,
               "before": 0,
               "after": 0,
               "runs": [
                 {
-                  "text": "Marketing principle #1: all customers differ and an effective marketing strategy must manage ever-present customer heterogeneity ",
+                  "text": "First Principle #1: all customers differ and an effective marketing strategy must manage ever-present customer heterogeneity ",
                   "font": "Cambria",
                   "size": 20,
                   "bold": -1,
@@ -3502,7 +3502,7 @@ window.chapter2Content = {
               "bullet": -1
             },
             {
-              "text": "Positioning: Improve your relative advantage in the minds of your targeted customers (also addresses Marketing Principle 3 by building SCA)",
+              "text": "Positioning: Improve your relative advantage in the minds of your targeted customers (also addresses First Principle 3 by building SCA)",
               "indent": 1,
               "align": 1,
               "before": 20,
@@ -3525,7 +3525,7 @@ window.chapter2Content = {
                   "color": 8210719
                 },
                 {
-                  "text": ": Improve your relative advantage in the minds of your targeted customers (also addresses Marketing Principle 3 by building SCA)",
+                  "text": ": Improve your relative advantage in the minds of your targeted customers (also addresses First Principle 3 by building SCA)",
                   "font": "Cambria",
                   "size": 20,
                   "bold": 0,
@@ -18801,14 +18801,14 @@ window.chapter2Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "Marketing Principle #1: All Customers Differ  Managing Customer Heterogeneity",
+              "text": "First Principle #1: All Customers Differ  Managing Customer Heterogeneity",
               "indent": 1,
               "align": 1,
               "before": 0,
               "after": 0,
               "runs": [
                 {
-                  "text": "Marketing Principle #1: All Customers Differ ",
+                  "text": "First Principle #1: All Customers Differ ",
                   "font": "Cambria",
                   "size": 28,
                   "bold": -1,

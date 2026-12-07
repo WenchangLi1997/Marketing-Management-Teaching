@@ -7,9 +7,9 @@ window.courseData = {
     {
       number: 1,
       date: "11-Jan-2027",
-      title: "An Evidence-Based Approach to Better Marketing Decisions",
+      title: "Introduction to Marketing Management",
       description:
-        "A Ferrari boardroom case introduces evidence-based marketing decisions and the four marketing principles. The week also covers the course syllabus and an optional customer satisfaction analysis using Python in Google Colab.",
+        "A Ferrari boardroom case introduces evidence-based marketing decisions and the four First Principles. The week also covers the course syllabus and an optional customer satisfaction analysis using Python in Google Colab.",
       resources: {
         slides: [
           { label: "Web", url: "./materials/slides/week-01-introduction.html" },
@@ -32,7 +32,7 @@ window.courseData = {
     {
       number: 2,
       date: "18-Jan-2027",
-      title: "Marketing Principle #1 · Part 1: All Customers Differ",
+      title: "First Principle #1 · Part 1: All Customers Differ",
       description:
         "Why customers differ, how firms moved from mass marketing to STP and customer-centric approaches, and how DentMax applies factor analysis, clustering, classification, targeting, and positioning. Other examples include Macy’s versus TJ Maxx, OTC hearing aids, Spotify, and Sainsbury’s.",
       resources: {
@@ -51,7 +51,7 @@ window.courseData = {
     {
       number: 3,
       date: "25-Jan-2027",
-      title: "Marketing Principle #1 · Part 2: Framework, Case Workshop, and AI Frontier",
+      title: "First Principle #1 · Part 2: Framework, Case Workshop, and AI Frontier",
       description:
         "The framework for managing customer heterogeneity leads into a Smartwatch segmentation workshop using K-means in Python. The AI Frontier then uses text embeddings to cluster Amazon Fine Food Reviews.",
       resources: {
@@ -76,7 +76,7 @@ window.courseData = {
     {
       number: 4,
       date: "1-Feb-2027",
-      title: "Marketing Principle #2: All Customers Change",
+      title: "First Principle #2: All Customers Change",
       description:
         "Why customers change and how lifecycle thinking, dynamic segmentation, customer lifetime value, and choice models guide acquisition, expansion, and retention. A TKL case workshop compares acquisition and expansion models before the framework brings the decisions together.",
       resources: {
@@ -102,7 +102,7 @@ window.courseData = {
     {
       number: 6,
       date: "15-Feb-2027",
-      title: "Marketing Principle #3 · Part 1: All Competitors React",
+      title: "First Principle #3 · Part 1: All Competitors React",
       description:
         "Why competitors react and how brand, offering, and relationship equity can support a sustainable competitive advantage. Marketing experiments and an Exteriors Inc. conjoint analysis workshop connect those approaches to a competitive response.",
       resources: {
@@ -121,7 +121,7 @@ window.courseData = {
     {
       number: 7,
       date: "22-Feb-2027",
-      title: "Marketing Principle #3 · Part 2: Framework, Case Workshop, and AI Frontier",
+      title: "First Principle #3 · Part 2: Framework, Case Workshop, and AI Frontier",
       description:
         "The sustainable competitive advantage framework links inputs and decisions through AER and BOR grids. A MobilMax conjoint analysis workshop evaluates a new tablet, followed by an AI Frontier on market structure learned from social engagement.",
       ai: "AI Frontier 3: Embedding-Based Market Structure from Social Engagement",
@@ -145,7 +145,7 @@ window.courseData = {
     {
       number: 8,
       date: "8-Mar-2027",
-      title: "Marketing Principle #4: All Resources Are Limited",
+      title: "First Principle #4: All Resources Are Limited",
       description:
         "Why limited resources require trade-offs, how attribution and response models support allocation, and how BRT Tribune compares fixed-budget sales force allocations. Marketing metrics and the framework for managing resource trade-offs complete the week.",
       resources: {

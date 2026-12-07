@@ -16,7 +16,7 @@
 
   revisions["35"] = {
     html: slide("Framework for Managing Sustainable Competitive Advantage", `
-      ${figure(pptImage("slide-35-figure-crop"), "Original Chapt 4 slide 35 framework diagram: MP1 and MP2 inputs, sustainable competitive advantage processes, and SCA and BOR outputs", "mobilmax-framework-figure")}
+      ${figure("../../assets/images/chapter-04-elements/slide-35-figure-fp.svg", "Chapt 4 slide 35 framework diagram: FP1 and FP2 inputs, sustainable competitive advantage processes, and SCA and BOR outputs", "mobilmax-framework-figure")}
       ${source("Chapt 4.pptx, slide 35; original figure cropped from the slide")}
     `, "mobilmax-source-figure-slide")
   };
@@ -35,7 +35,7 @@
   revisions["40"] = {
     html: slide("Natural Sequence for Using Brands, Offerings, and Relationships", `
       <div class="mobilmax-three-steps">
-        <section><span>01</span><div><h2 data-editable>Brand</h2><p data-editable>Begin with positioning objectives from MP#1 and MP#2: how should the firm be seen in the market and in customers’ minds?</p></div></section>
+        <section><span>01</span><div><h2 data-editable>Brand</h2><p data-editable>Begin with positioning objectives from FP#1 and FP#2: how should the firm be seen in the market and in customers’ minds?</p></div></section>
         <section><span>02</span><div><h2 data-editable>Offering</h2><p data-editable>Design products, services, innovation, and R&amp;D to support that brand position and solve customers’ problems.</p></div></section>
         <section><span>03</span><div><h2 data-editable>Relationship</h2><p data-editable>Deliver the promised experience through people and interactions that reinforce the firm’s value proposition.</p></div></section>
       </div>
@@ -55,7 +55,7 @@
       <div class="mobilmax-grid-explain">
         ${figure(pptImage("slide-42-figure-crop"), "Original Chapt 4 slide 42 AER strategy grid with acquisition, expansion, and retention for three personas")}
         <div>
-          <p data-editable>The output of MP#2 is a microanalysis of differences among customers and how they change over time.</p>
+          <p data-editable>The output of FP#2 is a microanalysis of differences among customers and how they change over time.</p>
           <p data-editable>Enter those insights into the AER grid to identify high-impact strategies.</p>
           <p data-editable>Each cell names the most effective action for one persona at one AER stage.</p>
         </div>
@@ -176,7 +176,7 @@ fit.params</code></pre><div class="mobilmax-fit"><strong>R² = 0.9957</strong><s
     html: slide("Takeaways: Managing Sustainable Competitive Advantage", `
       <div class="mobilmax-takeaways">
         <section><span>01</span><div><h2 data-editable>All competitors react</h2><p data-editable>A durable advantage must matter to customers, outperform rivals, and be difficult to duplicate.</p></div></section>
-        <section><span>02</span><div><h2 data-editable>Build on a clear position</h2><p data-editable>Use customer needs and dynamics from MP#1 and MP#2, then reinforce the position through brand, offering, and relationship strategies.</p></div></section>
+        <section><span>02</span><div><h2 data-editable>Build on a clear position</h2><p data-editable>Use customer needs and dynamics from FP#1 and FP#2, then reinforce the position through brand, offering, and relationship strategies.</p></div></section>
         <section><span>03</span><div><h2 data-editable>Connect evidence to action</h2><p data-editable>Experiments can isolate causal effects; conjoint analysis can reveal product trade-offs. Evaluate costs and competitive responses before investing.</p></div></section>
         <section><span>04</span><div><h2 data-editable>Revisit the advantage</h2><p data-editable>Move from the AER grid and environmental trends to the BOR grid; define the firm’s advantage now and how it can endure.</p></div></section>
       </div>

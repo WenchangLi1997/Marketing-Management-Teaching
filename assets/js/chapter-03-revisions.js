@@ -26,7 +26,7 @@
     "1": {
       html: `
         <article class="week4-cover">
-          <p class="week4-cover-kicker" data-editable>WEEK 4 · MARKETING PRINCIPLE #2</p>
+          <p class="week4-cover-kicker" data-editable>WEEK 4 · First Principle #2</p>
           <h1 data-editable>All Customers Change</h1>
           <p class="week4-cover-subtitle" data-editable>MANAGING CUSTOMER DYNAMICS</p>
           <svg class="week4-change-symbol" viewBox="0 0 170 76" role="img" aria-label="Customer needs changing over time">
@@ -79,7 +79,7 @@
             <li>Thus, customer dynamics are a fundamental “problem” that all firms must address when developing an effective marketing strategy.</li>
             <li>Customers change; failure to understand and address these dynamics will lead to poor business performance.</li>
           </ul>
-          <div class="dynamics-principle"><span data-editable><strong>Marketing principle #2:</strong> all customers change and an effective marketing strategy must manage customer dynamics.</span></div>
+          <div class="dynamics-principle"><span data-editable><strong>First Principle #2:</strong> all customers change and an effective marketing strategy must manage customer dynamics.</span></div>
         </div>
       `, "dynamics-principle-slide")
     },

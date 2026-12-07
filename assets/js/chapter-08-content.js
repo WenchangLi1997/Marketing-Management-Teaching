@@ -135,14 +135,14 @@ window.chapter8Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "Marketing Principle #4\r",
+              "text": "First Principle #4\r",
               "indent": 1,
               "align": 2,
               "before": 0.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "Marketing Principle #4\r",
+                  "text": "First Principle #4\r",
                   "font": "Cambria",
                   "size": 28.0,
                   "bold": -1,
@@ -672,14 +672,14 @@ window.chapter8Content = {
               "bullet": -1
             },
             {
-              "text": "Managing resources optimally is critical, because marketing resources provide the primary action levers that firms can use to implement what they have learned from the previous three Marketing Principles \r",
+              "text": "Managing resources optimally is critical, because marketing resources provide the primary action levers that firms can use to implement what they have learned from the previous three First Principles \r",
               "indent": 2,
               "align": 1,
               "before": 6.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "Managing resources optimally is critical, because marketing resources provide the primary action levers that firms can use to implement what they have learned from the previous three Marketing Principles \r",
+                  "text": "Managing resources optimally is critical, because marketing resources provide the primary action levers that firms can use to implement what they have learned from the previous three First Principles \r",
                   "font": "Cambria",
                   "size": 17.0,
                   "bold": 0,
@@ -2409,14 +2409,14 @@ window.chapter8Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "The recognition that all resources are limited and that an effective marketing strategy must manage ever-present resource trade-offs is the fourth and final Marketing Principles (MP#4) \r",
+              "text": "The recognition that all resources are limited and that an effective marketing strategy must manage ever-present resource trade-offs is the fourth and final First Principle (FP#4) \r",
               "indent": 1,
               "align": 1,
               "before": 20.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "The recognition that all resources are limited and that an effective marketing strategy must manage ever-present resource trade-offs is the fourth and final Marketing Principles (MP#4) \r",
+                  "text": "The recognition that all resources are limited and that an effective marketing strategy must manage ever-present resource trade-offs is the fourth and final First Principle (FP#4) \r",
                   "font": "Cambria",
                   "size": 20.0,
                   "bold": 0,
@@ -2427,14 +2427,14 @@ window.chapter8Content = {
               "bullet": -1
             },
             {
-              "text": "The approaches for dealing with the three previous Marketing Principles in many ways help create the MP#4 \r",
+              "text": "The approaches for dealing with the three previous First Principles in many ways help create the FP#4 \r",
               "indent": 1,
               "align": 1,
               "before": 20.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "The approaches for dealing with the three previous Marketing Principles in many ways help create the MP#4 \r",
+                  "text": "The approaches for dealing with the three previous First Principles in many ways help create the FP#4 \r",
                   "font": "Cambria",
                   "size": 20.0,
                   "bold": 0,
@@ -21630,14 +21630,14 @@ window.chapter8Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "Inputs (MP#1, 2, and 3)",
+              "text": "Inputs (FP#1, 2, and 3)",
               "indent": 1,
               "align": 2,
               "before": 0.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "Inputs (MP#1, 2, and 3)",
+                  "text": "Inputs (FP#1, 2, and 3)",
                   "font": "Cambria",
                   "size": 14.0,
                   "bold": -1,
@@ -22242,14 +22242,14 @@ window.chapter8Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "Marketing Principle #4: All Resources Are Limited  Managing Resource Trade-Offs\u000b",
+              "text": "First Principle #4: All Resources Are Limited  Managing Resource Trade-Offs\u000b",
               "indent": 1,
               "align": 1,
               "before": 0.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "Marketing Principle #4: All Resources Are Limited ",
+                  "text": "First Principle #4: All Resources Are Limited ",
                   "font": "Cambria",
                   "size": 28.0,
                   "bold": -1,
@@ -22411,14 +22411,14 @@ window.chapter8Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "The outputs of the three previous Marketing Principles serve as the key inputs to the resource trade-off framework, such that each MP requires some initial trade-off decisions \r",
+              "text": "The outputs of the three previous First Principles serve as the key inputs to the resource trade-off framework, such that each FP requires some initial trade-off decisions \r",
               "indent": 1,
               "align": 1,
               "before": 20.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "The outputs of the three previous Marketing Principles serve as the key inputs to the resource trade-off framework, such that each MP requires some initial trade-off decisions \r",
+                  "text": "The outputs of the three previous First Principles serve as the key inputs to the resource trade-off framework, such that each FP requires some initial trade-off decisions \r",
                   "font": "Cambria",
                   "size": 20.0,
                   "bold": 0,
@@ -22429,14 +22429,14 @@ window.chapter8Content = {
               "bullet": -1
             },
             {
-              "text": "The positioning statement attained through MP#1 answers key questions about who customers are, what needs the product or service can fulfill, and why this product or service is the best option to satisfy those customers’ needs \r",
+              "text": "The positioning statement attained through FP#1 answers key questions about who customers are, what needs the product or service can fulfill, and why this product or service is the best option to satisfy those customers’ needs \r",
               "indent": 1,
               "align": 1,
               "before": 20.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "The positioning statement attained through MP#1 answers key questions about who customers are, what needs the product or service can fulfill, and why this product or service is the best option to satisfy those customers’ needs \r",
+                  "text": "The positioning statement attained through FP#1 answers key questions about who customers are, what needs the product or service can fulfill, and why this product or service is the best option to satisfy those customers’ needs \r",
                   "font": "Cambria",
                   "size": 20.0,
                   "bold": 0,
@@ -22447,14 +22447,14 @@ window.chapter8Content = {
               "bullet": -1
             },
             {
-              "text": "The AER positioning statements, the output from MP#2, also are key inputs for the resource trade-off framework \r",
+              "text": "The AER positioning statements, the output from FP#2, also are key inputs for the resource trade-off framework \r",
               "indent": 1,
               "align": 1,
               "before": 20.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "The AER positioning statements, the output from MP#2, also are key inputs for the resource trade-off framework \r",
+                  "text": "The AER positioning statements, the output from FP#2, also are key inputs for the resource trade-off framework \r",
                   "font": "Cambria",
                   "size": 20.0,
                   "bold": 0,
@@ -22465,14 +22465,14 @@ window.chapter8Content = {
               "bullet": -1
             },
             {
-              "text": "Finally, the input derived from MP#3, which builds on MP#1 and MP#2, describes how to use BOR strategies to build SCA and erect strong barriers against competitive attacks ",
+              "text": "Finally, the input derived from FP#3, which builds on FP#1 and FP#2, describes how to use BOR strategies to build SCA and erect strong barriers against competitive attacks ",
               "indent": 1,
               "align": 1,
               "before": 20.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "Finally, the input derived from MP#3, which builds on MP#1 and MP#2, describes how to use BOR strategies to build SCA and erect strong barriers against competitive attacks ",
+                  "text": "Finally, the input derived from FP#3, which builds on FP#1 and FP#2, describes how to use BOR strategies to build SCA and erect strong barriers against competitive attacks ",
                   "font": "Cambria",
                   "size": 20.0,
                   "bold": 0,

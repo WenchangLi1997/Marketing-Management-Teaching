@@ -135,14 +135,14 @@ window.chapter4Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "Marketing Principle #3\r",
+              "text": "First Principle #3\r",
               "indent": 1,
               "align": 2,
               "before": 0.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "Marketing Principle #3\r",
+                  "text": "First Principle #3\r",
                   "font": "Cambria",
                   "size": 28.0,
                   "bold": -1,
@@ -3144,14 +3144,14 @@ window.chapter4Content = {
           "verticalAnchor": 3,
           "paragraphs": [
             {
-              "text": "Marketing Principle #3: all competitors react and an effective marketing strategy must manager the firm’s sustainable competitive advantage (SCA)",
+              "text": "First Principle #3: all competitors react and an effective marketing strategy must manager the firm’s sustainable competitive advantage (SCA)",
               "indent": 1,
               "align": 2,
               "before": 0.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "Marketing Principle #3: all competitors react and an effective marketing strategy must manager the firm’s sustainable competitive advantage (SCA)",
+                  "text": "First Principle #3: all competitors react and an effective marketing strategy must manager the firm’s sustainable competitive advantage (SCA)",
                   "font": "Cambria",
                   "size": 20.0,
                   "bold": -1,
@@ -8949,14 +8949,14 @@ window.chapter4Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "Marketing Principle #3: All Competitors React  Managing Sustainable Competitive Advantage\u000b",
+              "text": "First Principle #3: All Competitors React  Managing Sustainable Competitive Advantage\u000b",
               "indent": 1,
               "align": 1,
               "before": 0.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "Marketing Principle #3: All Competitors React ",
+                  "text": "First Principle #3: All Competitors React ",
                   "font": "Cambria",
                   "size": 28.0,
                   "bold": -1,
@@ -9331,14 +9331,14 @@ window.chapter4Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "Inputs (MP#1 & MP#2)",
+              "text": "Inputs (FP#1 & FP#2)",
               "indent": 1,
               "align": 2,
               "before": 0.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "Inputs (MP#1 & MP#2)",
+                  "text": "Inputs (FP#1 & FP#2)",
                   "font": "Cambria",
                   "size": 14.0,
                   "bold": -1,
@@ -11079,14 +11079,14 @@ window.chapter4Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "A firm should make brand decisions, which are influenced by the firm’s overall positioning objectives from MP#1 and MP#2 and largely determine how the firm will be positioned in the overall marketplace and in existing customers’ minds\r",
+              "text": "A firm should make brand decisions, which are influenced by the firm’s overall positioning objectives from FP#1 and FP#2 and largely determine how the firm will be positioned in the overall marketplace and in existing customers’ minds\r",
               "indent": 1,
               "align": 1,
               "before": 20.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "A firm should make brand decisions, which are influenced by the firm’s overall positioning objectives from MP#1 and MP#2 and largely determine how the firm will be positioned in the overall marketplace and in existing customers’ minds\r",
+                  "text": "A firm should make brand decisions, which are influenced by the firm’s overall positioning objectives from FP#1 and FP#2 and largely determine how the firm will be positioned in the overall marketplace and in existing customers’ minds\r",
                   "font": "Cambria",
                   "size": 22.0,
                   "bold": 0,
@@ -12242,14 +12242,14 @@ window.chapter4Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "Output of MP#2 is a microanalysis of customer heterogeneity and dynamics in the firm’s customer portfolio\r",
+              "text": "Output of FP#2 is a microanalysis of customer heterogeneity and dynamics in the firm’s customer portfolio\r",
               "indent": 1,
               "align": 1,
               "before": 20.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "Output of MP#2 is a microanalysis of customer heterogeneity and dynamics in the firm’s customer portfolio\r",
+                  "text": "Output of FP#2 is a microanalysis of customer heterogeneity and dynamics in the firm’s customer portfolio\r",
                   "font": "Cambria",
                   "size": 20.0,
                   "bold": 0,
@@ -12260,14 +12260,14 @@ window.chapter4Content = {
               "bullet": -1
             },
             {
-              "text": "The insights from MP#2 then can be inserted into the AER strategy grid to reveal high-impact strategies\r",
+              "text": "The insights from FP#2 then can be inserted into the AER strategy grid to reveal high-impact strategies\r",
               "indent": 1,
               "align": 1,
               "before": 20.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "The insights from MP#2 then can be inserted into the AER strategy grid to reveal high-impact strategies\r",
+                  "text": "The insights from FP#2 then can be inserted into the AER strategy grid to reveal high-impact strategies\r",
                   "font": "Cambria",
                   "size": 20.0,
                   "bold": 0,
@@ -14001,14 +14001,14 @@ window.chapter4Content = {
               "bullet": -1
             },
             {
-              "text": "There are three inputs to the SCA framework: the output of MP#1 about what customers want and how the firm should position itself, the output of MP#2 about the most effective AER strategies as customers change, and long-term environmental trends. \r",
+              "text": "There are three inputs to the SCA framework: the output of FP#1 about what customers want and how the firm should position itself, the output of FP#2 about the most effective AER strategies as customers change, and long-term environmental trends. \r",
               "indent": 1,
               "align": 1,
               "before": 20.0,
               "after": 0.0,
               "runs": [
                 {
-                  "text": "There are three inputs to the SCA framework: the output of MP#1 about what customers want and how the firm should position itself, the output of MP#2 about the most effective AER strategies as customers change, and long-term environmental trends. \r",
+                  "text": "There are three inputs to the SCA framework: the output of FP#1 about what customers want and how the firm should position itself, the output of FP#2 about the most effective AER strategies as customers change, and long-term environmental trends. \r",
                   "font": "Cambria",
                   "size": 19.0,
                   "bold": 0,

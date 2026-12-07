@@ -135,14 +135,14 @@ window.chapter3Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "Marketing Principle #2",
+              "text": "First Principle #2",
               "indent": 1,
               "align": 2,
               "before": 0,
               "after": 0,
               "runs": [
                 {
-                  "text": "Marketing Principle #2",
+                  "text": "First Principle #2",
                   "font": "+mj-lt",
                   "size": 28.0,
                   "bold": -1,
@@ -728,14 +728,14 @@ window.chapter3Content = {
               "bullet": -1
             },
             {
-              "text": "Thus, we need to adapt our “static” segmentation of all customers based on “generic” needs (MP#1) by focusing on our existing customers and accounting for their time dependent needs (MP#2)",
+              "text": "Thus, we need to adapt our “static” segmentation of all customers based on “generic” needs (FP#1) by focusing on our existing customers and accounting for their time dependent needs (FP#2)",
               "indent": 1,
               "align": 1,
               "before": 0,
               "after": 0,
               "runs": [
                 {
-                  "text": "Thus, we need to adapt our “static” segmentation of all customers based on “generic” needs (MP#1) by focusing on our ",
+                  "text": "Thus, we need to adapt our “static” segmentation of all customers based on “generic” needs (FP#1) by focusing on our ",
                   "font": null,
                   "size": 18.0,
                   "bold": 0,
@@ -767,7 +767,7 @@ window.chapter3Content = {
                   "color": null
                 },
                 {
-                  "text": " needs (MP#2)",
+                  "text": " needs (FP#2)",
                   "font": null,
                   "size": 18.0,
                   "bold": 0,
@@ -1748,14 +1748,14 @@ window.chapter3Content = {
           "verticalAnchor": 3,
           "paragraphs": [
             {
-              "text": "Marketing principle #2: all customers change and an effective marketing strategy must manage customer dynamics",
+              "text": "First Principle #2: all customers change and an effective marketing strategy must manage customer dynamics",
               "indent": 1,
               "align": 2,
               "before": 0,
               "after": 0,
               "runs": [
                 {
-                  "text": "Marketing principle ",
+                  "text": "First Principle ",
                   "font": null,
                   "size": 20.0,
                   "bold": -1,
@@ -12407,14 +12407,14 @@ window.chapter3Content = {
           "verticalAnchor": 1,
           "paragraphs": [
             {
-              "text": "Marketing Principle #2: All Customers Change Managing Customer Dynamics\u000b",
+              "text": "First Principle #2: All Customers Change Managing Customer Dynamics\u000b",
               "indent": 1,
               "align": 1,
               "before": 0,
               "after": 0,
               "runs": [
                 {
-                  "text": "Marketing Principle #2: All Customers Change",
+                  "text": "First Principle #2: All Customers Change",
                   "font": null,
                   "size": null,
                   "bold": -1,

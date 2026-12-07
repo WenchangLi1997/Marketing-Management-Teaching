@@ -30,7 +30,7 @@
       pageNumber: "1",
       html: `
         <article class="week2-cover">
-          <p class="week2-cover-kicker" data-editable>WEEK 2 · MARKETING PRINCIPLE #1</p>
+          <p class="week2-cover-kicker" data-editable>WEEK 2 · First Principle #1</p>
           <h1 data-editable>All Customers Differ</h1>
           <p class="week2-cover-subtitle" data-editable>MANAGING CUSTOMER HETEROGENEITY</p>
           <div class="week2-cover-segments" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -105,7 +105,7 @@
             </li>
             <li>Assuming all customers are the same is a recipe for failure, at least in the long term, as competitors will better satisfy subsegments with more aligned offerings, leading to a downward spiral in which the firm has fewer, less profitable customers that are more costly to serve.</li>
           </ul>
-          <div class="marketing-principle"><span data-editable><strong>Marketing principle #1:</strong> all customers differ and an effective marketing strategy must manage ever-present customer heterogeneity.</span></div>
+          <div class="marketing-principle"><span data-editable><strong>First Principle #1:</strong> all customers differ and an effective marketing strategy must manage ever-present customer heterogeneity.</span></div>
         </div>
       `, "assumption-source-slide")
     },
@@ -136,7 +136,7 @@
             <li>In order to better match heterogeneous customer needs, firms focus their efforts on small “homogenous” customer groups.</li>
             <li><strong>Segmenting:</strong> Dividing the market into groups of similar customers, or slicing the pie into pieces.</li>
             <li><strong>Targeting:</strong> Selecting the best customer group to sell to, or picking the slice to eat.</li>
-            <li><strong>Positioning:</strong> Improve your relative advantage in the minds of your targeted customers. This also addresses Marketing Principle #3 by building sustainable competitive advantage.</li>
+            <li><strong>Positioning:</strong> Improve your relative advantage in the minds of your targeted customers. This also addresses First Principle #3 by building sustainable competitive advantage.</li>
           </ul>
           <div class="stp-visual-process" aria-label="Illustrated segmenting, targeting, and positioning process">
             <img src="../../assets/images/cases/week2-stp-process-v3.png" alt="A diverse customer group separated into segments, one segment selected as a target, and a distinctive marker placed in the customer’s mind, with the three STP stages labeled inside the figure">
@@ -446,7 +446,7 @@
       pageNumber: "1",
       html: `
         <article class="week2-cover">
-          <p class="week2-cover-kicker" data-editable>WEEK 3 · MARKETING PRINCIPLE #1</p>
+          <p class="week2-cover-kicker" data-editable>WEEK 3 · First Principle #1</p>
           <h1 data-editable>All Customers Differ</h1>
           <p class="week2-cover-subtitle" data-editable>MANAGING CUSTOMER HETEROGENEITY</p>
           <div class="week2-cover-segments" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -470,7 +470,7 @@
     },
     "53": {
       pageNumber: "3",
-      html: slide("Marketing Principle #1: All Customers Differ → Managing Customer Heterogeneity", `
+      html: slide("First Principle #1: All Customers Differ → Managing Customer Heterogeneity", `
         <figure class="source-middle-crop framework-overview-crop"><img src="../../assets/images/chapter-02-elements/slide-53-original-full-v1.png" alt="Original Chapt 2 framework showing inputs, approaches and processes, and STP outputs"></figure>
       `, "source-screenshot-slide compact-title-slide")
     },
